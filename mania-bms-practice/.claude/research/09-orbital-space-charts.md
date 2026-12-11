@@ -22,7 +22,7 @@ The columns shared with Stratosphere (SR, eSR, Type, BPM, nps, Chord, Peak, ≥1
 | Wall rate | floor(19.5 / Peak, 0.05): the rate at which the densest moment drops to ≤19.5 notes/s. At that rate, a chart whose p90 × rate is still ~15 or more becomes a drill on the 16–19 notes/s wall. |
 
 **Rates in practice.**
-- **HT (0.75x) is built into osu! stable.** Anything else (0.8, 0.85, 0.9, 0.95x) needs a rate-edited copy. **The player has osu-trainer installed and working** (2026-12-11; see baseline.md, Setup).
+- **HT (0.75x) is built into osu! stable.** Anything else (0.8, 0.85, 0.9, 0.95x) needs a rate-edited copy. **The player has osu-trainer installed and working** (2026-12-11; see baseline.md, Setup). For many charts at once, `tools/rategen.py` (the `rate-gen` skill) makes the copies in batch.
 - Rate copies keep the chart's OD, so the hit windows in real time are the same as at 1.0x.
 - At these SRs, **each 0.05x slower lowers eSR by about 0.25** (median).
 - **15 charts here are already rate-edited copies** (14 speed-ups at 1.05–1.1x, one 0.91x). Their SR is the copy's own, so their eSR-at-rate columns compound the two rates.

@@ -26,26 +26,15 @@ sys.stdout.reconfigure(encoding='utf-8')
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import danpattern as dp, sections as SC
 from osudb import parse_osudb, parse_scores, parse_collections, OWN_NAMES, acc, judged
-D = sys.argv[1].rstrip('/\\') + '/'
-_, maps = parse_osudb(D+'osu!.db'); by = {m['md5']: m for m in maps}
-_, scores = parse_scores(D+'scores.db')
-_, colls = parse_collections(D+'collection.db')
-hs = [h for n, h in colls if sys.argv[2].lower() in n.lower()][0]
-plays = {}
-for s in scores:
-    if s['mode'] != 3 or s['player'] not in OWN_NAMES: continue
-    plays.setdefault(s['md5'], []).append(s)
 RETURN = '2026-12-09'   # first session after the 2025-07 to 2026-12 break
 # Plan v1.1 eSR offsets; a chart that mixes two skills takes the smaller one
 OFFSET = {'S': 0.8, 'tech': 0.7, 'JK': 0.4, 'CS': 0.0}
-rows_out = []
-for h in hs:
-    m = by.get(h)
-    if not m: continue
-    path = os.path.join(D, 'Songs', m['folder'], m['file'])
-    if not os.path.exists(path): print('missing', path); continue
+
+
+def chart_row(m, path, ps):
+    """One CSV row for the chart m (an osu!.db entry) at path; ps = the player's own scores on it. None if unparsable."""
     met = dp.metrics(path)
-    if not met: continue
+    if not met: return None
     keys, tps, objs = SC.load(path, 1.0)
     objs = [o for o in objs]
     ts = [o[0] for o in objs]
@@ -72,7 +61,6 @@ for h in hs:
     red = [(t, b) for t, b, u in tps if u and b > 0]
     bpms = sorted({round(60000 / b) for t, b in red if 20 < 60000 / b < 1000})
     bpm_var = (max(bpms) / min(bpms) > 1.1) if bpms else False
-    ps = plays.get(h, [])
     nm = [s for s in ps if not s['mods'] & (2|16|64|256) and judged(s) >= m['n_circles'] + m['n_sliders']]
     best = max((acc(s) for s in nm), default=None)
     now = max((acc(s) for s in nm if (s['time'] or '') >= RETURN), default=None)
@@ -85,7 +73,7 @@ for h in hs:
     off = min(offs) if typ != 'light' else (OFFSET['tech'] if tech else 0)
     if met['rhy'] >= 60: off = OFFSET['tech']   # rhythm changes on most rows: tech is the main skill
     lsort = sorted(loc)
-    rows_out.append(dict(sr=m['sr_mania'].get('0', 0), sr_ht=m['sr_mania'].get('256', ''), sr_dt=m['sr_mania'].get('64', ''), lv=lv.group(1)+lv.group(2) if lv else '?',
+    return dict(sr=m['sr_mania'].get('0', 0), sr_ht=m['sr_mania'].get('256', ''), sr_dt=m['sr_mania'].get('64', ''), lv=lv.group(1)+lv.group(2) if lv else '?',
         title=f"{m['artist']} - {m['title']} [{m['diff']}]", plays=len(ps), best=round(best, 2) if best else '', best_now=round(now, 2) if now else '',
         last=last[:10], len=met['len_s'], bpm=met['bpm'] or '', bpmvar=int(bpm_var),
         nps=met['nps'], rows=met['rows/s'], chord=met['chord'], single=met['single%'], pk4=met['pk4'],
@@ -93,7 +81,32 @@ for h in hs:
         ln=met['ln%'], locmax=max(loc), loc_p90=lsort[int(0.9 * (len(lsort) - 1))], f16=round(100*f16), f1619=round(100*f1619), f19=round(100*f19),
         CS=round(100*share['CS']), CJ=round(100*share['CJ']), J=round(100*share['J']), S=round(100*share['S']),
         light=round(100*share['light']), thumb_pm=round(thumb/mins, 1),
-        type=typ, tech=int(tech), esr=round(m['sr_mania'].get('0', 0) + off, 2), path=path))
-with open(sys.argv[3], 'w', newline='', encoding='utf-8') as f:
-    w = csv.DictWriter(f, fieldnames=list(rows_out[0])); w.writeheader(); w.writerows(rows_out)
-print(len(rows_out), 'charts')
+        type=typ, tech=int(tech), esr=round(m['sr_mania'].get('0', 0) + off, 2), path=path)
+
+
+def main():
+    global D
+    D = sys.argv[1].rstrip('/\\') + '/'
+    _, maps = parse_osudb(D+'osu!.db'); by = {m['md5']: m for m in maps}
+    _, scores = parse_scores(D+'scores.db')
+    _, colls = parse_collections(D+'collection.db')
+    hs = [h for n, h in colls if sys.argv[2].lower() in n.lower()][0]
+    plays = {}
+    for s in scores:
+        if s['mode'] != 3 or s['player'] not in OWN_NAMES: continue
+        plays.setdefault(s['md5'], []).append(s)
+    rows_out = []
+    for h in hs:
+        m = by.get(h)
+        if not m: continue
+        path = os.path.join(D, 'Songs', m['folder'], m['file'])
+        if not os.path.exists(path): print('missing', path); continue
+        r = chart_row(m, path, plays.get(h, []))
+        if r: rows_out.append(r)
+    with open(sys.argv[3], 'w', newline='', encoding='utf-8') as f:
+        w = csv.DictWriter(f, fieldnames=list(rows_out[0])); w.writeheader(); w.writerows(rows_out)
+    print(len(rows_out), 'charts')
+
+
+if __name__ == '__main__':
+    main()

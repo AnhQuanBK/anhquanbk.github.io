@@ -52,6 +52,7 @@ Sources: [C] midgy, Makise, matarin, Siimamu, komainu, iidx.org; [E] Duke 2009, 
 - [ ] Download the BMS converts: [5ynt3ck's pack, topic 1628820](https://osu.ppy.sh/community/forums/topics/1628820). The full pack is about 10.9 GB, so to save space take only the **Satellite** and **Stella** folders first.
 - [ ] Install [Collection Manager](https://github.com/Piotrekol/CollectionManager) and create these empty collections: `0 Warm-up`, `1 Re-entry`, `A Jack`, `B Tech`, `C Speed`, `D Endurance`, `K Knock`, `S Stamina`. Fill them as you play; Section 5 says what goes in each.
 - [x] [osu-trainer](https://github.com/FunOrange/osu-trainer) (rates on stable): **already installed and working** (player, 2026-12-11). On the first new copy, check that the OD is unchanged and the keys stay 7K. It is unmaintained since 2023.
+- [ ] Batch rates: `.claude/tools/rategen.py` (the `/rate-gen` skill) makes rate copies of one chart or a whole collection with ffmpeg, same naming as osu-trainer, OD kept. Like osu-trainer, it can also raise OD/HP (`--od`, `--hp`). **On the first copy, check the music is in sync** (MP3 can add a start delay; `--format ogg` is the fallback) and note the result here.
 - [ ] Optional: install [tosu](https://github.com/tosuapp/tosu), which shows accuracy, UR and hit error live.
 - [ ] Open [the session log](../log/sessions.md).
 

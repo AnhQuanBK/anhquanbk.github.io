@@ -1,6 +1,6 @@
 # Session log
 
-Goes with [the training plan](../plan/training-plan.md). Short notes are fine. Paste them to me in chat and I'll file and review them, or fill this in yourself.
+Goes with [the training plan](../plan/training-plan.md). Short notes are fine. After playing, run `/log-session` on the PC with the osu! folder ([skill](../skills/log-session/SKILL.md)): it reads the replays with [`tools/sessionreport.py`](../tools/sessionreport.py) and files the set here. Or fill this in yourself.
 
 **Current values** (update at the weekly review)
 
