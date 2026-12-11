@@ -7,10 +7,10 @@ Goes with [the training plan](../plan/training-plan.md). Short notes are fine. A
 | Item | Value |
 |---|---|
 | Plan week / phase | Week 1, Phase 1 (derust). Started 2026-12-09 |
-| Comfort SR **C** | Provisional **≈ 4.0–4.2★** on unfamiliar converts (XVOTO 95.08% at 4.41★, Blazing Blizzard 92.27% at 4.89★, 2026-12-10). Familiar charts hold up to 4.8★ (Ascalon chordjack 98.92%). Was 3.8★ on 12-09. **Re-entry test postponed** until a 4.0–4.5★ stream convert (gate: XVOTO) reaches ≥97%. Was about 5.9★ at the break (July 2025) |
+| Comfort SR **C** | **≈ 4.2–4.4★** (+0.2 by the plan rule on 2026-12-11: ≥96% on 3+ maps at the top of the band on 12-10 and 12-11). 12-11: XVOTO 98.25% at 4.41★, new wall maps at eSR 4.5–4.65 96.1–96.7%. Familiar 5.1–5.5★ charts 94–97% (2–3% below peak). Unfamiliar charts: 5 at eSR 4.5–4.65 gave 96.1–96.9%, and dimension wanderer (sl6, 5.43★) 96.44% on sight, so C is likely higher than this. **XVOTO gate met 2026-12-11. Re-entry test started: chart 1 97.00% (peak 99.11%); charts 2–5 next**, and the test sets C. Was 4.0–4.2★ on 12-10, 3.8★ on 12-09, about 5.9★ at the break (July 2025) |
 | Scroll speed / universal offset | 35 (BPM scaling off) / −30 ms |
 | Knock list | (none in Phase 1) |
-| Mean hit error / UR (replay) | **2026-12-10 late set (dan songs): whole curve ~6 ms earlier — <12 nps −10 ms, 16–20 +4, 20–24 +10; light-to-dense slope unchanged. Space alone / with right hand +17 ms, with left fingers +6.5.** 2026-12-10 evening: on time below ~16 notes/s, +11 to +20 ms above it, worse in the last third of each map (speed wall + fatigue). Left hand (incl. left thumb on Space) 3–6 ms behind the right, mostly the thumb: Space +10 ms at 12–16 nps, +25 ms as a single note in a stream.** 2026-12-10 morning (RT on): **within ±3 ms** on familiar charts and ≤3.9★ (Latch +1.0 / UR 194; Ascalon 4.82★ +2.3 / UR 171), but **+12 to +17 ms, UR 229–279** on 4.4–5.3★ stream converts. That fell to **+5 to +8 ms** (UR 209–244) on the last three 4.7–4.9★ charts. **L–R gap:** left hand + Space run 5–8 ms later than the right hand on dense charts (0–3 ms pre-break). The late drift grows in the last third of each map. 2026-12-09: **+0.6 ms / UR 207 at 3.78★**, but +8 to +23 ms late and UR ~300 at 5.5–6.5★. At peak: about −5 to +6 ms, UR 150–210 on the same charts |
+| Mean hit error / UR (replay) | **2026-12-11 (10 sl0–sl3 converts): on time below 16 nps (−3.5 to +4.4 ms), +8 to +15 ms at 16–20, last third later than the first (+7.6 → +14.5). Space at ≥12 nps: +20 alone, +13 with left fingers, +5 with both hands. XVOTO +1.3 ms / UR 188 (peak −2.3 / 180).** 2026-12-10: the same wall at ~16 nps and the same late thumb (the late set shifted the whole curve ~6 ms earlier); left fingers 3–6 ms behind the right. 2026-12-09: +8 to +23 ms on 5.5–6.5★. At peak: about −5 to +6 ms, UR 150–210 |
 | Highest 96% dan | 7th (pre-break). 10th survived at 90.63% (2025-06-15) |
 | Axis levels (highest dan song ≥96%, pre-break) | Jack 5th · Speed 6th · Tech 3rd (4th–7th not played; 8th 94.69%) · Stream 7th. **2026-12-10: Tech 3rd 96.23% (still ≥96), Speed 2nd 97.65%.** Re-test in Week 4. Anchors: plan Section 5 |
 | eSR offsets | Speed +0.8 · Tech +0.7 · Jack +0.4 · Stream/stamina 0 (plan v1.1, check after 4 weeks) |
@@ -206,6 +206,85 @@ Day 4 (Week 1 Days 4–5 template, about 40–45 minutes, 11 plays):
 - **Day 2 section numbers checked after a `sections.py` fix (2026-12-10 evening):** the bug mislabelled bars in some converts with a timing line on every bar. None of the Day 2 charts was affected: they split into the same bars, and 宵桜回廊, Electric Emotion, Oceanus and Shiny reproduce the logged per-section accuracies exactly.
 - Cues: thumb rests on Space and hits it on the beat like a fourth left finger. Listen to the beat rather than reacting to the notes.
 - Backups if a chart doesn't feel right. Speed: Anger Control 3.35, Blood Castle -Bloody- 3.95 (peak 20.5). Chordstream: Disco Balls -Twilight- 4.10. Jack: kohaxy - Out Low 3.79 (thin jack). Tech: Kiss in the dark [SP ANOTHER] 3.62.
+
+### Day 3 — 2026-12-11
+Minutes: ~60 · Hands: not tired (player, 20:28) · The planned rest day, used for the Day 4 chart list instead (all but Dog Ear), then three familiar and two new 5–5.5★ charts, and one 4.65★ to finish.
+
+Evening set (19:32–20:02, ~30 min). Acc and timing from the replays (`sessionreport.py`, `sections.py`). Peak = best earlier replay of the same chart.
+
+| Day | Map | SR | Rate / mods | Acc | MAX:300 | UR / mean | Miss | Note |
+|---|---|---|---|---|---|---|---|---|
+| E | KB_Ondin / Tamago&WHO - Chit-Chat [7Key Another] (`sl0`) | 3.37 | 1.0 | **97.56** | 880:501 | 217 / +6.0 ms | 2 | Warm-up. Peak 98.72%, UR 165, −9.4 ms (2024-03). Thirds +0.8 / +6.5 / +10.8 |
+| E | litmus* + Sound Souler - TwoPhace [SP Another] (`sl0`) | 3.47 | 1.0 | **97.74** | 774:465 | 209 / +4.4 ms | 6 | Warm-up. Peak 99.57%, UR 140, +1.2 ms (2024-03). Thirds +0.6 / +8.4 / +4.2 |
+| C | 7mai - Boxel Adventure (`sl0`) | 3.31 | 1.0 | **97.40** | 886:464 | 214 / −1.2 ms | 8 | New. Thumb drill: Space +10.6 vs left fingers −1.7, right −5.7 |
+| B | ag obj.screw - Right Back (`sl0`) | 3.33 | 1.0 | **98.92** | 766:344 | 174 / −6.5 ms | 0 | New. Full combo. Space −2.5, on time with the fingers |
+| A | マフラーアカペンギン - Garefowl [Another] (`sl0`) | 3.50 | 1.0 | **98.46** | 828:371 | 189 / −3.3 ms | 5 | New |
+| C | HOUJIROU - H∀TE [ANOTHER] (`sl0`) | 3.81 | 1.0 | 96.08 | 779:506 | 228 / **+10.3 ms** | 9 | New, wall map (eSR 4.6). Thirds +6.2 / +4.2 / **+20.4**. Space +24.2. Stream 95.4%, chordstream 94.8% |
+| E | Sakamiya feat.前野 - 翼の折れた天使たちのレクイエム [Another] (`sl0`) | 3.87 | 1.0 | **97.99** | 942:481 | 187 / +6.5 ms | 7 | New. Chordstream |
+| C | EBIMAYO - GOODWORLD [A] (`sl0`) | 3.85 | 1.0 | 96.66 | 859:545 | 223 / +5.7 ms | 11 | New, wall map (eSR 4.65). Thirds −0.5 / +6.5 / +11.1. Stream 96.3% (7 of 11 misses), chordstream 94.8% |
+| C | 帽子屋 - ALICE IN PICOPICO NIGHT (SP Another) (`sl0`) | 3.81 | 1.0 | 96.35 | 840:448 | 226 / +6.8 ms | 7 | New, wall map (eSR 4.5). Thirds +2.0 / +6.4 / +12.1. Space +17.3. Stream 95.9%, chordstream 96.3% |
+| E | ETIA. feat. Jenga - XVOTO [ZOI] (`sl3`) | 4.41 | 1.0 | **98.25** | 1217:506 | 188 / +1.3 ms | 6 | **Gate met.** Peak 98.88%, UR 180, −2.3 ms (2025-04). Since return 93.31, 95.08. Thirds flat (+1.9 / +0.6 / +1.3). Chordstream **97.1%** (12-10: 92.7%, peak 98.3%), stream 99.8% and jack 99.1% = peak |
+
+**Pooled timing, 10 plays (mean hit error, ms):**
+
+| Notes/s | 1st third | 2nd third | Last third | L fingers | Space | R fingers |
+|---|---|---|---|---|---|---|
+| < 12 | −3.5 | −0.2 | +0.2 | −1.2 | +3.7 | −3.9 |
+| 12–16 | +1.8 | +3.7 | +4.4 | +4.0 | +11.8 | −0.6 |
+| 16–20 | +7.6 | +8.0 | +14.5 | +9.9 | +22.3 | +8.7 |
+| 20–24 | (23 hits) | +6.4 | +7.5 | +9.1 | +16.9 | +4.3 |
+
+- **XVOTO 98.25%, the best result since the return.** It's within 0.6% of peak, with UR 188 vs 180 and the mean on time (+1.3 ms), and there's no drift through the map. Its chordstream went from 92.7% to 97.1% in one day. This is the gate set on Day 2, so the re-entry test is open.
+- **Every play was ≥96%, and all 8 new charts were ≥96% on the first try.** The three wall maps (eSR 4.5–4.65) gave 96.1–96.7%, above the expected 93–96%.
+- **The speed wall hasn't moved.** Hits are on time below 16 notes/s (−3.5 to +4.4 ms) and +8 to +15 ms late at 16–20, the same as on 12-10. **Fatigue drift is unchanged too:** at 16–20 nps, first third +7.6, last third +14.5. All three wall maps passed the +10 ms drift mark in their last third (H∀TE +20.4). So their accuracy is fine, but their timing isn't yet.
+- **The thumb is still the late finger.** At ≥12 nps, Space is +20.0 ms alone, +18.0 with right-hand notes only, +13.3 with left-hand notes and +4.9 with both hands (12-10: +17 alone, +6.5 with the left fingers). On Boxel Adventure, the thumb drill, Space ran 12 ms behind the left fingers even though the chart never goes above 15.5 nps. One session wasn't expected to fix it. Without the thumb, the left fingers are 1–5 ms behind the right (12-10: 3–6 ms).
+- **Misses are again in thin stream** (GOODWORLD 7 of 11), not chords.
+- **Plan checks:** none under 95%, 1 play per chart, ~30 min (Week 1 budget 30–45; Day 3 was meant to be rest or 20 easy minutes). Every chart was on the plan's list. **C rule met:** ≥96% on 3+ maps at or above the top of the band on two days (12-10: Program 4.01, Like an Orange 4.72, Mizu Hasu 4.91, dan Speed 2nd and Tech 3rd; 12-11: Boxel 4.1 eSR, Right Back 4.0, XVOTO 4.41 and the three wall maps). **C +0.2★ → ≈ 4.2–4.4★.**
+
+Second set (20:08–20:16, ~8 min), straight after the first. All three are familiar charts (1–5 earlier passes each), played once at 1.0x.
+
+| Day | Map | SR | Rate / mods | Acc | MAX:300 | UR / mean | Miss | Note |
+|---|---|---|---|---|---|---|---|---|
+| E | HOLY SAMBA MASTER 佐藤 -SATOH- - ホーリーサンバランド [White Another] (`sl4`) | 5.08 | 1.0 | 96.53 | 1336:831 | 233 / +3.8 ms | 11 | Peak 98.78%, UR 174, −6.3 ms (2024-03); 96.85% in 2025-02. Chordstream 95.4% (peak 99.0%), stream 95.7%, chordjack 96.7% (peak 100%) |
+| E | anubasu-anubasu - Materialize Anything [Black Another] | 5.54 | 1.0 | **97.00** | 1257:583 | 211 / +5.4 ms | 8 | **Re-entry chart 1.** Peak 99.11%, UR 150, −4.0 ms (2025-06): **−2.1%**, inside the 4% rule. Chordstream 98.0% (peak 99.1%), **chordjack 93.8%** (peak 98.8%). Thirds +1.5 / +3.9 / +10.9 |
+| E | れおん - Kirby in Luminous Land (short ver.) [ZOI] (`sl6`) | 5.27 | 1.0 | 94.25 | 1199:617 | 260 / +6.2 ms | 29 | Peak 97.44%, UR 211, −2.8 ms (2025-02). Thirds −6.8 / +6.8 / **+18.8**. **Stream 87.3%** (23.7 nps; peak 93.7%, 14 of 29 misses), chordstream 93.9% (peak 97.1%) |
+
+- **Familiar 5.1–5.5★ charts are now 2–3% below peak.** On Days 1–2 they were 6–12% below (空想都市 5.50★ 91.48%, RENAISSANCE 5.82★ 86.13%, suffruti 5.29★ 90.68%). Today it's Materialize Black Another 5.54★ **97.00%**, Holy Sambaland 5.08★ 96.53%, Kirby 5.27★ 94.25%. That's the biggest single jump since the return.
+- **Re-entry chart 1 counts.** It was one try, NoMod, after a 35-minute warm-up, and it came in 2.1% below peak. So the test goes on to chart 2 (New World) next time.
+- **The timing curve is the same as the 12-10 late set:** <12 nps about −6 ms, 16–20 about 0, 20–24 +4 to +12, 24+ +10 to +19. Dense parts still land ~23 ms later than light parts, and the last third is still later than the first. The light parts are early, so the "wall" shows up at 20 nps instead of 16 on these charts. That's the curve shifted earlier, not a faster wall. Space: +21.5 ms alone, +6.7 with both hands (unchanged).
+- **What broke:** fast thin stream above 20 nps (Kirby stream 87.3%, peak 93.7%, so already the weakest section pre-break) and long chordjack (Materialize 93.8% vs 98.8%). Chordstream held up: 95–98%.
+- **Off-plan:** three maps at eSR 5.1–5.5, which is the push band (C+0.7 to C+1.1). Week 1 has no push plays. Kirby (94.25%) is under Week 1's 95% floor. Day total ≈ 45 min, the top of Week 1's budget, on a planned rest day.
+
+Third set (20:20–20:27, ~8 min). Two unfamiliar charts, first plays on record. Player: not tired yet.
+
+| Day | Map | SR | Rate / mods | Acc | MAX:300 | UR / mean | Miss | Note |
+|---|---|---|---|---|---|---|---|---|
+| E | にっすぃー - dimension wanderer [ZOI] (`sl6`) | 5.43 | 1.0 | 96.44 | 1010:652 | 241 / +0.5 ms | 21 | **New, on time.** Chordstream 95.1% (23.4 nps), chordjack 95.2%, stream 94.8%, jack 100%. Thirds −6.8 / +3.3 / +5.0 |
+| E | LisicA - イナリッチ [MONEY] (`sl9`) | 5.42 | 1.0 | 94.33 | 1317:862 | 258 / **+10.7 ms** | 30 | New. 21.6 s of chordstream at 25.2 nps: **92.5%** (14 of 30 misses). Stream 95.8%, chordjack 95.2%. Late from the start (+8.1 / +10.9 / +13.2). Space +19.3 |
+
+- **dimension wanderer at 96.44% on sight, at eSR 5.43**, is the best unfamiliar result so far, about 1★ above the C set this morning. C for unfamiliar charts is probably above 4.2–4.4★. The re-entry test should settle it.
+- **イナリッチ breaks where the wall says it would.** Its long chordstream runs at 25 nps, and timing there was +17 ms (pooled 24+ nps: +14 to +17 in every third). dimension wanderer's dense parts are shorter bursts, and it stayed on time.
+- Pooled curve for the two: <12 nps −11 ms, 16–20 about 0, 20–24 +6 to +11, 24+ +14 to +17. Same shape as the second set: early in light parts, late in dense ones. Space +18 to +22 ms unless both hands are in the row (+6.8).
+- **Off-plan:** two more push-band maps (eSR 5.4). イナリッチ (94.33%) is under Week 1's 95% floor. Day total ≈ 55 min against Week 1's 30–45, on a planned rest day, after ~115 min on Day 2.
+
+Last play (20:34–20:35), one of the three suggested cool-down picks:
+
+| Day | Map | SR | Rate / mods | Acc | MAX:300 | UR / mean | Miss | Note |
+|---|---|---|---|---|---|---|---|---|
+| E | HOUJIROU/obj_jakko - Soul of Deep-sea Fish [queER7] (`sl4`) | 4.65 | 1.0 | 96.92 | 1027:634 | 225 / +3.0 ms | 11 | New. Chordstream **97.1%** (24.7 s at 17.6 nps), stream 97.8%, light 95.4% (5 misses). Thirds −1.8 / +2.8 / +8.0. Space +13.6 |
+
+- On time overall, and the chordstream held 97% for 25 seconds. That's a 4th unfamiliar chart ≥96% at eSR 4.5–4.65 today. Space was still the late column (+19.5 to +23.9 ms at 16–24 nps).
+
+**Session summary (2026-12-11).** 16 plays, ~60 minutes (19:32–20:35), 14 of them ≥95%. The XVOTO gate is met, and re-entry chart 1 is done at 97.00%. Familiar 5–5.5★ charts are back to 2–3% below peak. Unfamiliar charts gave 96–97% at eSR 4.5–4.65 (5 charts) and 96.44% at 5.43★ (dimension wanderer). The timing slope from light to dense, the drift through a map and the late thumb haven't changed. Long chordstream above ~24 nps is where accuracy breaks.
+
+**Focus for the next session (Day 4, 2026-12-12): re-entry test, charts 2–5.**
+1. **Fresh hands only.** This was the 3rd playing day in a row (Day 2 ~115 min, Day 3 ~60). If your hands or forearms feel tired, rest on 12-12 and test on 12-13. Cap: 45 minutes.
+2. **15-minute warm-up:** Chit-Chat, TwoPhace, Right Back, Garefowl at ≥98%. These don't count.
+3. **Re-entry test charts 2→5, one try each, NoMod** (chart 1 done: 97.00%). Stop at the first chart more than 4% below its peak: under **95.0%** on New World [Black Another] (6.20★), **93.7%** on Materialize Anything [Extra] (6.53★, failed at 62% on Day 1), **93.6%** on Alice in Misanthrope, **89.5%** on Ascension to Heaven. I'll score each by section type and set C from the test.
+4. **If there's time left, 2 consolidation maps at eSR 4.2–4.4:** Est - Dog Ear [ZOI] (`sl1`, 4.21, chord-heavy, not played yet) and Disco Balls -Twilight- (4.10). No wall maps on the test day.
+5. **Next speed day:** H∀TE, GOODWORLD and ALICE again. The measure is timing, not acc: the last third within +10 ms of the first. Once all three pass, move to Blood Castle -Bloody- (3.95, peak 20.5). Kirby's 23.7 nps stream waits until those are on time. Cue unchanged: the thumb is a fourth left finger, and hits go on the beat.
+
+**Plan change (2026-12-11, player's decision): volume ramp one step faster, plan v1.2.** Week 1 stays at 30–45 min. Then Week 2 60–75 min, Week 3 ~90 min, Week 4 1.5–2 h, all in 2 blocks. If the Section 1 fatigue or pain rule fires, go back to the v1.1 ramp.
 
 ## Weekly reviews
 

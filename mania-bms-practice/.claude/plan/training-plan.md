@@ -1,8 +1,10 @@
-# 7K rice training plan (v1.1)
+# 7K rice training plan (v1.2)
 
 Written 2026-12-09. `Start: 2026-12-09`.
 
 **v1.1 (2026-12-09):** star rating is now corrected per skill (**effective SR**, Section 1), each axis has its own ladder of dan songs (**skill anchors**, Section 5), and a dan counts as ready from its four songs, not from SR. Why: [06-dan-difficulty.md](../research/06-dan-difficulty.md) found that the dan courses rate speed and tech songs 0.7–0.8★ below the stream song of the same tier, and that SR is flat across three tech tiers.
+
+**v1.2 (2026-12-11):** the volume ramp is one step faster (player's decision). Week 2 is now 60–75 min, Week 3 about 90 min and Week 4 1.5–2 h, all in 2 blocks, so the full 1.5–2 h comes back in Week 4 instead of Week 5. Week 1 stays at 30–45 min. Why: recovery is faster than the plan assumed (familiar 5–5.5★ charts went from 6–12% to 2–3% below peak in 3 days; unfamiliar sl6 5.43★ 96.44% on Day 3), and there have been no signs of fatigue after ~115 min on Day 2 and ~60 min on Day 3. **Guardrail:** if the fatigue or pain rule in Section 1 fires, go back to the v1.1 ramp (45–60 / 60–90 / 75–120 min).
 
 Built from [the step 2 report](<../research/reports/7K rice training methodologies.md>) and [baseline.md](../profile/baseline.md). The tags **[C]** (community practice), **[E]** (research) and **[I]** (my inference) mean the same as in the report. Every number in this plan is a starting value. The weekly review is where we change them.
 
@@ -76,7 +78,9 @@ Goal: timing and reading back, hands reconditioned, re-entry test logged. **No d
 | 3 | Rest, or 20 easy minutes |
 | 4–5 | Warm-up, then consolidation at C−0.3 to C★: one map of each type (jack, tech, speed, chordstream) a day, from your own old maps or sl converts at the right eSR |
 
-### Week 2: about 45–60 minutes a day, 5 days
+### Week 2: about 60–75 minutes a day in 2 blocks, 5 days
+
+(v1.2; was 45–60.) Two blocks of 30–40 min with at least 10 min off the keyboard between them. Put the push plays and the dan attempt in the first block, while you're fresh.
 
 - Same as Week 1, days 4–5, plus **2–3 push plays a day** at C+0.8★ (starting points: re-entry charts 4–5, or st1–st2 converts at that eSR).
 - Add the **stamina finisher**: one 4-minute map at about C−0.5★, no pausing.
@@ -90,8 +94,8 @@ Goal: rung **R1** (re-entry charts 1–4 within 1% of peak) and **R2** (7th dan 
 
 | Week | Time | Content |
 |---|---|---|
-| 3 | 60–90 minutes, 2 blocks | Start the day-type rotation (Section 5), at a shorter length: 10-minute warm-up, 25-minute skill block, 15-minute push, 5-minute stamina. One 7th dan attempt on Day E. |
-| 4 | 75–120 minutes, 2 blocks | Full rotation. End of week: **re-entry test again (charts 1–5)**, plus one 7th dan attempt (or 8th if 7th is already passed). Compare with Week 1. |
+| 3 | About 90 minutes, 2 blocks (v1.2; was 60–90) | Start the day-type rotation (Section 5), close to full length: 10-minute warm-up, 30-minute skill block, 10-minute break, 20-minute push, 5–10-minute stamina. One 7th dan attempt on Day E. |
+| 4 | 1.5–2 hours, 2 blocks (v1.2; was 75–120 min) | Full rotation at the steady-state volume. End of week: **re-entry test again (charts 1–5)**, plus one 7th dan attempt (or 8th if 7th is already passed). Compare with Week 1. |
 
 **Exit:** R1 and R2 both met → Phase 3. Otherwise repeat Week 4 (at most twice), then reassess together.
 
