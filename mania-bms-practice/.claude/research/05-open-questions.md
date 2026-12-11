@@ -12,6 +12,11 @@ Priority is set by the project focus (osu!mania 7K first; BMS only as a chart so
 4. **Practice tooling in osu! stable**: rate changes beyond DT/HT. Lazer's Rate Adjust is an option just for practice, even though stable is the main client.
 5. **lazer scoring** (low priority while on stable): how lazer judges LN heads and tails by default, the standardised score formula, and how the scroll-speed ms display maps to the speed number.
 
+6a. **Added 2026-12-10, from [07-bms-convert-guide.md](07-bms-convert-guide.md):**
+   - Which thumb presses Space (left or right)? Some converts are "thumb-sided", and the guide suggests Mirror for one side.
+   - The exact HR hit-window factor in stable mania, and ScoreV2's MAX weighting, before trying the guide's "HR + ScoreV2 for 2+ weeks" accuracy cleanup.
+   - The guide's Line Method (minijacks) and anti/dressurf's rate method for speed are only in images. Find a source with the pictures, or a video, if jacks stay the weakest axis.
+
 ### Low priority (BMS background only)
 6. **beatoraja #RANK scaling**: confirm VERY HARD/HARD/NORMAL/EASY = 25/50/75/100% of the base windows, and how `#DEFEXRANK` interacts with them.
 7. **LR2 window values** and whether empty POOR counts toward BP in each client.
