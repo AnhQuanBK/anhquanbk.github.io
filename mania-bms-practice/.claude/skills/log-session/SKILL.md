@@ -27,7 +27,7 @@ If that prints `False` (for example, this session runs on the Mac, which has no 
 
 ## 3. Run the report
 
-Pick the window: from the end of the last logged set (if it was today) or today 00:00, to now. Times are local, as in the replay headers.
+Pick the window: from the end of the last logged set (if it was today) or today 00:00, to now. Times are local, as in the log's set headings: osu! stores replay and score times in UTC, and the tools convert them to the PC's time zone.
 
 ```bash
 python -I -X utf8 .claude/tools/sessionreport.py "F:/osu!" --since 2026-12-12T09:00

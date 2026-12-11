@@ -145,7 +145,7 @@ def run(osu_dir, out_json=None):
     res = []
     for cat, sid in PACKS.items():
         folder = glob.glob(os.path.join(osu_dir, 'Songs', sid + ' *'))[0]
-        for f in sorted(glob.glob(os.path.join(folder, '*.osu'))):
+        for f in sorted(glob.glob(os.path.join(glob.escape(folder), '*.osu'))):
             name = os.path.basename(f)
             diff = name.rsplit('[', 1)[0] if False else name[name.index('[') + 1:-5]
             t = tier_of(diff)
@@ -174,7 +174,9 @@ def run_maps(osu_dir, paths):
     by_file = {(m['folder'], m['file']): m for m in maps}
     files = []
     for p in paths:
-        files += sorted(glob.glob(os.path.join(p, '*.osu'))) if os.path.isdir(p) else glob.glob(p)
+        # escape the given path: BMS convert folders have [ ] in their names, which glob reads as wildcards
+        files += sorted(glob.glob(os.path.join(glob.escape(p), '*.osu'))) if os.path.isdir(p) else (
+            [p] if os.path.isfile(p) else glob.glob(p))
     print(''.join(f'{c:>8}' for c in COLS[:-1]) + '  map')
     for f in files:
         m = metrics(f)

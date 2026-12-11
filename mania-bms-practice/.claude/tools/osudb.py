@@ -37,11 +37,18 @@ class R:
         n = self.uleb(); return self.take(n).decode('utf-8', 'replace')
 
 def ticks_to_iso(t):
+    """.NET ticks -> ISO time in this PC's local time zone. osu! stores the ticks in UTC (a replay saved at
+    20:22 in UTC+7 reads 13:22 as raw ticks), but the log, the skills and --since/--until use local time."""
     if t <= 0: return None
     try:
-        return (datetime.datetime(1, 1, 1) + datetime.timedelta(microseconds=t // 10)).isoformat(timespec='seconds')
+        utc = datetime.datetime(1, 1, 1) + datetime.timedelta(microseconds=t // 10)
     except Exception:
         return None
+    try:
+        utc = utc.replace(tzinfo=datetime.timezone.utc).astimezone().replace(tzinfo=None)
+    except (OSError, OverflowError, ValueError):
+        pass   # dates Windows can't convert (before 1970): keep them in UTC
+    return utc.isoformat(timespec='seconds')
 
 def parse_osudb(path):
     r = R(open(path, 'rb').read())

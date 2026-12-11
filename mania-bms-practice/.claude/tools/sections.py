@@ -47,8 +47,12 @@ LADDER = ['5th', '6th', '7th', '8th', '9th', '10th', 'Gamma', 'Azimuth', 'Zenith
 def load(path, rate):
     keys, od, hp, tps, objs = dp.parse_osu(path)
     tps = [(t / rate, b / rate, u) for t, b, u in tps]
-    objs = sorted((int(t / rate), c, l) for t, c, l in objs)
+    # keep scaled note times as floats: int() truncation moved notes on a bar line into the bar before
+    # (at 0.9x, 50 of XVOTO's 71 bars changed note counts)
+    objs = sorted((t / rate, c, l) for t, c, l in objs)
     return keys, tps, objs
+
+BAR_EPS = 2   # ms: a bar starts this much before its line, so a note written 0-1 ms ahead of a float red line counts in it
 
 def bar_starts(tps, end):
     red = [(t, b) for t, b, u in tps if u and b > 0]
@@ -58,7 +62,7 @@ def bar_starts(tps, end):
         # one, so stop 1 ms short of a following red line (not of the chart end: keep a bar on the last note)
         nxt = red[i + 1][0] - 1 if i + 1 < len(red) else end + 1
         x = t
-        while x < nxt: starts.append(x); x += 4 * b
+        while x < nxt: starts.append(x - BAR_EPS); x += 4 * b
     return starts
 
 def stats(objs):
@@ -125,7 +129,7 @@ def dan_songs(osu_dir, packs, best):
     for cat, sid in dp.PACKS.items():
         if cat not in packs: continue
         folder = glob.glob(os.path.join(osu_dir, 'Songs', sid + ' *'))[0]
-        for f in sorted(glob.glob(os.path.join(folder, '*.osu'))):
+        for f in sorted(glob.glob(os.path.join(glob.escape(folder), '*.osu'))):
             name = os.path.basename(f); diff = name[name.index('[') + 1:-5]; t = dp.tier_of(diff)
             if not t or t not in LADDER or ' 0.8' in diff or name.startswith('ftvwxri_'): continue
             _, _, _, _, o = dp.parse_osu(f)
