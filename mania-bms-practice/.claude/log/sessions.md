@@ -7,10 +7,10 @@ Goes with [the training plan](../plan/training-plan.md). Short notes are fine. A
 | Item | Value |
 |---|---|
 | Plan week / phase | Week 1, Phase 1 (derust). Started 2026-12-09 |
-| Comfort SR **C** | **≈ 4.2–4.4★** (+0.2 by the plan rule on 2026-12-11: ≥96% on 3+ maps at the top of the band on 12-10 and 12-11). 12-11: XVOTO 98.25% at 4.41★, new wall maps at eSR 4.5–4.65 96.1–96.7%. Familiar 5.1–5.5★ charts 94–97% (2–3% below peak). Unfamiliar charts: 5 at eSR 4.5–4.65 gave 96.1–96.9%, and dimension wanderer (sl6, 5.43★) 96.44% on sight, so C is likely higher than this. **XVOTO gate met 2026-12-11. Re-entry test started: chart 1 97.00% (peak 99.11%); charts 2–5 next**, and the test sets C. Was 4.0–4.2★ on 12-10, 3.8★ on 12-09, about 5.9★ at the break (July 2025) |
+| Comfort SR **C** | **≈ 5.2★, set by the re-entry test on 2026-12-12**: chart 1 97.00% (peak 99.11%), chart 2 New World 97.62% (peak 99.01%), chart 3 Materialize Extra 91.20% (peak 97.72%, eSR 6.9 as chordjack: stop). Unfamiliar charts 96.1–96.5% at eSR 5.4–6.0. Jack (long thick chordjack) is lower. Was 4.2–4.4★ on 12-11, 3.8★ on 12-09, about 5.9★ at the break (July 2025) |
 | Scroll speed / universal offset | 35 (BPM scaling off) / −30 ms |
 | Knock list | (none in Phase 1) |
-| Mean hit error / UR (replay) | **2026-12-11 (10 sl0–sl3 converts): on time below 16 nps (−3.5 to +4.4 ms), +8 to +15 ms at 16–20, last third later than the first (+7.6 → +14.5). Space at ≥12 nps: +20 alone, +13 with left fingers, +5 with both hands. XVOTO +1.3 ms / UR 188 (peak −2.3 / 180).** 2026-12-10: the same wall at ~16 nps and the same late thumb (the late set shifted the whole curve ~6 ms earlier); left fingers 3–6 ms behind the right. 2026-12-09: +8 to +23 ms on 5.5–6.5★. At peak: about −5 to +6 ms, UR 150–210 |
+| Mean hit error / UR (replay) | **2026-12-12 (5 plays, 3.4–6.2★): <12 nps −2 ms, 16–20 +2 to +6 (12-11: +8 to +15), 20–24 +9 to +12, 24+ +17. Space at ≥12 nps +27.5 alone, +4.7 with both hands. New World +4.1 ms / UR 189 (peak −5.5 / 143).** Since 12-10: on time below ~16 nps and late above it, the last third later than the first, the left thumb the late finger. At peak: about −5 to +6 ms, UR 150–210 |
 | Highest 96% dan | 7th (pre-break). 10th survived at 90.63% (2025-06-15) |
 | Axis levels (highest dan song ≥96%, pre-break) | Jack 5th · Speed 6th · Tech 3rd (4th–7th not played; 8th 94.69%) · Stream 7th. **2026-12-10: Tech 3rd 96.23% (still ≥96), Speed 2nd 97.65%.** Re-test in Week 4. Anchors: plan Section 5 |
 | eSR offsets | Speed +0.8 · Tech +0.7 · Jack +0.4 · Stream/stamina 0 (plan v1.1, check after 4 weeks) |
@@ -285,6 +285,85 @@ Last play (20:34–20:35), one of the three suggested cool-down picks:
 5. **Next speed day:** H∀TE, GOODWORLD and ALICE again. The measure is timing, not acc: the last third within +10 ms of the first. Once all three pass, move to Blood Castle -Bloody- (3.95, peak 20.5). Kirby's 23.7 nps stream waits until those are on time. Cue unchanged: the thumb is a fourth left finger, and hits go on the beat.
 
 **Plan change (2026-12-11, player's decision): volume ramp one step faster, plan v1.2.** Week 1 stays at 30–45 min. Then Week 2 60–75 min, Week 3 ~90 min, Week 4 1.5–2 h, all in 2 blocks. If the Section 1 fatigue or pain rule fires, go back to the v1.1 ramp.
+
+### Day 4 — 2026-12-12
+Minutes: ~38 · Hands: ? · 4th playing day in a row. Re-entry test day.
+
+Afternoon set (13:54–14:10, ~16 min). Acc and timing from the replays (`sessionreport.py`), section types from `sections.py`. Peak = best earlier replay of the same chart.
+
+| Day | Map | SR | Rate / mods | Acc | MAX:300 | UR / mean | Miss | Note |
+|---|---|---|---|---|---|---|---|---|
+| E | TamaDo - Triumphal Return [Hyper] | 3.41 | 1.0 | **98.42** | 1008:450 | 197 / +3.5 ms | 0 | Warm-up, full combo. First pass on record. 260 BPM |
+| E | Colorful Sound Port - Fuujin Raijin [BMS LV.03 wawather [Jump Stream -Beginner-]] | 4.62 | 1.0 | **97.47** | 837:497 | 204 / +9.5 ms | 2 | Warm-up. Peak 99.46%, UR 165, −0.0 ms (2024-02). 47 s of chordstream at 20.2 nps: 97.0% (peak 99.3%), chordjack 96.9% (peak 99.5%). Space +19.4 |
+| E | Kuwagata - Bittersweet Magic [Chocolate] (`sl2`) | 4.81 | 1.0 | **97.48** | 1146:445 | 196 / +4.4 ms | 9 | Warm-up. Peak 99.31%, UR 152, −0.3 ms (2025-05). Thirds −2.5 / +4.8 / +11.0 |
+| E | nora2r - New World [Black Another] | 6.20 | 1.0 | **97.62** | 1330:642 | 189 / +4.1 ms | 18 | **Re-entry chart 2.** Peak 99.01%, UR 143, −5.5 ms (2024-03): **−1.4%**, inside the 4% rule. Chordstream 97.3% (peak 98.7%), chordjack 98.8% (peak 99.4%), **stream 85.4%** (79 notes, 6 misses; peak 95.4%). Thirds −4.7 / +3.8 / +13.1 |
+| E | arranged by Yamajet / obj:980円の人 - Lapis -The Heavens Remix- [Max] (`sl5`) | 5.21 | 1.0 | 96.49 | 939:663 | 228 / +6.6 ms | 18 | **New, eSR 5.6–6.0.** Chordstream 98.6%, chordjack 96.7% (6 misses), stream 94.6% (5), light 97.2% (4). Thirds +5.0 / +5.9 / +8.9. Space +15.6 |
+
+**Pooled timing, 5 plays (mean hit error, ms):**
+
+| Notes/s | 1st third | 2nd third | Last third | L fingers | Space | R fingers |
+|---|---|---|---|---|---|---|
+| < 12 | −2.1 | −1.4 | +2.7 | −0.4 | +1.7 | −3.0 |
+| 12–16 | 0.0 | −1.5 | +7.0 | +2.8 | +7.2 | −2.6 |
+| 16–20 | +1.6 | +5.6 | +6.1 | +5.6 | +8.7 | +1.7 |
+| 20–24 | +9.4 | +10.2 | +11.6 | +12.5 | +19.5 | +6.1 |
+| 24+ | +4.9 (96 hits) | +16.8 | +18.4 | +16.6 | +15.2 | +16.1 |
+
+- **Re-entry chart 2: 97.62%, 1.4% below peak.** Chart 1 was 2.1% below on 12-11. UR is 189 against 143 at peak (+32%). Most of the loss is in New World's short thin-stream bursts (31 nps for 1.4 s): 85.4% against 95.4% at peak. Chordstream and chordjack are within 0.5–1.5% of peak. The test goes on to chart 3.
+- **Lapis on sight at 96.49%.** The chart table calls it speed (eSR 6.01). Its 381 chordjack notes make it a mix, and the plan's smaller-offset rule then gives eSR 5.6. Either way it's the highest unfamiliar eSR at ≥96% so far (dimension wanderer 5.43 on 12-11). With New World at 97.62% on 6.20★, C is likely well above the logged 4.2–4.4★. The test sets it.
+- **The wall may have moved up toward 20 nps.** At 16–20 nps the hits were +1.6 / +5.6 / +6.1 ms by thirds (12-11: +7.6 / +8.0 / +14.5), and the light parts were at −2 ms, not shifted early as in the 12-11 late sets. Above 20 nps it's unchanged: +9 to +12 at 20–24, +17 to +18 at 24+. Today's charts were mostly chordstream, so check it on the thin-stream wall maps (H∀TE, GOODWORLD, ALICE) before counting it.
+- **Drift through a map is unchanged on the longer maps:** New World −4.7 → +13.1 ms, Bittersweet Magic −2.5 → +11.0. Pooled at 12–16 nps, the last third is +7.0 against 0.0 in the first.
+- **The thumb is still the late finger, and worse when alone.** At ≥12 nps Space is **+27.5 ms alone** (12-11: +20.0), +14.0 with left-hand notes, +14.5 with right-hand notes only, +4.7 with both hands. Without the thumb, the left fingers are 4–6 ms behind the right at 12–24 nps (12-11: 1–5).
+- **Plan checks:** all 5 plays ≥96%, one play per chart, ~16 min. The warm-up was 3 maps in ~7 min, two of them at 4.6–4.8★, instead of 15 min of the listed ≤3.5★ charts; both still came in at 97.5%. **Off-plan:** Lapis (eSR 5.6–6.0) is push band or above (C+0.8 to C+1.2 = 5.0–5.6), and Week 1 has no push plays. It was played between charts 2 and 3 of the test.
+
+**Focus for the rest of the day (or 2026-12-13 if your hands are tired):**
+1. **About 30 minutes left** under today's 45-minute cap. If your hands or forearms feel tired, stop and finish the test on 12-13 after a 15-minute warm-up.
+2. After a break of more than 20 minutes, warm up again with 1–2 maps at ≤4★.
+3. **Re-entry charts 3→5, one try each, NoMod.** Stop at the first one under its floor: Materialize Anything [Extra] 6.53★ under **93.7%** (failed at 62% on Day 1), Alice in Misanthrope 6.69★ under **93.6%**, Ascension to Heaven 7.28★ under **89.5%**.
+4. **No push maps until the test is done.** If there's time after it: Est - Dog Ear [ZOI] (`sl1`, 4.21) and Disco Balls -Twilight- (4.10).
+5. Cues: the thumb is a fourth left finger, and short fast bursts stay on the beat.
+
+Second set (14:12–14:18, ~6 min), straight after the first.
+
+| Day | Map | SR | Rate / mods | Acc | MAX:300 | UR / mean | Miss | Note |
+|---|---|---|---|---|---|---|---|---|
+| E | Se-U-Ra - QSHELL －拒色のシェルル－ [ZOI] (`sl5`) | 5.74 | 1.0 | 96.15 | 1044:594 | 234 / +0.4 ms | 19 | **New, eSR 5.74 (chordstream), on time.** Chordstream 96.5%, chordjack 94.2%, stream 92.8%, jack 81.5% (27 notes, 4 misses). Thirds −3.6 / −0.9 / +5.7 |
+| E | anubasu-anubasu - Materialize Anything [Extra] | 6.53 | 1.0 | 91.20 | 1288:833 | **301** / +6.3 ms | 62 | **Re-entry chart 3: stop.** Peak 97.72%, UR 186, −1.2 ms (2023-10): **−6.5%**, past the 4% rule (floor 93.7%). Day 1: failed at 62% of the notes. **Chordjack 89.5%** (1967 of 2545 notes, 49 misses, UR 323; peak 97.0%, UR 198), chordstream 91.8%, light 98.7%. Thirds flat (+6.2 / +6.7 / +6.0). Player: "really difficult, reading and timing aren't back to that level" |
+
+- **The re-entry test stops at chart 3.** The ceiling is between New World (6.20★, −1.4%) and Materialize Extra (6.53★, −6.5%).
+- **That step is bigger than the SR gap.** Materialize Extra is 77% chordjack: long sections at 23–30 notes/s with 3.8–4.4 notes a row and jacks at 134 ms. With the plan's jack offset its eSR is **6.9**, against 6.2 for New World. Its chordjack held up worst in every replay since the return (Black Another 93.8% on 12-11, here 89.5%).
+- **The loss is spread, not late.** The mean is +6.3 ms and flat through the map. Centring the hits would add only 0.6% (91.76%). The UR in chordjack is 323 against 198 at peak. So it's the precision and reading of thick chords that isn't back, which fits what you felt. It isn't a late bias or fatigue.
+- **QSHELL on sight at 96.15% and on time (+0.4 ms).** That's a 3rd unfamiliar chart at 96.1–96.5% at eSR 5.4–6.0 (with dimension wanderer and Lapis). Its jack (81.5%) and chordjack (94.2%) were its worst sections.
+- **Plan checks:** Materialize Extra is under Week 1's 95% floor, but it's a test chart and the test stopped there as it should. **Off-plan:** QSHELL (eSR 5.74) is a push map played before the test was done.
+
+**C from the re-entry test (2026-12-12): ≈ 5.2★.** Unfamiliar charts give 96.1–96.5% at eSR 5.4–6.0 and ~97% at 4.4–4.9. Familiar charts hold ≥97% up to 6.2★ (New World). Materialize Extra gives 91.2% at eSR 6.9. A line through those puts 97% at about 5.2 and 93% at about 6.4, which matches the plan's band widths (push = C+0.8 to C+1.2 at ~93%). **Jack is the weakest axis:** long chordjack sits 3–8% below peak, chordstream 0.5–1.5%.
+
+New bands at C ≈ 5.2: warm-up 3.7–4.2, consolidation 4.9–5.2, push 6.0–6.4 (from Week 2).
+
+Third set (14:37–14:51, ~14 min), after a ~20-minute break. For the HT play, timing is in real time; its section accuracies are from `sections.py`.
+
+| Day | Map | SR | Rate / mods | Acc | MAX:300 | UR / mean | Miss | Note |
+|---|---|---|---|---|---|---|---|---|
+| E | Gekikara Mania - Deublithick [Insane] | 5.36 | 1.0 | 95.70 | 1158:638 | 236 / +5.9 ms | 13 | Familiar (1 pass). Peak 98.67%, UR 137, −2.0 ms (2024-03): −3.0%. 228 BPM. Chordstream 93.1% (peak 98.2%), stream 91.7% (peak 97.3%), light 99.1%. Thirds +0.5 / +2.0 / **+15.1**: the 25–27 nps stream and chordstream are all in the last 30 s |
+| D | 7777's 7key practice pack 28 [Twin-Tails - Twintail Dreamer! (yukichang BPM200 Edit) [st3 Bracket]] | 5.79 at HT (7.43 NM) | **HT (0.75x)** | 94.34 | 3618:1695 | 239 / +8.4 ms (real time) | 91 | Stamina: 6027 notes, ~5 min, chordstream at ~27 nps real time for 10–19 s at a stretch. Only earlier pass: NM 88.13% (2025-04), so not comparable. Chordstream 91.1% (68 of 75 section misses), chordjack 96.9%, light 99.3%. Thirds +5.6 / +10.5 / +9.1 |
+
+- **Deublithick: familiar, 3% below peak.** That's in line with the other familiar 5–5.5★ charts since 12-11 (2–3% below). The loss is in the dense ending, 25–27 notes/s stream and chordstream, which is the same wall as on 12-11 (Kirby 87.3%, イナリッチ 92.5% above 24 nps).
+- **Fatigue drift shows at the same density:** at 20–24 nps Deublithick's hits were −2.1 ms in the middle third and **+18.5 in the last third**. At 24+ nps they were +16 to +25. Space alone at ≥12 nps: +24.3 ms (with other notes +7 to +9).
+- **Twintail Dreamer at HT: 94.34% over 5 minutes**, with the late bias steady after the first third (+10.5 → +9.1 ms, no further drift). The misses are almost all in the long chordstream runs.
+- **Plan checks:** day total ~38 min, inside today's 45-minute cap. **Off-plan:** Twintail Dreamer is an HT stamina map at 94.34%, under Week 1's 95% floor. The stamina finisher starts in Week 2, at about C−0.5★ (≈ 4.7) and NoMod, not at 5.8 on HT.
+
+**Session summary (2026-12-12).** 9 plays, ~38 minutes (13:54–14:51, with a 20-minute break). Re-entry test: chart 1 97.00%, chart 2 97.62%, chart 3 91.20% (stop). C set to ≈ 5.2★. Unfamiliar charts at eSR 5.4–6.0 come in at 96.1–96.5%, and familiar 5–5.5★ charts are 2–3% below peak. Long thick chordjack is the clearest gap. Above ~24 notes/s, and in the last third of a map, hits still go 15–25 ms late. The left thumb is still late when it plays alone (+24 to +28 ms at ≥12 notes/s).
+
+**Focus for the next session:**
+1. **Rest on 2026-12-13.** Days 1–4 were played back to back (about 115, 60 and 38 minutes on the last three), and Week 1 has had no rest day yet.
+2. **Next playing day (2026-12-14): Week 1 Days 4–5 template at the new C, 30–45 min.** Warm-up at 3.7–4.2 (Bittersweet Magic, Fuujin Raijin, XVOTO), then one consolidation map per type at eSR 4.9–5.3, new charts:
+   - Jack: Hazel-D - Snow Black -Vendetta- (`sl2`, 4.50 / eSR 4.9), then mrt - Term of Atrophy [ANOTHER] (`sl5`, 4.87 / eSR 5.27)
+   - Tech: suki - ファンファーレ [INSANE] (`sl4`, 5.09)
+   - Speed: G.G - zodiac(ANOTHER7) (`sl2`, 4.22 / eSR 5.02)
+   - Chordstream: Cosine - Is This Your Memory? [ZOI] (`sl4`, 5.08)
+3. **Jack gets the extra slot** for now: chordjack maps on every playing day, with chord size going up before speed. Long chordjack at 0.85x is the repair drill when a section breaks.
+4. Speed day: still H∀TE, GOODWORLD and ALICE for timing (last third within +10 ms of the first).
+5. **Week 2 starts 2026-12-16** (60–75 min, 2 blocks, push plays at eSR 6.0–6.4). The Week 1 review is due on the rest day before it.
 
 ## Weekly reviews
 
