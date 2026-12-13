@@ -7,10 +7,10 @@ Goes with [the training plan](../plan/training-plan.md). Short notes are fine. A
 | Item | Value |
 |---|---|
 | Plan week / phase | Week 1, Phase 1 (derust). Started 2026-12-09 |
-| Comfort SR **C** | **≈ 5.2★, set by the re-entry test on 2026-12-12**: chart 1 97.00% (peak 99.11%), chart 2 New World 97.62% (peak 99.01%), chart 3 Materialize Extra 91.20% (peak 97.72%, eSR 6.9 as chordjack: stop). Unfamiliar charts 96.1–96.5% at eSR 5.4–6.0. Jack (long thick chordjack) is lower. Was 4.2–4.4★ on 12-11, 3.8★ on 12-09, about 5.9★ at the break (July 2025) |
+| Comfort SR **C** | **≈ 5.2★, set by the re-entry test on 2026-12-12** (chart 1 97.00%, chart 2 New World 97.62%, chart 3 Materialize Extra 91.20%: stop). **2026-12-13: new charts 98.1–98.5% at eSR 5.0–5.1 and 96.2–96.6% at 5.3, day 1 of 2 for the +0.2★ rule.** By axis: chordstream higher (energy night 95.43% at eSR 6.04), jack lower when the jacks are ~130 ms or faster (Arcadia's 125 ms bursts 69.6%). Was 3.8★ on 12-09, about 5.9★ at the break (July 2025) |
 | Scroll speed / universal offset | 35 (BPM scaling off) / −30 ms |
-| Knock list | (none in Phase 1) |
-| Mean hit error / UR (replay) | **2026-12-12 (5 plays, 3.4–6.2★): <12 nps −2 ms, 16–20 +2 to +6 (12-11: +8 to +15), 20–24 +9 to +12, 24+ +17. Space at ≥12 nps +27.5 alone, +4.7 with both hands. New World +4.1 ms / UR 189 (peak −5.5 / 143).** Since 12-10: on time below ~16 nps and late above it, the last third later than the first, the left thumb the late finger. At peak: about −5 to +6 ms, UR 150–210 |
+| Knock list | Jack: HaL feat. riri - Arcadia -幻眠る- (`sl9`, 6.00). 2026-12-13: 93.42%, its 125 ms chordjack bursts 69.6%. Measure the bursts, not the total |
+| Mean hit error / UR (replay) | **2026-12-13 (11 plays, 3.4–5.3★): first third on time up to 24 nps (16–20 0.0, 20–24 +2.7), last third +9 to +12. Space alone at ≥12 nps +12.6 (12-12 +27.5). Left fingers 7–9 ms behind the right at 12–24 nps (12-12 4–6), mostly S and D.** Since 12-10: on time below ~16 nps, late above it, the last third later than the first. At peak: about −5 to +6 ms, UR 150–210 |
 | Highest 96% dan | 7th (pre-break). 10th survived at 90.63% (2025-06-15) |
 | Axis levels (highest dan song ≥96%, pre-break) | Jack 5th · Speed 6th · Tech 3rd (4th–7th not played; 8th 94.69%) · Stream 7th. **2026-12-10: Tech 3rd 96.23% (still ≥96), Speed 2nd 97.65%.** Re-test in Week 4. Anchors: plan Section 5 |
 | eSR offsets | Speed +0.8 · Tech +0.7 · Jack +0.4 · Stream/stamina 0 (plan v1.1, check after 4 weeks) |
@@ -364,6 +364,91 @@ Third set (14:37–14:51, ~14 min), after a ~20-minute break. For the HT play, t
 3. **Jack gets the extra slot** for now: chordjack maps on every playing day, with chord size going up before speed. Long chordjack at 0.85x is the repair drill when a section breaks.
 4. Speed day: still H∀TE, GOODWORLD and ALICE for timing (last third within +10 ms of the first).
 5. **Week 2 starts 2026-12-16** (60–75 min, 2 blocks, push plays at eSR 6.0–6.4). The Week 1 review is due on the rest day before it.
+
+### Day 5 — 2026-12-13
+Minutes: ~57 · Hands: ? · 5th playing day in a row (12-13 was planned as rest). The Day 4 focus list for 12-14, played a day early: all five consolidation picks, plus four other charts in the band. Then four of the Week 2 push maps.
+
+Midday set (12:28–13:04, ~36 min). Acc and timing from the replays (`sessionreport.py`), section types from `sections.py`. Peak = best earlier replay of the same chart.
+
+| Day | Map | SR | Rate / mods | Acc | MAX:300 | UR / mean | Miss | Note |
+|---|---|---|---|---|---|---|---|---|
+| E | HyuN - Infinity Heaven [Present] | 3.76 | 1.0 | **98.65** | 910:376 | 177 / +1.7 ms | 1 | Warm-up. Peak 99.07%, UR 161, +2.6 ms (2025-05) |
+| E | Lime - Selenadia [Hard] | 3.35 | 1.0 | **98.92** | 1041:390 | 179 / +1.4 ms | 2 | Warm-up. Peak 99.64%, UR 147, −1.1 ms (2024-03) |
+| C | eoll feat.白羽美依 - パステルプラネット [ZOI] (`sl2`) | 4.53 | 1.0 | 96.63 | 971:612 | 229 / +6.4 ms | 7 | New, eSR 5.33 (speed). Stream 97.5%, chordstream 95.4%, jack 91.9% (179 notes). Thirds +0.2 / +8.6 / +10.4. Columns 1–2 +10.2 / +15.8 |
+| E | TAK/A-zert - Trinity [Maniac] (★5 ≈ `sl3`) | 4.77 | 1.0 | 94.24 | 655:520 | 257 / +6.5 ms | 24 | Peak 98.30%, UR 199, +3.7 ms (2025-05). 12-10: 92.90%, UR 268, +13.1 ms. Chordstream 91.7% (12-10 87.6%, peak 97.4%), stream 94.2% (93.8%, peak 98.0%). Thirds −5.6 / +8.7 / **+16.4**. Column 1 +15.9 |
+| E | 卯月 - Blooming Jump! [SP あなざー] (`sl2`) | 4.75 | 1.0 | 96.47 | 1049:689 | 225 / +3.8 ms | 22 | Familiar (4 passes). Peak 98.94%, UR 166, −0.8 ms (2025-05): −2.5%. Chordjack 94.4% (peak 98.6%), chordstream 96.9% (peak 99.0%), stream 96.3% |
+| A | Hazel-D feat. Ms.Valentine / obj: 0samil0 - Snow Black -Vendetta- [Finale] (`sl2`) | 4.50 | 1.0 | **99.45** | 1081:603 | 163 / +6.4 ms | 1 | New, eSR 4.9 (jack). Chordjack 99.3% (3–5-note chords, jacks at 168 ms), chordstream 99.6%. Thirds −3.0 / +7.7 / **+14.6** |
+| B | suki - ファンファーレ [INSANE] (`sl4`) | 5.09 | 1.0 | 95.10 | 1131:621 | 266 / +3.2 ms | 17 | New, eSR 5.09 (chordstream with the tech flag; 5.8 if counted as tech). Chordstream 94.8% (10 misses; two 16 s runs at 23 nps), stream 93.2%. Thirds flat (+4.8 / +2.7 / +2.2). Columns 1–2 +12.9 / +10.8 |
+| E | G.G obj:mattun - zodiac -Extra- (★11 ≈ `sl6`–`sl7`) | 5.28 | 1.0 | 95.28 | 1548:765 | 236 / +4.4 ms | 39 | New, eSR 5.28 (chordstream + chordjack). **Chordjack 98.5%** (4.4–4.7-note rows, jacks at 203 ms). Chordstream 93.2% (27 of 39 misses; the last 39 s at 24.7 nps). Thirds −4.7 / +5.1 / **+12.8** |
+| C | G.G - zodiac(ANOTHER7) (`sl2`) | 4.22 | 1.0 | **98.10** | 932:449 | 195 / +4.6 ms | 1 | New, eSR 5.02 (speed). Stream 98.0%, chordstream 96.0%. Thirds +1.3 / +1.5 / **+10.9** |
+| E | Cosine - Is This Your Memory? [ZOI] (`sl4`) | 5.08 | 1.0 | **98.53** | 1345:647 | 188 / −0.4 ms | 9 | New, eSR 5.08 (chordstream). **On time.** Chordstream 97.6%, chordjack 99.8%, stream 98.4%. Thirds −3.8 / +0.5 / +2.0 |
+| A | mrt - Term of Atrophy [ANOTHER] (`sl5`) | 4.87 | 1.0 | 96.16 | 1153:642 | 234 / +5.8 ms | 19 | New, eSR 5.27 (jack). **Chordjack 92.7%** (14 of 19 misses; jacks at 130 ms, up to 70% of rows), chordstream 97.1%, stream 98.7% |
+
+**Pooled timing, 11 plays (mean hit error, ms):**
+
+| Notes/s | 1st third | 2nd third | Last third | L fingers | Space | R fingers |
+|---|---|---|---|---|---|---|
+| < 12 | −3.1 | −0.4 | +2.9 | +0.1 | −1.0 | −2.0 |
+| 12–16 | −3.4 | +2.9 | +3.4 | +4.1 | +3.8 | −3.0 |
+| 16–20 | 0.0 | +5.9 | +9.4 | +8.4 | +5.5 | +0.7 |
+| 20–24 | +2.7 | +7.9 | +12.0 | +12.7 | +9.0 | +3.6 |
+| 24+ | +11.9 (220 hits) | +14.5 | +12.1 | +17.5 | +9.6 | +8.0 |
+
+- **The consolidation band holds at C ≈ 5.2.** New charts gave **98.10% and 98.53% at eSR 5.02–5.08** (zodiac ANOTHER7, Is This Your Memory?) and 96.2–96.6% at 5.27–5.33 (Term of Atrophy, パステルプラネット). All 9 non-warm-up charts were ≥95% except Trinity, and all 7 new ones were ≥95% on the first try.
+- **The jack gap is jack speed, not chord size.** Thick chords at slow jack speed held: zodiac Extra chordjack 98.5% with 4.4–4.7-note rows at 203 ms, Snow Black 99.3% at 168 ms, Is This Your Memory? 99.8% at 180 ms. At **130 ms** (Term of Atrophy) chordjack fell to **92.7%**, which is the speed where Materialize Extra broke on 12-12 (134 ms, 89.5%). The Jack dan songs sit at 104–124 ms.
+- **The thumb caught up; the left fingers fell behind.** Space alone at ≥12 nps was **+12.6 ms** (12-12 +27.5, 12-11 +20.0), with left only +5.8, right only +7.8, both hands +3.0. The Space column is now earlier than the left fingers at every density. But the left fingers are **7–9 ms behind the right** at 12–24 nps (12-12: 4–6, 12-11: 1–5), mostly columns 1–2 (S, D): +10 to +16 ms on パステルプラネット, Trinity, ファンファーレ, Blooming Jump and Term of Atrophy.
+- **Fresh hands are on time up to 24 nps; the drift through a map is the bigger problem now.** First third: 16–20 nps 0.0, 20–24 +2.7 (12-12: +1.6, +9.4). Last third: +9.4 and +12.0. 5 of 11 maps passed +10 ms in their last third (Trinity +16.4, Snow Black +14.6, zodiac Extra +12.8, zodiac ANOTHER7 +10.9, パステルプラネット +10.4). Snow Black did it at 15 nps.
+- **Misses are in long chordstream above 23 nps and in fast chordjack,** not thin stream: zodiac Extra 27 of 39 in chordstream, ファンファーレ 10 of 17, Term of Atrophy 14 of 19 in chordjack. Thin stream was 96–99% on 5 of the 7 charts that have it.
+- **Trinity, repeated:** 92.90 → 94.24%, mean +13.1 → +6.5 ms, UR 268 → 257, chordstream 87.6 → 91.7%. Still 4.1% below peak, the furthest of any familiar chart under 5★. Blooming Jump (−2.5%) is in line with the other familiar charts.
+- **Plan checks:** 11 plays, ~36 min (Week 1: 30–45). One play per chart. One under the 95% floor (Trinity, 94.24%), none under 90%. Every map in the warm-up or consolidation band (eSR 4.75–5.33). No push plays, no dan. **C rule, day 1 of 2:** ≥96% on 4 different new maps at eSR 5.02–5.33. One more such day → C 5.4. **Off-plan:** 12-13 was the planned rest day, so Week 1 had no rest day across its 5 playing days. The listed warm-up (Bittersweet Magic, Fuujin Raijin, XVOTO) was swapped for Infinity Heaven and Selenadia, and four charts were added to the list (all in the band).
+
+Late play (13:14–13:16), the first of the Week 2 push picks, tried early:
+
+| Day | Map | SR | Rate / mods | Acc | MAX:300 | UR / mean | Miss | Note |
+|---|---|---|---|---|---|---|---|---|
+| E | HaL feat. riri - Arcadia -幻眠る- (`sl9`) | 6.00 | 1.0 | 93.42 | 1053:680 | 273 / +3.2 ms | 41 | New, eSR 6.0 (chordstream), push band. Chordstream 94.2% (1610 notes, 23 misses), **chordjack 69.6%** (129 notes, **16 misses**, UR 534), light 99.6%. Thirds +0.7 / +0.5 / +8.3 |
+
+- **The two chordjack bursts decide the chart.** Each is 1.9 s at 34 nps, 4–5-note chords, with jacks at **125 ms** (1/4 at 120 BPM). They hold 6% of the notes and 39% of the misses. At chordstream accuracy they would add about 1.6%, so the rest of the chart plays at about 95%. Player: this pattern was hard before the break too, which fits the pre-break Jack axis (5th, the lowest with Tech, and Overworld 88.55% at 104 ms).
+- **Same jack speed as the other breaks:** Term of Atrophy 130 ms (92.7%), Materialize Extra 134 ms (89.5%), Arcadia 125 ms (69.6%). Chordjack at 168–203 ms is 98.5–99.8%.
+- 93.42% is on the push target (~93%), so it isn't a failed push. **Off-plan:** a push play in Week 1, and under the 95% floor (expected for a push map).
+
+Second push play (13:20–13:22):
+
+| Day | Map | SR | Rate / mods | Acc | MAX:300 | UR / mean | Miss | Note |
+|---|---|---|---|---|---|---|---|---|
+| E | KAH - energy night [JOY] (`sl7`) | 6.04 | 1.0 | 95.43 | 1346:777 | 243 / −3.1 ms | 36 | New, eSR 6.04 (chordstream), push band. Chordstream 94.8% (1494 notes, 20 misses, 22–25 nps), chordjack 98.4% (192 ms jacks), stream 94.6%, light 97.2% (8 misses). Thirds −8.4 / −4.4 / +3.5. Player: "doesn't feel too hard" |
+
+- **Chordstream at eSR 6.0 is above the push target:** 95.43% against the ~93% aim. With dimension wanderer (5.43, 96.44%), QSHELL (5.74, 96.15%) and Lapis (5.6–6.0, 96.49%), chordstream-led charts sit about 0.4–0.6★ above the overall C ≈ 5.2. Pre-break, Stream was the highest axis (7th, Out Of The Blue 97.97% at 6.39★). So C differs by axis: chordstream is ahead and jack is behind.
+- **Early, not late, for once:** light parts and 12–20 nps at −8 to −16 ms, and only the 24+ nps parts late (+4.5 to +6.6 after the first third). The left fingers were still late at 24+ nps (+11.9 vs right +1.5). Light parts lost 8 misses, probably from rushing ahead of the slow parts.
+
+Third push play (13:24–13:26). Per-bar accuracy from the replay with a scratch script on top of `sections.py`:
+
+| Day | Map | SR | Rate / mods | Acc | MAX:300 | UR / mean | Miss | Note |
+|---|---|---|---|---|---|---|---|---|
+| C | Epic Sprite vs S.C.T.L - MK-ULTRA [isocosa's 7k Insane] (`sl5`) | 5.20 | 1.0 | 96.08 | 1427:914 | 250 / +2.8 ms | 24 | New, eSR 6.00 (speed), push band. Stream 96.7%, chordstream 94.4%, light 97.6%. Thirds −1.0 / +3.9 / +5.4. **Six burst bars 84%**, the rest ~97%. Player: "the occasional fast bursts caught me off guard" |
+
+- **The bursts are where it broke.** The chart runs at 1/4 (about 16 rows a bar at 161 BPM), then jumps to 1/8 rolls or dense chord bars for one bar: 43 s (32 rows), 95 s, 101 s (23 rows), 109 s (28 nps with 4-note chords), 128 s and 143 s (25 rows). Those 6 bars are 9% of the notes and 9 of the 24 misses, at **84%**. The rest of the chart is about **97.3%**.
+- **The timing at the bursts goes both ways:** the first one (43 s) was hit **25 ms early** (the roll rushed), and the later ones 13–23 ms late (101 s +23, 113 s +19, 95 s +13). That's a reading problem with the change of snap, not a speed limit: the 1/4 stream around them is on time. It's tech by the plan's definition (snap changes), and the pre-break Tech axis was the lowest with Jack (3rd).
+- **Both thin-stream and chordstream pushes at eSR 6.0 came in above the ~93% target** (MK-ULTRA 96.08%, energy night 95.43%). For speed that's the second hint, after zodiac ANOTHER7 (98.10% at 5.02), that the +0.8 speed offset may be too large for you. The plan checks the offsets after 4 weeks; noted here.
+
+Last play (13:32–13:34), one of the eSR 6.3 chordstream picks from the 12-16 list:
+
+| Day | Map | SR | Rate / mods | Acc | MAX:300 | UR / mean | Miss | Note |
+|---|---|---|---|---|---|---|---|---|
+| B | Squar / 差分 赤い人 - Elina (feat. Reislaufer) [INFERNO] (`st0`) | 6.30 | 1.0 | 87.32 | 1180:951 | **348 / +11.0 ms** | 105 | New. Chordstream + tech: eSR 6.3 by the plan's mixed-map rule, **7.0 if counted as tech**. Chordstream 86.0% (2336 notes, 73 section misses), stream 89.8%, light 96.9%. Thirds +5.4 / +13.0 / **+14.7**. Left fingers +15.8. Player: "more tech than chordstream; dense chords with fast bursts like MK-ULTRA" |
+
+- **You read it right: the chart tables flag it as tech** (rhythm changes 40 vs 12–23 on the other CS picks, snap changes 2.51 vs 0.8–1.4). Each 2 s bar at 120 BPM goes between 15 and 36 rows, so 1/8 bursts keep cutting into the chords. I picked it by eSR and chordjack share and didn't filter out the tech flag. My mistake.
+- **It's also much denser than energy night:** 25–27 nps for 50 s and again for 32 s (energy night: 22–25 nps in shorter runs). That's above the ~24 nps wall. The first 18 s of chordstream went fine (bars at 96–98%, on time), then from 36 s the hits went **+15 to +33 ms late** and stayed there, burst bars or not. The worst bars were at the end (126 s: 61.8%, 7 misses). It was also the 15th play, ~57 minutes in.
+- **Under 90%, so the "too hard" rule applies:** drop it for now, or 0.8–0.9x later. The same song has an easier chart, Elina [HARDEST] (`sl6`, 5.44, also tech-flagged), which is the plan's "map built on that pattern" for later.
+- **Mixed tech maps may need the tech offset, not the smaller one.** At eSR 7.0, 87% fits the line through Materialize Extra (91.2% at 6.9). One chart, so noted for the 4-week offset check.
+
+**Session summary (2026-12-13).** 15 plays, ~57 minutes (12:28–13:34), 12 of them ≥95%. All five listed consolidation picks passed, two at ≥98%. Four Week 2 push maps were tried early: Arcadia 93.42% (its 125 ms chordjack bursts 69.6%), energy night 95.43% (chordstream, felt easy), MK-ULTRA 96.08% (one-bar 1/8 bursts 84%) and Elina [INFERNO] 87.32% (tech chordstream at 25–27 nps). **The day ran ~12 minutes over Week 1's 45-minute cap**, and the last four plays were push maps, which Week 1 doesn't have yet. Regular chordstream and speed are ahead of C. Fast jacks (≤130 ms), snap changes and sustained density above 24 nps are behind. The jack gap narrowed to jack speed (fine at ≥168 ms, breaks at 130 ms). The thumb is much closer to on time. The left fingers S and D and the last third of each map are now where the timing goes late.
+
+**Focus for the next session:**
+1. **Rest on 2026-12-14 and 12-15.** Week 1 has had its 5 playing days (12-09 to 12-13) back to back. Do the **Week 1 review** on one of the rest days (plan Section 6).
+2. **2026-12-16, Week 2 Day 1: 60–75 min in 2 blocks**, with at least 10 min off the keyboard between them. Block 1 (30–40 min): warm-up 2 maps at 3.7–4.2, then **2–3 push plays at eSR 6.0–6.4**, fresh, new charts, aiming for ~93%. **Chordstream pushes move up to eSR 6.2–6.3** (energy night gave 95.43% at 6.04), **regular rhythm only (no tech flag)**: siqlo - wholeheartedly [lightray] (`sl11`, 6.21, rhythm 20) and honey princess - LOVE★BEAM (orange summer mix) -MANIAC- (`sl9`, 6.23, rhythm 15). Then CELLON. - The island of albatross -8bit Style RMX- (`sl11`, 6.30, regular but 90% of it above 19 nps: a test of the 24 nps wall). None has chordjack sections. Elina [INFERNO] (87.32% on 12-13) is dropped: it's tech-flagged and above the wall. **Speed pushes move to eSR 6.3–6.4 too** (MK-ULTRA gave 96.08% at 6.00): Lian - Remembrance [INSANE] (`sl7`, 5.52 / 6.32, 180 BPM) or Azel - Astraia [Another] (`sl4`, 5.61 / 6.41, 192 BPM). Under 90% → 0.9x or drop it. For the bursts, the cue is to hear the snap change coming: the 1/8 roll is twice the notes on the same beat, so keep the beat and let the fingers go double, rather than rushing into it. **Arcadia goes on the knock list as the jack target** (3 tries a day at most): the measure is its two 125 ms chordjack bursts (69.6% on 12-13), not the total.
+3. **Block 2:** one consolidation map per type at eSR 4.9–5.3. Jack: o.s.gate - リジットXXパラダイス -Hope- (`sl2`, 5.00 / 5.4), and **Term of Atrophy at 0.85x** as the jack-speed repair drill (its 130 ms chordjack is 153 ms at 0.85x). Then the **stamina finisher**: one ~4-minute constant-density map at about 4.7★, NoMod (the BMS tables have none that long; use a 7777 practice pack chart).
+4. **Cues:** on dense passages, let S and D land with J K L. Keep the thumb on Space as a fourth left finger: it's working. Stand up for 5 minutes between blocks, because the last third is where the timing drifts.
 
 ## Weekly reviews
 

@@ -41,3 +41,32 @@ A pack, not one chart: 30 original charts (10 per pack), plus 5 rate copies made
 - **The labels don't order the charts.** Azi- and Azi average the same SR; Azi- has the second-highest burst in the pack (World Ender pk4 **53.2**, above the Stellium anchor) and Schwerkraft (eSR 9.13). The "Gamma+" +ERABY+E CONNEC+10N is eSR **9.53**, the second-hardest chart.
 - **It covers the stamina slot well and the other three slots thinly.** 18 of 30 are chordstream at the Finixe level or above. The jack charts are mostly slow chordjack walls, a different shape from TENSHI's jacks inside 270 BPM streams. Only one chart (Can you hear me?) matches TENSHI.
 - **For this player now, every chart is almost entirely above the speed wall:** 85–100% of notes are at ≥16 notes/s local density. Comfort C is 4.2–4.4★; the pack starts about 3.5★ higher.
+
+## Twin-Tails - Twintail Dreamer! (yukichang BPM200 Edit) [st3 Bracket] (`st3`, 7777's 7key practice pack 28) — 2026-12-12
+
+SR 7.43 (HT 5.79) · eSR 7.43 · chordstream / stamina · 200 BPM · 3:42 (HT 4:56) · OD 8.5 · own plays: pre-break 88.58% NM (2025-04); rate copies (OD 9) 0.85x 95.94% (2025-03), 0.9x 92.90% (2025-04); post-break: HT 94.34% (2026-12-12)
+
+| Profile | Value | Dan reference (stream/stamina songs) |
+|---|---|---|
+| BPM | 200 (HT 150) | 10th Fox4-Raize- 200; 9th Solace 195. HT ≈ 5th Blue Planet 147 |
+| s30 / s60 | **34.7 / 30.1** (HT s30 27.1) | 9th 33.0 / 30.4, 10th 35.2 / 29.7. HT s30 between 6th 26.4 and 7th 28.9 |
+| s60 ÷ s30 | **0.87** | stamina songs 0.86–0.96, stream songs 0.80–0.84 |
+| Chord size | **3.02** notes a row | all stream/stamina songs 2.15–2.87 (10th 2.87 the thickest) |
+| Length | **3:42** (HT 4:56) | dan songs 1:55–2:31 (Zenith 3:19) |
+| Rate copies | 0.85x SR 6.44, s30 30.9 · 0.9x SR 6.77, s30 32.1 | 7th 28.9 – 8th 31.2 · 8th 31.2 – 9th 33.0 |
+| Time at ≥16 / ≥19 notes/s (1.0x) | **95% / 93%** of notes | player wall: ~16 notes/s |
+| Single Space notes a minute at ≥12 nps | 53.2 | Boxel Adventure 97, GOODWORLD 57 |
+
+| Section type | Sections (1.0x) | Longest: notes/s, chord, jack gap | Dan ladder (same window) | Your replays (acc / miss) |
+|---|---|---|---|---|
+| Chordstream (57% of notes) | 11, 1.1–19.1 s; 6 of them ≥10 s | 19.1 s at **35.7**, chord 2.71, no jacks (HT: 25.5 s at 26.8) | 1.0x: 9th Solace 34.2 – 10th Fox4 36.6. HT: 5th Blue Planet 25.8 – 6th Imperishable Night 27.5 | 1.0x 2025-04 **81.1%** / 254 · 0.85x 92.9% / 72 · 0.9x 88.1% / 137 · HT 2026-12 **91.1%** / 68 |
+| Chordjack (6%) | 5, 1.1–2.3 s | 2.3 s at 36.6, chord **4.25**, 150 ms (HT: 3.1 s at 27.4, 200 ms) | Short bursts only, under the 8 s dan window. By notes/s 10th 33.9 – Gamma 36.7; at HT 5th – 6th | 1.0x 92.6% / 10 · 0.85x 99.0% / 0 · 0.9x 98.3% / 1 · HT 96.9% / 4 |
+| Light (37%) | between the runs, < 26 notes/s | — | — | 1.0x 98.3% · 0.85x 99.5% · 0.9x 98.7% · HT 99.3% |
+
+The rate copies' per-section numbers come from their own files' split (3244 chordstream notes instead of 3458), so they are close to the 1.0x split but not identical. HT section URs are not given because they aren't in real time.
+
+- **A stamina chart at 9th–10th density, almost twice as long as a dan song.** s30 and s60 sit between the 9th and 10th stamina/stream songs, and the density holds (s60 ÷ s30 = 0.87, stamina-shaped). It's 3:42 against about 2 minutes for the dan songs, and its chords are thicker than any of them (3.02 notes a row). SR 7.43 matches the density alone: it doesn't count the length.
+- **At HT it is a 6th–7th density chart held for 5 minutes.** HT drops s30 to 27.1 and the longest chordstream to 26.8 notes/s (between Blue Planet and Imperishable Night over the same 25 s). Your pre-break bests on those dan songs are 98.98% and 97.50%. Here the chordstream gave 91.1%, so the 6–8% gap comes from the length (4:56, 2.4× a dan song) and the chord thickness, not from the density.
+- **Every replay loses almost all of its misses in the long chordstream runs** (68 of 75 section misses at HT, 254 of 284 at 1.0x). Chordjack and light parts are 96.9–99.5% at every rate except 1.0x.
+- **Post-break HT is below pre-break 0.85x.** 94.34% at 5.79★ (150 BPM, OD 8.5) against 95.94% at 6.44★ (170 BPM, OD 9) in 2025-03. Chordstream 91.1% vs 92.9%.
+- **Above the wall at every rate played:** even at HT, the long runs are at 25–29 notes/s, above the ~24 notes/s where the 12-11 and 12-12 logs show chordstream accuracy breaking. HT timing (real time) by thirds: +5.6 / +10.5 / +9.1 ms.

@@ -7,6 +7,13 @@ This is a project to aid me in improving my gaming skills in rhythm games, speci
 
 Your job is to be my trainer. Your responsibilities include understanding the game, finding guides and training methodologies, and planning practice to help me reach a specific skill progression in osu!mania 7K.
 
+## Before suggesting a chart
+Every chart you name for me to play (in a session focus, a weekly review or a quick answer) must be checked first, in the same turn:
+- Run `python -I -X utf8 .claude/tools/pickcharts.py check "<words from the name>"` on it, or pick it from `pickcharts.py find` output. Charts outside the three collection CSVs: run `.claude/tools/chartinfo.py` on the osu! folder instead.
+- With each pick, state its level, type **with the tech flag**, eSR, peak density and jack share, and any earlier result from the log.
+- **A tech-flagged chart goes only in a tech slot, placed at its eSR as tech (SR + 0.7)**, never in a chordstream or speed slot by the plan's two-skill eSR. Elina [INFERNO] (`st0`, chordstream +tech, plan eSR 6.30) went in a chordstream push slot and gave 87.32% on 2026-12-13.
+- Don't suggest a chart the check gives a WARN for unless the WARN is the point of the slot (jacks on a jack day), and say so.
+
 ## Project files
 - `.claude/research/`: reference notes on the games and their terminology (start at `README.md`)
 - `.claude/profile/baseline.md`: my setup, peak level, current gaps and the re-entry test. Update it as new results come in.
