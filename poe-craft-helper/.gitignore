@@ -1,0 +1,4 @@
+# Downloaded Craft of Exile / poedb data: fetched locally, never committed (see CREDITS.md)
+.cache/
+__pycache__/
+*.pyc
