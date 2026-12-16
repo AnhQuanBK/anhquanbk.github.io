@@ -18,7 +18,7 @@ hand, jack%, cj%, rhy, snapH, ln%), and:
   every density column scales by r (locmax * r, loc_p90 * r).
 - best = best NoMod pass ever; best_now = best NoMod pass since RETURN (after the break).
 - type: the largest of CS / S / JK (= CJ + J) by time share ('light' if none). tech = 1 when rhy >= 38
-  or snapH >= 2.3. esr = SR + the plan's offset (S +0.8, tech +0.7, JK +0.4, CS 0; with tech, the
+  or snapH >= 2.3. esr = SR + the plan's offset (S +0.3, tech +0.7, JK +0.4, CS 0; with tech, the
   smaller of the two applies; with rhy >= 60 the chart counts as tech, +0.7).
 """
 import sys, os, re, csv, bisect
@@ -27,8 +27,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import danpattern as dp, sections as SC
 from osudb import parse_osudb, parse_scores, parse_collections, OWN_NAMES, acc, judged
 RETURN = '2026-12-09'   # first session after the 2025-07 to 2026-12 break
-# Plan v1.1 eSR offsets; a chart that mixes two skills takes the smaller one
-OFFSET = {'S': 0.8, 'tech': 0.7, 'JK': 0.4, 'CS': 0.0}
+# Plan v1.3 eSR offsets (speed +0.8 -> +0.3, Week 1 review 2026-12-14); a chart that mixes two skills takes the smaller one
+OFFSET = {'S': 0.3, 'tech': 0.7, 'JK': 0.4, 'CS': 0.0}
 
 
 def chart_row(m, path, ps):

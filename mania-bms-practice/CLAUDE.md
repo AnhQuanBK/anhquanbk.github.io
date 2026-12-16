@@ -18,4 +18,4 @@ Every chart you name for me to play (in a session focus, a weekly review or a qu
 - `.claude/research/`: reference notes on the games and their terminology (start at `README.md`)
 - `.claude/profile/baseline.md`: my setup, peak level, current gaps and the re-entry test. Update it as new results come in.
 - `.claude/plan/training-plan.md`: the current training plan (phases, day types, rules, dan ladder). Adjust it at each weekly review.
-- `.claude/log/sessions.md`: session log and weekly reviews. File results I paste here, and keep its "Current values" table up to date.
+- `.claude/log/`: the session log, one file per plan week. `sessions.md` is the hub: the "Current values" table (keep it up to date) and an index of weeks. Each week's days and its weekly review are in `week-NN.md`; file results I paste in the current week's file.

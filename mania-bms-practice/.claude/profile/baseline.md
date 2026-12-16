@@ -168,6 +168,7 @@ Five saved plays, all NoMod, compared with the same charts before the break. Tim
 - **Day 2 evening (2026-12-10):** seven more plays (3.0–4.85★, plus Sangenshoku at HT). Pooled by local density: **on time below ~16 notes/s, +11 to +20 ms late above it**, and at the same density the last third of a map is 2–3× later than the first (fatigue). The left hand (S D F + left thumb on Space) is still 3–6 ms behind the right, mostly from the thumb: Space +10 ms at 12–16 nps against +3 for the left fingers, and +25 ms when it is a single note in a stream. Misses come mostly from thin, fast stream; chordjack is close to peak (Shiny chordjack 99.6%). Unfamiliar sl3 宵桜回廊 (4.05★) 95.90%: gate not met, C unchanged.
 - **Day 2 late set (2026-12-10), dan-practice songs:** Speed 2nd 97.65% (peak 99.18%), Tech 3rd 96.23% (peak 98.96%, still at the pre-break Tech axis level), Mizu Hasu Lv.07 97.99%, Oceanus 95.43%. Hits moved about 6 ms earlier at every density (light parts now ~−10 ms), but dense parts are still ~23 ms later than light parts, as before, and the last third of a map is still later than the first. The left thumb is late when Space is alone or with right-hand notes (+17 ms), not when it is played with the left fingers (+6.5 ms).
 - **6–7★ maps (st0–st3) are out of range for now.** Expect a fast recovery (weeks, not years), but that is an estimate to check against the log.
+- **C ≈ 5.4★ from 2026-12-16** (Week 2 Day 1), by the plan's +0.2★ rule: ≥96% on 3 new charts at eSR 5.0–5.3 on 12-13 (98.10, 98.53, 96.16%) and 12-16 (97.61, 96.61, 97.97%). Before that, C ≈ 5.2★ from the re-entry test on 12-12. At the break it was about 5.9★. Gaps at 5.4: jack speed (chordjack at ≤134 ms 70–93%, at 153–217 ms 93–99%); the 24 notes/s wall (hits +13 to +21 ms late above it, on chordstream and speed charts alike); Space played alone +16 to +20 ms late; left fingers 6–8 ms behind the right on dense charts. Details in the log.
 
 
 ## Re-entry test (to measure current state)
@@ -175,15 +176,17 @@ Play each once after a short warm-up, with **no rate mods** and **the same scrol
 
 | # | Chart (osu! stable) | SR | Peak acc | Now acc | Notes |
 |---|---|---|---|---|---|
-| 1 | Materialize Anything [7K] Black Another | 5.54 | 99.11% (2025-06) | | |
-| 2 | New World [7K] Black Another | 6.20 | 99.01% (2024-03) | | |
-| 3 | Materialize Anything [7K] Extra | 6.53 | 97.72% (2023-10) | | |
-| 4 | Alice in Misanthrope [7K] Alice in Wonderland | 6.69 | 97.63% (2023-10) | | |
-| 5 | Ascension to Heaven [7K] Elysium | 7.28 | 93.51% (2024-03) | | |
+| 1 | Materialize Anything [7K] Black Another | 5.54 | 99.11% (2025-06) | **97.00%** (2026-12-11) | −2.1%. UR 211 (peak 150), +5.4 ms. Chordjack 93.8% (peak 98.8%), chordstream 98.0% |
+| 2 | New World [7K] Black Another | 6.20 | 99.01% (2024-03) | **97.62%** (2026-12-12) | −1.4%. UR 189 (peak 143), +4.1 ms. Its short thin-stream bursts at 31 nps 85.4% (peak 95.4%); chordstream and chordjack within 0.5–1.5% |
+| 3 | Materialize Anything [7K] Extra | 6.53 | 97.72% (2023-10) | 91.20% (2026-12-12) | **Stop:** −6.5%, past the 4% rule. 77% chordjack (134 ms jacks, eSR 6.9): chordjack 89.5%, UR 323 (peak 198). Mean +6.3 ms, flat. Failed at 62% on 12-09 |
+| 4 | Alice in Misanthrope [7K] Alice in Wonderland | 6.69 | 97.63% (2023-10) | — | Not played: the test stopped at chart 3 |
+| 5 | Ascension to Heaven [7K] Elysium | 7.28 | 93.51% (2024-03) | — | Not played: the test stopped at chart 3 |
 | 6 | 7K Regular Dan 7th | 6.43 | > 96% | | 96% = pass |
 | 7 | 7K Regular Dan 10th | 7.56 | 90.63% (2025-06, survive) | | 96% = pass |
 
 Stop going up the list once accuracy falls more than about 4% below the peak. That point marks the current ceiling.
+
+**Result (2026-12-11 to 12-12):** the ceiling is between New World (6.20★, −1.4%) and Materialize Extra (6.53★, eSR 6.9 as jack, −6.5%). That set **C ≈ 5.2★**. Raised to 5.4★ on 2026-12-16 by the plan's rule (see Current state). The rows 1–5 retest is at the end of Week 4.
 
 Timing (see [the training plan](../plan/training-plan.md)): do charts 1–5 on day 2 of Week 1, after a 15-minute warm-up, not on day 1. Leave the dans (rows 6–7) for later: 7th at the end of Week 2, and 10th once 8th is passed. Repeat charts 1–5 at the end of Week 4.
 
@@ -192,5 +195,4 @@ Reference for setting **C** after the test: at the break, C was about **5.9★**
 ## Still to record
 - Whether the 8th or 9th dan runs (current courses) reached 96%. That sets the true official peak.
 - Current 7K rank and pp, from the profile page while signed in
-- Re-entry test results, with a note on which patterns felt weakest
 - Refresh the local-data sections after Week 4: re-run `tools/osudb.py` and compare the accuracy curve with the pre-break one.

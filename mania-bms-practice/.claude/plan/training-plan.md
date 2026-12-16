@@ -1,10 +1,12 @@
-# 7K rice training plan (v1.2)
+# 7K rice training plan (v1.3)
 
 Written 2026-12-09. `Start: 2026-12-09`.
 
 **v1.1 (2026-12-09):** star rating is now corrected per skill (**effective SR**, Section 1), each axis has its own ladder of dan songs (**skill anchors**, Section 5), and a dan counts as ready from its four songs, not from SR. Why: [06-dan-difficulty.md](../research/06-dan-difficulty.md) found that the dan courses rate speed and tech songs 0.7–0.8★ below the stream song of the same tier, and that SR is flat across three tech tiers.
 
 **v1.2 (2026-12-11):** the volume ramp is one step faster (player's decision). Week 2 is now 60–75 min, Week 3 about 90 min and Week 4 1.5–2 h, all in 2 blocks, so the full 1.5–2 h comes back in Week 4 instead of Week 5. Week 1 stays at 30–45 min. Why: recovery is faster than the plan assumed (familiar 5–5.5★ charts went from 6–12% to 2–3% below peak in 3 days; unfamiliar sl6 5.43★ 96.44% on Day 3), and there have been no signs of fatigue after ~115 min on Day 2 and ~60 min on Day 3. **Guardrail:** if the fatigue or pain rule in Section 1 fires, go back to the v1.1 ramp (45–60 / 60–90 / 75–120 min).
+
+**v1.3 (2026-12-14, Week 1 review, player's decision):** the **speed offset goes from +0.8 to +0.3**, re-checked at the Week 2 review. Why: 4 of 4 speed charts played like chordstream at the same raw SR plus 0.2–0.3 (zodiac ANOTHER7 4.22 → 98.10%, MK-ULTRA 5.20 → 96.08%, Remembrance 5.52 → 95.47%, Astraia 5.61 → 96.55%; chordstream Lapis 5.21 → 96.49%, QSHELL 5.74 → 96.15%). These speed charts stay mostly under 24 nps; thin stream above it is still the weak spot. The Jack day's chord-size progression stays as written (player's choice).
 
 Built from [the step 2 report](<../research/reports/7K rice training methodologies.md>) and [baseline.md](../profile/baseline.md). The tags **[C]** (community practice), **[E]** (research) and **[I]** (my inference) mean the same as in the report. Every number in this plan is a starting value. The weekly review is where we change them.
 
@@ -20,7 +22,7 @@ Built from [the step 2 report](<../research/reports/7K rice training methodologi
 
 | Rule | Value |
 |---|---|
-| Effective SR, **eSR** | SR plus an offset for the map's main skill: **speed** (thin fast streams) **+0.8**, **tech** (irregular rhythm, snap changes) **+0.7**, **jack** (chordjack, minijacks) **+0.4**, **chordstream / stamina +0**. A map that mixes two skills takes the smaller offset. Use eSR everywhere this plan says ★. [I] from the dan courses' own calibration (06-dan-difficulty.md); your own offsets may differ, and the weekly review checks them. |
+| Effective SR, **eSR** | SR plus an offset for the map's main skill: **speed** (thin fast streams) **+0.3** (v1.3; was +0.8), **tech** (irregular rhythm, snap changes) **+0.7**, **jack** (chordjack, minijacks) **+0.4**, **chordstream / stamina +0**. A map that mixes two skills takes the smaller offset. Use eSR everywhere this plan says ★. [I] from the dan courses' own calibration (06-dan-difficulty.md); your own offsets may differ, and the weekly review checks them. |
 | Comfort SR, **C** | The highest **eSR** where you currently get **≥97%**. Set it from the re-entry test, and update it every week. All the bands below hang off C. |
 | Warm-up | Maps at C−1.5 to C−1.0★, ≥98%. The first 1–2 plays of the day never count as a measure of skill. |
 | Consolidation (about 60% of plays) | Maps at C−0.3 to C★, aiming for 95–97% |
@@ -54,7 +56,7 @@ Sources: [C] midgy, Makise, matarin, Siimamu, komainu, iidx.org; [E] Duke 2009, 
 - [ ] Download the BMS converts: [5ynt3ck's pack, topic 1628820](https://osu.ppy.sh/community/forums/topics/1628820). The full pack is about 10.9 GB, so to save space take only the **Satellite** and **Stella** folders first.
 - [ ] Install [Collection Manager](https://github.com/Piotrekol/CollectionManager) and create these empty collections: `0 Warm-up`, `1 Re-entry`, `A Jack`, `B Tech`, `C Speed`, `D Endurance`, `K Knock`, `S Stamina`. Fill them as you play; Section 5 says what goes in each.
 - [x] [osu-trainer](https://github.com/FunOrange/osu-trainer) (rates on stable): **already installed and working** (player, 2026-12-11). On the first new copy, check that the OD is unchanged and the keys stay 7K. It is unmaintained since 2023.
-- [ ] Batch rates: `.claude/tools/rategen.py` (the `/rate-gen` skill) makes rate copies of one chart or a whole collection with ffmpeg, same naming as osu-trainer, OD kept. Like osu-trainer, it can also raise OD/HP (`--od`, `--hp`). **On the first copy, check the music is in sync** (MP3 can add a start delay; `--format ogg` is the fallback) and note the result here.
+- [x] Batch rates: `.claude/tools/rategen.py` (the `/rate-gen` skill) makes rate copies of one chart or a whole collection with ffmpeg, same naming as osu-trainer, OD kept. Like osu-trainer, it can also raise OD/HP (`--od`, `--hp`). **On the first copy, check the music is in sync** (MP3 can add a start delay; `--format ogg` is the fallback) and note the result here. **Checked 2026-12-16: MP3 copies are in sync.** Term of Atrophy at 0.85x matched the 1.0x play to within 1–2 ms on light notes (left −8.0 vs −8.2 ms, right −15.4 vs −13.6), so `--format ogg` isn't needed.
 - [ ] Optional: install [tosu](https://github.com/tosuapp/tosu), which shows accuracy, UR and hit error live.
 - [ ] Open [the session log](../log/sessions.md).
 
@@ -168,7 +170,7 @@ Always place a convert by its **eSR** (osu! SR plus the skill offset), not its t
 
 ## 6. Weekly review (10 minutes, on a rest day)
 
-Paste the week's log to me, or fill this in yourself in `log/sessions.md`:
+Paste the week's log to me, or fill this in yourself in the week's file (`log/week-NN.md`, its `## Week N review` section), with a one-line outcome in the Weeks table of `log/sessions.md`:
 1. New **C**? (Section 1 rule)
 2. Weakest axis: the lowest **axis level** (skill anchors, Section 5). Between tests, the axis with the lowest accuracy relative to eSR. It gets an extra slot next week.
 3. Mean hit error: if it stays more than about 3 ms early or late, fix the universal offset. Don't fix it by changing how you play.
@@ -184,5 +186,5 @@ These are untested starting values [I]. We'll test them against your log:
 - The 60/25/15 split. After two blocks, we can try 50/35/15 if C stalls while push accuracy rises.
 - Whether 1.1x overspeed bursts help. Compare the Day C maps' accuracy at 1.0x before and after.
 - The "ready when" rule: all four songs ≥96% alone before the course
-- The eSR offsets (+0.8 speed, +0.7 tech, +0.4 jack). After 4 weeks, compare your accuracy by axis at the same eSR. If one axis stays 1%+ below the others, either its offset is too small for you or it is a real weakness; the anchor test tells them apart.
+- The eSR offsets (+0.3 speed since v1.3, +0.7 tech, +0.4 jack). After 4 weeks, compare your accuracy by axis at the same eSR. If one axis stays 1%+ below the others, either its offset is too small for you or it is a real weakness; the anchor test tells them apart.
 - Your sl/st ↔ SR calibration

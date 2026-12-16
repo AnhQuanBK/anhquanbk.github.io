@@ -6,12 +6,12 @@ Usage (from the project root):
   python -I -X utf8 .claude/tools/pickcharts.py find --axis speed --esr 6.2 6.4 --lv sl7 sl8 sl9
 
 Reads research/research_notes/{stratosphere,orbital-space,sea-of-stars}-charts.csv (made by collscan.py) and the
-session log (log/sessions.md). No osu! folder needed. Charts outside those three collections (osu! maps, dan
+session log (log/week-*.md). No osu! folder needed. Charts outside those three collections (osu! maps, dan
 packs) are not in the CSVs: run chartinfo.py on them instead.
 
 check  Every word of each query must appear in the chart's title (case-insensitive). For each match it prints
        type and tech flag, eSR by the plan's rule and as tech, rhythm (rhy, snapH), density, section shares,
-       chordjack share, LN, BPM changes, plays from the CSV, and the rows of log/sessions.md that name it.
+       chordjack share, LN, BPM changes, plays from the CSV, and the log rows (log/week-*.md) that name it.
        WARN lines name what would make the chart wrong for a slot.
 find   Candidates for one axis in an eSR range, sorted by eSR. Leaves out by default: tech-flagged charts
        (unless --axis tech or --tech), BPM changes > 10%, LN > --max-ln %, osu-trainer rate copies.
@@ -23,12 +23,12 @@ find   Candidates for one axis in an eSR range, sorted by eSR. Leaves out by def
 Type gets "+jacks" (and check a WARN) when >= 10% of the time is jack bars or >= 5% of notes are chordjack.
 The CSVs' plays / best columns are as of their last collscan.py run; the log rows are current.
 """
-import sys, os, re, csv, argparse, unicodedata
+import sys, os, re, csv, argparse, unicodedata, glob
 sys.stdout.reconfigure(encoding='utf-8')
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)  # .claude
 COLLS = [('Stratosphere', 'stratosphere'), ('Orbital Space', 'orbital-space'), ('Sea of Stars', 'sea-of-stars')]
-LOG = os.path.join(ROOT, 'log', 'sessions.md')
+LOG_GLOB = os.path.join(ROOT, 'log', 'week-*.md')  # one file per plan week; log/sessions.md is the hub
 TECH_OFF = 0.7
 NUM = ['sr', 'plays', 'best', 'best_now', 'len', 'bpm', 'bpmvar', 'nps', 'chord', 'hand', 'jack', 'cj', 'rhy', 'snapH',
        'ln', 'locmax', 'f16', 'f19', 'CS', 'CJ', 'J', 'S', 'light', 'tech', 'esr']
@@ -70,15 +70,16 @@ def split_name(name):
 
 
 def log_rows():
-    """Table rows of sessions.md with the date of the Day heading above them."""
-    if not os.path.isfile(LOG): return []
-    rows, date = [], '?'
-    for line in open(LOG, encoding='utf-8'):
-        h = re.match(r'^###\s+Day\s+\d+\s+\S+\s+(\d{4}-\d{2}-\d{2})', line)
-        if h: date = h.group(1); continue
-        if line.startswith('|') and not line.startswith('|---'):
-            cells = [c.strip() for c in line.strip().strip('|').split('|')]
-            if len(cells) >= 5: rows.append((date, cells))
+    """Table rows of the week logs (log/week-*.md) with the date of the Day heading above them."""
+    rows = []
+    for path in sorted(glob.glob(LOG_GLOB)):
+        date = '?'
+        for line in open(path, encoding='utf-8'):
+            h = re.match(r'^#{2,3}\s+Day\s+\d+\s+\S+\s+(\d{4}-\d{2}-\d{2})', line)
+            if h: date = h.group(1); continue
+            if line.startswith('|') and not line.startswith('|---'):
+                cells = [c.strip() for c in line.strip().strip('|').split('|')]
+                if len(cells) >= 5: rows.append((date, cells))
     return rows
 
 

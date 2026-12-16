@@ -11,7 +11,7 @@
 
 ## How to read the tables
 
-The columns shared with Stratosphere (SR, eSR, Type, BPM, nps, Chord, Peak, ≥16 / ≥19 %, CS / S / JK %, Thumb/min, Best / now) are explained in [08-stratosphere-charts.md](08-stratosphere-charts.md#how-to-read-the-tables). Short version: eSR = SR + skill offset (stream +0.8, tech +0.7, jack +0.4, chordstream 0); Peak = densest ±1 s window in notes/s; 16 notes/s is where hits went late on 2026-12-10.
+The columns shared with Stratosphere (SR, eSR, Type, BPM, nps, Chord, Peak, ≥16 / ≥19 %, CS / S / JK %, Thumb/min, Best / now) are explained in [08-stratosphere-charts.md](08-stratosphere-charts.md#how-to-read-the-tables). Short version: eSR = SR + skill offset (stream +0.3 since plan v1.3, tech +0.7, jack +0.4, chordstream 0); Peak = densest ±1 s window in notes/s; 16 notes/s is where hits went late on 2026-12-10.
 
 | Rate column | Meaning |
 |---|---|
@@ -33,13 +33,13 @@ The columns shared with Stratosphere (SR, eSR, Type, BPM, nps, Chord, Peak, ≥1
 <!-- BEGIN:STATS -->
 | Level | Charts | Never played | Median SR | Median eSR | Type mix (CS / stream / jack) | Tech flag | Median peak | Notes ≥16 nps | Played, median best NoMod |
 |---|---|---|---|---|---|---|---|---|---|
-| sl7 | 72 | 30 | 5.59 | 5.85 | 52 / 13 / 7 | 15 | 30.5 | 81% | 42, 97.19% |
-| sl8 | 77 | 31 | 5.82 | 5.93 | 63 / 9 / 5 | 8 | 31.5 | 86% | 46, 96.60% |
+| sl7 | 72 | 30 | 5.59 | 5.73 | 52 / 13 / 7 | 15 | 30.5 | 81% | 42, 97.19% |
+| sl8 | 77 | 31 | 5.82 | 5.87 | 63 / 9 / 5 | 8 | 31.5 | 86% | 46, 96.60% |
 | sl9 | 56 | 34 | 5.97 | 5.99 | 46 / 4 / 5 | 7 | 32.0 | 86% | 22, 96.28% |
-| sl10 | 71 | 35 | 6.03 | 6.12 | 61 / 5 / 5 | 11 | 32.0 | 87% | 36, 96.10% |
-| sl11 | 74 | 34 | 6.24 | 6.39 | 55 / 10 / 9 | 8 | 33.8 | 86% | 40, 95.41% |
-| sl12 | 97 | 54 | 6.33 | 6.44 | 78 / 11 / 8 | 19 | 34.5 | 87% | 43, 94.47% |
-| **All** | 447 | 218 | 6.03 | 6.17 | 355 / 52 / 39 | 68 | 32.5 | 86% | 229, 96.15% |
+| sl10 | 71 | 35 | 6.03 | 6.04 | 61 / 5 / 5 | 11 | 32.0 | 87% | 36, 96.10% |
+| sl11 | 74 | 34 | 6.24 | 6.31 | 55 / 10 / 9 | 8 | 33.8 | 86% | 40, 95.41% |
+| sl12 | 97 | 54 | 6.33 | 6.42 | 78 / 11 / 8 | 19 | 34.5 | 87% | 43, 94.47% |
+| **All** | 447 | 218 | 6.03 | 6.10 | 355 / 52 / 39 | 68 | 32.5 | 86% | 229, 96.15% |
 <!-- END:STATS -->
 
 - **Every level is dense.** The median peak is 30.5–34.5 notes/s, and 81–87% of notes sit in ≥16 notes/s windows. The median wall rate across the collection is 0.60x.
@@ -59,13 +59,13 @@ Never-played charts without BPM changes (188), counted by how many land in the c
 
 | C | 1.0x | 0.95x | 0.9x | 0.85x | 0.8x | 0.75x (HT) |
 |---|---|---|---|---|---|---|
-| **4.1 (now)** | 0 | 0 | 0 | 0 | 0 | 4 |
-| 4.5 | 0 | 0 | 1 | 4 | 5 | 20 |
-| 5.0 | 3 | 3 | 7 | 21 | 34 | 62 |
-| 5.5 | 12 | 19 | 32 | 60 | 56 | 24 |
-| 5.9 (pre-break) | 25 | 48 | 49 | 34 | 21 | 8 |
+| **4.1 (now)** | 0 | 0 | 1 | 1 | 0 | 3 |
+| 4.5 | 1 | 1 | 1 | 3 | 5 | 22 |
+| 5.0 | 2 | 2 | 8 | 23 | 44 | 64 |
+| 5.5 | 13 | 23 | 40 | 60 | 52 | 22 |
+| 5.9 (pre-break) | 35 | 47 | 46 | 33 | 15 | 6 |
 
-- **At the current C (≈4.1), Orbital Space is push material, not consolidation material.** Only 4 never-played charts reach the consolidation band, and only at HT. But **64 never-played charts sit in the push band (eSR 4.9–5.3) at HT**, 50 at 0.85x and 27 at 0.9x.
+- **At the current C (≈4.1), Orbital Space is push material, not consolidation material.** Only 5 never-played charts reach the consolidation band (3 at HT, 1 at 0.85x, 1 at 0.9x). But **62 never-played charts sit in the push band (eSR 4.9–5.3) at HT**, 59 at 0.85x and 33 at 0.9x.
 - **It opens up for consolidation at C ≈ 5.0 with 0.8–0.85x**, and at C ≈ 5.5 with 0.85–0.9x. At the pre-break level (5.9) it is mostly native-rate material again.
 - **Jack:** at C ≈ 4.1, no jack chart here reaches consolidation even at HT. **16 jack charts land in the push band (4.9–5.3) at HT**, 9 at 0.8x and 7 at 0.85x: usable now as knock targets on Day A. For jack consolidation at the current level, keep using the Jack dan practice pack and the `7k Jack Maps` sets. At C ≈ 5.0, 8 jack charts reach consolidation at HT and 3 at 0.85x.
 
@@ -83,7 +83,6 @@ No rate tool needed. Sorted by type, then eSR at 0.75x.
 | 4.90 | 3.98 | 4.90 | 4.53 / 4.35 / 3.98 | 0.75x | 0.70x | chordstream | 123 | 142 | 16.8 | 2.18 | 27.5 / 22.0 | 81 / 31 | 67 / 6 / 5 | 41 |  | 38k - レトロモダンの玩具工場 [INSANE] |
 | 4.10 | 3.30 | 4.80 | 4.48 / 4.32 / 4.00 | 0.75x | 1.0x | chordstream +tech | 130 | 118 | 14.8 | 2.06 | 19.5 / 18.0 | 69 / 3 | 67 / 17 / 0 | 24 |  | 七草くりむ mov.都森れん obj.Mary_Sue - IDOLL [DOLLISH] |
 | 5.12 | 4.07 | 5.12 | 4.70 / 4.48 / 4.06 | 0.75x | 0.75x | chordstream | 128 | 136 | 17.6 | 2.17 | 26.0 / 23.5 | 80 / 67 | 45 / 1 / 14 | 48 |  | crossworld / obj. Lennon - Zero Feet [INSANE] |
-| 4.08 | 3.19 | 4.88 | 4.52 / 4.35 / 3.99 | 0.75x | 0.95x | stream | 190 | 141 | 15.6 | 1.08 | 20.5 / 19.5 | 87 / 78 | 0 / 75 / 0 | 153 |  | mitssi feat. SeeU obj:goe - あなた [Delay24] |
 
 ### Push at 1.0x: never played, eSR 4.9–5.3
 
@@ -152,29 +151,29 @@ Sorted by peak, lowest first. At the wall rate the densest moment drops to ≤19
 
 | SR | HT SR | eSR | eSR at 0.9 / 0.85 / 0.75x | Rate → C | Wall rate | Type | BPM | Len s | nps | Chord | Peak / p90 | ≥16 / ≥19 % | CS / S / JK % | Thumb/min | Best / now | Chart |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 4.08 | 3.19 | 4.88 | 4.52 / 4.35 / 3.99 | 0.75x | 0.95x | stream | 190 | 141 | 15.6 | 1.08 | 20.5 / 19.5 | 87 / 78 | 0 / 75 / 0 | 153 |  | mitssi feat. SeeU obj:goe - あなた [Delay24] |
-| 5.31 | 4.19 | 6.01 | 5.56 / 5.34 / 4.90 | <0.6x | 0.70x | stream +tech | 200 | 112 | 15.7 | 1.57 | 27.0 / 26.0 | 86 / 82 | 1 / 56 / 0 | 76 |  | uet / obj.rat + C4 - Anarchist [Autonomism] |
-| 5.38 | 4.26 | 6.18 | 5.73 / 5.51 / 5.06 | <0.6x | 0.70x | stream | 190 | 111 | 17.6 | 1.70 | 27.5 / 26.5 | 76 / 67 | 17 / 33 / 0 | 82 |  | しらいし - XIX [MM] |
-| 5.11 | 4.05 | 5.91 | 5.48 / 5.27 / 4.85 | <0.6x | 0.70x | stream | 208 | 83 | 17.4 | 1.34 | 27.5 / 24.0 | 74 / 50 | 2 / 57 / 0 | 111 |  | DJ Ash Ketchum / obj : LindBlum - LOSTSILVER .EXE |
-| 5.39 | 4.28 | 6.09 | 5.65 / 5.42 / 4.98 | <0.6x | 0.65x | stream +tech | 96 | 142 | 17.3 | 1.53 | 28.5 / 25.0 | 75 / 67 | 1 / 43 / 1 | 102 |  | qfeileadh＆レゾナンスもえこ - Psalms ～魂の還るばしょ～ [SP INSANE] |
-| 5.45 | 4.29 | 6.25 | 5.79 / 5.56 / 5.10 | <0.6x | 0.65x | stream | 220 | 140 | 17.5 | 1.79 | 28.5 / 26.0 | 86 / 75 | 25 / 31 / 1 | 63 |  | ROKINA - キミとボクへの葬送歌 [Requiem] |
-| 5.90 | 4.69 | 6.70 | 6.22 / 5.97 / 5.49 | <0.6x | 0.65x | stream | 208 | 166 | 18.1 | 1.97 | 28.5 / 26.0 | 82 / 78 | 9 / 31 / 11 | 56 |  | SP-# - tinnitus -7 Minether- |
-| 5.36 | 4.30 | 6.06 | 5.64 / 5.43 / 5.00 | <0.6x | 0.65x | stream +tech | 158 | 112 | 16.1 | 1.52 | 29.0 / 24.0 | 74 / 55 | 13 / 44 / 0 | 86 |  | Sobrem feat.Sound piercer - HoneyButterBass [Toxic] |
-| 5.52 | 4.34 | 6.32 | 5.85 / 5.62 / 5.15 | <0.6x | 0.65x | stream | 180 | 128 | 16.6 | 1.83 | 29.5 / 27.0 | 92 / 79 | 18 / 49 / 0 | 60 |  | Lian - Remembrance [INSANE] |
-| 5.52 | 4.45 | 6.22 | 5.79 / 5.58 / 5.15 | <0.6x | 0.65x | stream +tech | 210 | 93 | 18.8 | 1.84 | 29.5 / 26.0 | 88 / 64 | 26 / 37 / 18 | 59 |  | Se-U-Ra - LOSHAXI -Hopeless- |
-| 5.44 | 4.35 | 6.24 | 5.80 / 5.59 / 5.15 | <0.6x | 0.65x | stream | 242 | 125 | 18.7 | 1.89 | 29.5 / 26.0 | 93 / 72 | 24 / 25 / 14 | 69 |  | psi - EVERLASTING HAPPiNESS↑ [INSANE] |
-| 5.49 | 4.39 | 6.29 | 5.85 / 5.63 / 5.18 | <0.6x | 0.65x | stream | 185 | 146 | 16.2 | 1.72 | 30.0 / 24.5 | 81 / 68 | 14 / 42 / 0 | 68 |  | Ark-Z  Illustration by 春雨 / obj:BAECON - Singing of Night birds [SKY] |
-| 5.69 | 4.65 | 6.49 | 6.07 / 5.86 / 5.45 | <0.6x | 0.60x | stream | 220 | 139 | 13.9 | 1.94 | 31.0 / 25.5 | 73 / 58 | 9 / 21 / 12 | 44 |  | NASA / ZUN - marchendreams.（BMS edit） [7key Grimoire] |
-| 5.59 | 4.40 | 6.39 | 5.91 / 5.68 / 5.20 | <0.6x | 0.60x | stream | 210 | 137 | 19.8 | 1.86 | 31.0 / 26.5 | 88 / 82 | 24 / 30 / 2 | 74 |  | ZUN remixed by LeaF - Armageddon -Luna- |
-| 5.92 | 4.69 | 6.62 | 6.13 / 5.88 / 5.39 | <0.6x | 0.60x | stream +tech | 220 | 131 | 17.8 | 1.93 | 31.0 / 27.0 | 86 / 82 | 26 / 31 / 3 | 52 |  | Cataclysmic Order - VENDeTTA [INSANE] |
-| 5.96 | 4.72 | 6.75 | 6.26 / 6.01 / 5.52 | <0.6x | 0.60x | stream | 230 | 136 | 18.4 | 1.70 | 32.0 / 27.0 | 74 / 65 | 17 / 33 / 1 | 65 |  | 3034 / obj.siokaze - NS18 [ANOTHER+] |
-| 6.18 | 4.85 | 6.88 | 6.35 / 6.08 / 5.55 | <0.6x | 0.60x | stream +tech | 193 | 115 | 15.0 | 1.47 | 32.5 / 30.5 | 82 / 73 | 12 / 35 / 1 | 80 |  | 風鈴奏 - Rhadamanthys[7A] |
-| 6.26 | 5.05 | 7.06 | 6.58 / 6.34 / 5.85 | <0.6x | 0.55x | stream | 250 | 135 | 17.7 | 1.69 | 33.0 / 27.0 | 83 / 77 | 10 / 39 / 0 | 63 |  | 11.Soccer Team - ドキッ！けふぃーとひ・み・つｖのサッカータイム☆☆ニャホニャホしても、いいんですよ･･･？　～KEFIFAワールドカップ編 We love 汚滝健太郎～ |
-| 5.98 | 4.68 | 6.78 | 6.26 / 6.00 / 5.48 | <0.6x | 0.55x | stream | 228 | 122 | 17.3 | 2.02 | 33.0 / 30.0 | 67 / 58 | 19 / 21 / 0 | 60 |  | 激辛マニア /差分赤い人 - Deublithick[HARDEST] |
+| 4.08 | 3.19 | 4.38 | 4.02 / 3.85 / 3.49 | 0.90x | 0.95x | stream | 190 | 141 | 15.6 | 1.08 | 20.5 / 19.5 | 87 / 78 | 0 / 75 / 0 | 153 |  | mitssi feat. SeeU obj:goe - あなた [Delay24] |
+| 5.31 | 4.19 | 5.61 | 5.16 / 4.94 / 4.50 | 0.65x | 0.70x | stream +tech | 200 | 112 | 15.7 | 1.57 | 27.0 / 26.0 | 86 / 82 | 1 / 56 / 0 | 76 |  | uet / obj.rat + C4 - Anarchist [Autonomism] |
+| 5.38 | 4.26 | 5.68 | 5.23 / 5.01 / 4.56 | 0.60x | 0.70x | stream | 190 | 111 | 17.6 | 1.70 | 27.5 / 26.5 | 76 / 67 | 17 / 33 / 0 | 82 |  | しらいし - XIX [MM] |
+| 5.11 | 4.05 | 5.41 | 4.98 / 4.77 / 4.35 | 0.65x | 0.70x | stream | 208 | 83 | 17.4 | 1.34 | 27.5 / 24.0 | 74 / 50 | 2 / 57 / 0 | 111 |  | DJ Ash Ketchum / obj : LindBlum - LOSTSILVER .EXE |
+| 5.39 | 4.28 | 5.69 | 5.25 / 5.02 / 4.58 | 0.60x | 0.65x | stream +tech | 96 | 142 | 17.3 | 1.53 | 28.5 / 25.0 | 75 / 67 | 1 / 43 / 1 | 102 |  | qfeileadh＆レゾナンスもえこ - Psalms ～魂の還るばしょ～ [SP INSANE] |
+| 5.45 | 4.29 | 5.75 | 5.29 / 5.06 / 4.60 | 0.60x | 0.65x | stream | 220 | 140 | 17.5 | 1.79 | 28.5 / 26.0 | 86 / 75 | 25 / 31 / 1 | 63 |  | ROKINA - キミとボクへの葬送歌 [Requiem] |
+| 5.90 | 4.69 | 6.20 | 5.72 / 5.47 / 4.99 | <0.6x | 0.65x | stream | 208 | 166 | 18.1 | 1.97 | 28.5 / 26.0 | 82 / 78 | 9 / 31 / 11 | 56 |  | SP-# - tinnitus -7 Minether- |
+| 5.36 | 4.30 | 5.66 | 5.24 / 5.03 / 4.61 | 0.60x | 0.65x | stream +tech | 158 | 112 | 16.1 | 1.52 | 29.0 / 24.0 | 74 / 55 | 13 / 44 / 0 | 86 |  | Sobrem feat.Sound piercer - HoneyButterBass [Toxic] |
+| 5.52 | 4.34 | 5.82 | 5.35 / 5.12 / 4.65 | 0.60x | 0.65x | stream | 180 | 128 | 16.6 | 1.83 | 29.5 / 27.0 | 92 / 79 | 18 / 49 / 0 | 60 |  | Lian - Remembrance [INSANE] |
+| 5.52 | 4.45 | 5.82 | 5.39 / 5.18 / 4.75 | <0.6x | 0.65x | stream +tech | 210 | 93 | 18.8 | 1.84 | 29.5 / 26.0 | 88 / 64 | 26 / 37 / 18 | 59 |  | Se-U-Ra - LOSHAXI -Hopeless- |
+| 5.44 | 4.35 | 5.74 | 5.30 / 5.09 / 4.65 | 0.60x | 0.65x | stream | 242 | 125 | 18.7 | 1.89 | 29.5 / 26.0 | 93 / 72 | 24 / 25 / 14 | 69 |  | psi - EVERLASTING HAPPiNESS↑ [INSANE] |
+| 5.49 | 4.39 | 5.79 | 5.35 / 5.13 / 4.68 | 0.60x | 0.65x | stream | 185 | 146 | 16.2 | 1.72 | 30.0 / 24.5 | 81 / 68 | 14 / 42 / 0 | 68 |  | Ark-Z  Illustration by 春雨 / obj:BAECON - Singing of Night birds [SKY] |
+| 5.69 | 4.65 | 5.99 | 5.57 / 5.36 / 4.95 | <0.6x | 0.60x | stream | 220 | 139 | 13.9 | 1.94 | 31.0 / 25.5 | 73 / 58 | 9 / 21 / 12 | 44 |  | NASA / ZUN - marchendreams.（BMS edit） [7key Grimoire] |
+| 5.59 | 4.40 | 5.89 | 5.41 / 5.18 / 4.70 | 0.60x | 0.60x | stream | 210 | 137 | 19.8 | 1.86 | 31.0 / 26.5 | 88 / 82 | 24 / 30 / 2 | 74 |  | ZUN remixed by LeaF - Armageddon -Luna- |
+| 5.92 | 4.69 | 6.22 | 5.73 / 5.48 / 4.99 | <0.6x | 0.60x | stream +tech | 220 | 131 | 17.8 | 1.93 | 31.0 / 27.0 | 86 / 82 | 26 / 31 / 3 | 52 |  | Cataclysmic Order - VENDeTTA [INSANE] |
+| 5.96 | 4.72 | 6.25 | 5.76 / 5.51 / 5.02 | <0.6x | 0.60x | stream | 230 | 136 | 18.4 | 1.70 | 32.0 / 27.0 | 74 / 65 | 17 / 33 / 1 | 65 |  | 3034 / obj.siokaze - NS18 [ANOTHER+] |
+| 6.18 | 4.85 | 6.48 | 5.95 / 5.68 / 5.15 | <0.6x | 0.60x | stream +tech | 193 | 115 | 15.0 | 1.47 | 32.5 / 30.5 | 82 / 73 | 12 / 35 / 1 | 80 |  | 風鈴奏 - Rhadamanthys[7A] |
+| 6.26 | 5.05 | 6.56 | 6.08 / 5.84 / 5.35 | <0.6x | 0.55x | stream | 250 | 135 | 17.7 | 1.69 | 33.0 / 27.0 | 83 / 77 | 10 / 39 / 0 | 63 |  | 11.Soccer Team - ドキッ！けふぃーとひ・み・つｖのサッカータイム☆☆ニャホニャホしても、いいんですよ･･･？　～KEFIFAワールドカップ編 We love 汚滝健太郎～ |
+| 5.98 | 4.68 | 6.28 | 5.76 / 5.50 / 4.98 | <0.6x | 0.55x | stream | 228 | 122 | 17.3 | 2.02 | 33.0 / 30.0 | 67 / 58 | 19 / 21 / 0 | 60 |  | 激辛マニア /差分赤い人 - Deublithick[HARDEST] |
 | 6.27 | 4.94 | 6.97 | 6.44 / 6.17 / 5.64 | <0.6x | 0.55x | stream +tech | 90 | 133 | 16.4 | 1.76 | 34.5 / 31.5 | 85 / 81 | 9 / 24 / 6 | 60 |  | w_tre - mom [サレン] |
-| 6.08 | 4.81 | 6.78 | 6.27 / 6.02 / 5.51 | <0.6x | 0.55x | stream +tech | 1 | 145 | 15.1 | 1.81 | 35.0 / 29.5 | 85 / 77 | 2 / 4 / 2 | 57 |  | 紅蓮月影 - Andro [F] |
-| 6.15 | 5.08 | 6.95 | 6.52 / 6.31 / 5.88 | <0.6x | 0.50x | stream | 200 | 105 | 19.5 | 1.90 | 36.5 / 29.0 | 86 / 76 | 25 / 38 / 0 | 75 |  | wa. / 百舌谷 obj:kuro - Black Lotus [SP CHALLENGER+] |
-| 6.67 | 5.25 | 7.37 | 6.80 / 6.52 / 5.96 | <0.6x | 0.50x | stream +tech | 185 | 127 | 16.6 | 1.49 | 37.5 / 32.5 | 79 / 66 | 18 / 33 / 0 | 84 |  | Jun Kuroda - Terpsichore [Li] |
+| 6.08 | 4.81 | 6.38 | 5.87 / 5.62 / 5.11 | <0.6x | 0.55x | stream +tech | 1 | 145 | 15.1 | 1.81 | 35.0 / 29.5 | 85 / 77 | 2 / 4 / 2 | 57 |  | 紅蓮月影 - Andro [F] |
+| 6.15 | 5.08 | 6.45 | 6.02 / 5.81 / 5.38 | <0.6x | 0.50x | stream | 200 | 105 | 19.5 | 1.90 | 36.5 / 29.0 | 86 / 76 | 25 / 38 / 0 | 75 |  | wa. / 百舌谷 obj:kuro - Black Lotus [SP CHALLENGER+] |
+| 6.67 | 5.25 | 6.97 | 6.40 / 6.12 / 5.56 | <0.6x | 0.50x | stream +tech | 185 | 127 | 16.6 | 1.49 | 37.5 / 32.5 | 79 / 66 | 18 / 33 / 0 | 84 |  | Jun Kuroda - Terpsichore [Li] |
 
 ### Chordstream: never played, lowest eSR
 
@@ -222,19 +221,19 @@ Sorted by eSR.
 | 5.42 | 4.29 | 5.42 | 4.97 / 4.74 / 4.28 | 0.70x | 0.65x | chordstream +tech | 165 | 128 | 19.3 | 2.05 | 30.0 / 27.0 | 91 / 82 | 40 / 27 / 7 | 68 |  | LisicA - イナリッチ [MONEY] |
 | 5.48 | 4.29 | 5.48 | 5.00 / 4.76 / 4.29 | 0.70x | 0.65x | chordstream +tech | 170 | 162 | 17.7 | 1.57 | 29.5 / 27.5 | 76 / 72 | 24 / 24 / 0 | 81 |  | ルゼ ☆ えみゅう。 ☆ 石王マサト - 運命論 [Atropos] |
 | 5.58 | 4.44 | 5.58 | 5.12 / 4.89 / 4.43 | 0.65x | 0.60x | chordstream +tech | 162 | 109 | 13.7 | 1.81 | 32.0 / 26.0 | 71 / 51 | 22 / 22 / 1 | 50 |  | U.P. - Sylvie [Teaching Feeling] |
+| 5.31 | 4.19 | 5.61 | 5.16 / 4.94 / 4.50 | 0.65x | 0.70x | stream +tech | 200 | 112 | 15.7 | 1.57 | 27.0 / 26.0 | 86 / 82 | 1 / 56 / 0 | 76 |  | uet / obj.rat + C4 - Anarchist [Autonomism] |
 | 5.65 | 4.52 | 5.65 | 5.20 / 4.97 / 4.52 | 0.65x | 0.65x | chordstream +tech | 190 | 137 | 14.3 | 1.83 | 30.0 / 27.0 | 76 / 65 | 3 / 2 / 1 | 47 |  | MALVA. vs. Venstant - Spiritoso Killer[SP DEATH] |
+| 5.36 | 4.30 | 5.66 | 5.24 / 5.03 / 4.61 | 0.60x | 0.65x | stream +tech | 158 | 112 | 16.1 | 1.52 | 29.0 / 24.0 | 74 / 55 | 13 / 44 / 0 | 86 |  | Sobrem feat.Sound piercer - HoneyButterBass [Toxic] |
 | 5.66 | 4.54 | 5.66 | 5.21 / 4.99 / 4.54 | 0.65x | 0.60x | chordstream +tech | 260 | 138 | 18.6 | 1.95 | 31.5 / 26.0 | 92 / 68 | 42 / 24 / 10 | 60 |  | 菊田研究所/lactate - Free Hand zero [ANOTHER*] |
+| 5.39 | 4.28 | 5.69 | 5.25 / 5.02 / 4.58 | 0.60x | 0.65x | stream +tech | 96 | 142 | 17.3 | 1.53 | 28.5 / 25.0 | 75 / 67 | 1 / 43 / 1 | 102 |  | qfeileadh＆レゾナンスもえこ - Psalms ～魂の還るばしょ～ [SP INSANE] |
+| 5.52 | 4.45 | 5.82 | 5.39 / 5.18 / 4.75 | <0.6x | 0.65x | stream +tech | 210 | 93 | 18.8 | 1.84 | 29.5 / 26.0 | 88 / 64 | 26 / 37 / 18 | 59 |  | Se-U-Ra - LOSHAXI -Hopeless- |
 | 5.84 | 4.71 | 5.84 | 5.39 / 5.16 / 4.70 | 0.60x | 0.60x | chordstream +tech | 145 | 142 | 15.0 | 2.15 | 30.5 / 27.5 | 76 / 65 | 19 / 6 / 17 | 55 |  | saaa - Time shrinker [INSANE] |
 | 5.87 | 4.78 | 5.87 | 5.44 / 5.22 / 4.78 | <0.6x | 0.60x | chordstream +tech | 136 | 159 | 15.6 | 1.94 | 32.0 / 25.5 | 66 / 51 | 33 / 17 / 2 | 56 |  | MALVA. - Heilenwelt [SP N/A] |
 | 5.89 | 4.63 | 5.89 | 5.39 / 5.13 / 4.63 | 0.60x | 0.60x | chordstream +tech | 160 | 129 | 19.4 | 2.12 | 31.0 / 28.5 | 94 / 87 | 34 / 10 / 9 | 64 |  | qfeileadh - シレノ [CATACLYSM] |
 | 5.91 | 4.67 | 5.91 | 5.41 / 5.17 / 4.67 | 0.60x | 0.60x | chordstream +tech | 186 | 103 | 24.0 | 2.69 | 31.0 / 29.0 | 98 / 98 | 87 / 0 / 1 | 47 |  | Atomic Sphere / obj : Mary_Sue - Amaranth [SILLY] |
-| 5.31 | 4.19 | 6.01 | 5.56 / 5.34 / 4.90 | <0.6x | 0.70x | stream +tech | 200 | 112 | 15.7 | 1.57 | 27.0 / 26.0 | 86 / 82 | 1 / 56 / 0 | 76 |  | uet / obj.rat + C4 - Anarchist [Autonomism] |
 | 6.03 | 4.76 | 6.03 | 5.52 / 5.27 / 4.77 | 0.60x | 0.55x | chordstream +tech | 165 | 144 | 17.4 | 2.18 | 33.0 / 30.5 | 88 / 85 | 54 / 0 / 0 | 43 |  | NS-Factory / obj.siokaze - MASAMUNE [MANIAQ] |
-| 5.36 | 4.30 | 6.06 | 5.64 / 5.43 / 5.00 | <0.6x | 0.65x | stream +tech | 158 | 112 | 16.1 | 1.52 | 29.0 / 24.0 | 74 / 55 | 13 / 44 / 0 | 86 |  | Sobrem feat.Sound piercer - HoneyButterBass [Toxic] |
 | 6.08 | 4.79 | 6.08 | 5.56 / 5.31 / 4.79 | 0.60x | 0.60x | chordstream +tech | 203 | 125 | 17.3 | 1.83 | 32.0 / 29.0 | 83 / 77 | 28 / 20 / 3 | 64 |  | xi / selene. - Bad Elixir -Eclipse- |
-| 5.39 | 4.28 | 6.09 | 5.65 / 5.42 / 4.98 | <0.6x | 0.65x | stream +tech | 96 | 142 | 17.3 | 1.53 | 28.5 / 25.0 | 75 / 67 | 1 / 43 / 1 | 102 |  | qfeileadh＆レゾナンスもえこ - Psalms ～魂の還るばしょ～ [SP INSANE] |
 | 6.21 | 4.98 | 6.21 | 5.72 / 5.47 / 4.98 | <0.6x | 0.60x | chordstream +tech | 172 | 137 | 15.4 | 2.48 | 32.0 / 27.5 | 76 / 54 | 23 / 1 / 13 | 38 |  | plastic feat.サキト / obj:sarada - ひつぎとふたご [逝] |
-| 5.52 | 4.45 | 6.22 | 5.79 / 5.58 / 5.15 | <0.6x | 0.65x | stream +tech | 210 | 93 | 18.8 | 1.84 | 29.5 / 26.0 | 88 / 64 | 26 / 37 / 18 | 59 |  | Se-U-Ra - LOSHAXI -Hopeless- |
 | 5.52 | 4.39 | 6.22 | 5.77 / 5.54 / 5.09 | <0.6x | 0.65x | chordstream +tech | 315 | 134 | 19.5 | 2.38 | 28.5 / 25.5 | 92 / 81 | 61 / 2 / 6 | 35 |  | FALL feat. yufu_sekka - Goodbye My Phantasia [HAMUPOP] |
 
 13 more match; filter the CSV.
@@ -250,39 +249,39 @@ Sorted by SR within each level.
 
 | SR | HT SR | eSR | eSR at 0.9 / 0.85 / 0.75x | Rate → C | Wall rate | Type | BPM | Len s | nps | Chord | Peak / p90 | ≥16 / ≥19 % | CS / S / JK % | Thumb/min | Best / now | Chart |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 4.08 | 3.19 | 4.88 | 4.52 / 4.35 / 3.99 | 0.75x | 0.95x | stream | 190 | 141 | 15.6 | 1.08 | 20.5 / 19.5 | 87 / 78 | 0 / 75 / 0 | 153 |  | mitssi feat. SeeU obj:goe - あなた [Delay24] |
+| 4.08 | 3.19 | 4.38 | 4.02 / 3.85 / 3.49 | 0.90x | 0.95x | stream | 190 | 141 | 15.6 | 1.08 | 20.5 / 19.5 | 87 / 78 | 0 / 75 / 0 | 153 |  | mitssi feat. SeeU obj:goe - あなた [Delay24] |
 | 4.10 | 3.30 | 4.80 | 4.48 / 4.32 / 4.00 | 0.75x | 1.0x | chordstream +tech | 130 | 118 | 14.8 | 2.06 | 19.5 / 18.0 | 69 / 3 | 67 / 17 / 0 | 24 |  | 七草くりむ mov.都森れん obj.Mary_Sue - IDOLL [DOLLISH] |
 | 4.89 | 3.97 | 4.89 | 4.52 / 4.33 / 3.96 | 0.75x | 0.75x | chordstream | 271 | 127 | 14.8 | 2.09 | 25.5 / 22.5 | 74 / 62 | 34 / 7 / 13 | 34 | 97.94 | 立秋 feat.ちょこ/obj:wak - プナイプナイせんそう[LITTLE DAEMON] |
-| 5.16 | 4.13 | 5.86 | 5.45 / 5.25 / 4.84 | <0.6x | 0.65x | stream +tech | 212 | 139 | 16.7 | 1.92 | 29.0 / 23.5 | 78 / 61 | 29 / 34 / 3 | 50 | 97.28 | uma vs. モリモリあつし - Re:End of a Dream [Re:LAPITHER] |
+| 5.16 | 4.13 | 5.46 | 5.05 / 4.85 / 4.44 | 0.65x | 0.65x | stream +tech | 212 | 139 | 16.7 | 1.92 | 29.0 / 23.5 | 78 / 61 | 29 / 34 / 3 | 50 | 97.28 | uma vs. モリモリあつし - Re:End of a Dream [Re:LAPITHER] |
 | 5.24 | 4.13 | 5.24 | 4.80 / 4.58 / 4.14 | 0.70x | 0.70x | chordstream | 174 | 151 | 16.9 | 1.79 | 27.0 / 24.5 | 85 / 75 | 32 / 28 / 0 | 69 | 97.17 | Lipschitz - exists Uniquely [INSANE] |
 | 5.27 | 4.17 | 5.27 | 4.83 / 4.61 / 4.17 | 0.70x | 0.70x | chordstream | 134 | 128 | 14.8 | 2.29 | 26.5 / 24.5 | 78 / 73 | 52 / 0 / 0 | 30 |  | 哀愁マニア / obj.siokaze - the lost dedicated [nostalgia] |
 | 5.28 | 4.22 | 5.28 | 4.86 / 4.64 / 4.22 | 0.70x | 0.65x | chordstream +tech | 162 | 142 | 14.5 | 2.19 | 29.0 / 26.5 | 84 / 73 | 40 / 6 / 6 | 34 |  | eicateve - Vorota Collapse -Hopeless- |
 | 5.30 | 4.17 | 5.30 | 4.85 / 4.63 / 4.18 | 0.70x | 0.65x | chordstream | 150 | 132 | 20.7 | 2.07 | 29.5 / 25.5 | 94 / 88 | 65 / 15 / 0 | 63 |  | Sterrite - Σnergy -яevolution-[Steяrite] |
-| 5.31 | 4.19 | 6.01 | 5.56 / 5.34 / 4.90 | <0.6x | 0.70x | stream +tech | 200 | 112 | 15.7 | 1.57 | 27.0 / 26.0 | 86 / 82 | 1 / 56 / 0 | 76 |  | uet / obj.rat + C4 - Anarchist [Autonomism] |
+| 5.31 | 4.19 | 5.61 | 5.16 / 4.94 / 4.50 | 0.65x | 0.70x | stream +tech | 200 | 112 | 15.7 | 1.57 | 27.0 / 26.0 | 86 / 82 | 1 / 56 / 0 | 76 |  | uet / obj.rat + C4 - Anarchist [Autonomism] |
 | 5.32 | 4.23 | 5.32 | 4.89 / 4.67 / 4.23 | 0.70x | 0.65x | chordstream | 139 | 138 | 17.4 | 2.15 | 28.0 / 25.5 | 81 / 74 | 50 / 6 / 0 | 45 | 97.46 | 黄泉路テヂーモ / obj : LindBlum - エーデルワイス[Linther] |
 | 5.34 | 4.21 | 5.34 | 4.89 / 4.67 / 4.22 | 0.70x | 0.65x | chordstream +tech | 214 | 127 | 17.7 | 1.90 | 28.0 / 25.0 | 79 / 59 | 34 / 15 / 1 | 63 | 96.86 | ccgc - satellite -EARTH- |
-| 5.36 | 4.30 | 6.06 | 5.64 / 5.43 / 5.00 | <0.6x | 0.65x | stream +tech | 158 | 112 | 16.1 | 1.52 | 29.0 / 24.0 | 74 / 55 | 13 / 44 / 0 | 86 |  | Sobrem feat.Sound piercer - HoneyButterBass [Toxic] |
+| 5.36 | 4.30 | 5.66 | 5.24 / 5.03 / 4.61 | 0.60x | 0.65x | stream +tech | 158 | 112 | 16.1 | 1.52 | 29.0 / 24.0 | 74 / 55 | 13 / 44 / 0 | 86 |  | Sobrem feat.Sound piercer - HoneyButterBass [Toxic] |
 | 5.36 | 4.28 | 5.36 | 4.93 / 4.71 / 4.28 | 0.70x | 0.65x | chordstream | 157 | 118 | 16.5 | 2.11 | 29.5 / 25.0 | 86 / 71 | 30 / 23 / 11 | 50 | 96.68 | D.J.Nero / obj:Monsta - Quad Queens[Monsther+] |
-| 5.37 | 4.28 | 6.17 | 5.73 / 5.51 / 5.07 | <0.6x | 0.65x | stream | 190 | 116 | 17.6 | 1.92 | 30.0 / 24.0 | 86 / 82 | 1 / 6 / 2 | 82 | 97.70 | NIKITA / misokabocha / 差分 赤い人 - 夢、幻。 [HARDEST] |
+| 5.37 | 4.28 | 5.67 | 5.23 / 5.01 / 4.57 | 0.60x | 0.65x | stream | 190 | 116 | 17.6 | 1.92 | 30.0 / 24.0 | 86 / 82 | 1 / 6 / 2 | 82 | 97.70 | NIKITA / misokabocha / 差分 赤い人 - 夢、幻。 [HARDEST] |
 | 5.39 | 4.27 | 5.39 | 4.94 / 4.72 / 4.27 | 0.70x | 0.70x | chordstream | 222 | 136 | 16.2 | 2.44 | 27.5 / 25.0 | 83 / 80 | 3 / 0 / 2 | 25 | 97.54 | Alicia* / BGA:Fleeting Lovely/ 差分 赤い人 - 煌舞姫ベアトリクス[HARDEST] |
-| 5.39 | 4.28 | 6.09 | 5.65 / 5.42 / 4.98 | <0.6x | 0.65x | stream +tech | 96 | 142 | 17.3 | 1.53 | 28.5 / 25.0 | 75 / 67 | 1 / 43 / 1 | 102 |  | qfeileadh＆レゾナンスもえこ - Psalms ～魂の還るばしょ～ [SP INSANE] |
+| 5.39 | 4.28 | 5.69 | 5.25 / 5.02 / 4.58 | 0.60x | 0.65x | stream +tech | 96 | 142 | 17.3 | 1.53 | 28.5 / 25.0 | 75 / 67 | 1 / 43 / 1 | 102 |  | qfeileadh＆レゾナンスもえこ - Psalms ～魂の還るばしょ～ [SP INSANE] |
 | 5.40 | 4.28 | 5.40 | 4.95 / 4.73 / 4.29 | 0.70x | 0.65x | chordstream | 188 | 121 | 19.0 | 1.84 | 29.0 / 26.0 | 79 / 74 | 31 / 30 / 0 | 65 | 96.55 | 猫蟹丸 / obj: black train - 7SP:雪の少女-MorningDash!Mix-[MANIAQ] |
 | 5.40 | 4.32 | 5.40 | 4.97 / 4.75 / 4.32 | 0.65x | 0.65x | chordstream +tech | 200 | 154 | 16.9 | 1.78 | 28.0 / 23.5 | 78 / 52 | 35 / 28 / 8 | 67 |  | ああああ茶漬け - さよならコスモノート [Another+] |
-| 5.42 | 4.33 | 6.22 | 5.79 / 5.57 / 5.14 | <0.6x | 0.60x | stream | 150* | 125 | 12.6 | 1.48 | 31.0 / 28.0 | 71 / 51 | 0 / 28 / 0 | 60 |  | GUANA / LuCenT - Another Day [Another Delay] |
+| 5.42 | 4.33 | 5.72 | 5.29 / 5.07 / 4.64 | 0.60x | 0.60x | stream | 150* | 125 | 12.6 | 1.48 | 31.0 / 28.0 | 71 / 51 | 0 / 28 / 0 | 60 |  | GUANA / LuCenT - Another Day [Another Delay] |
 | 5.43 | 4.33 | 5.43 | 4.99 / 4.77 / 4.33 | 0.65x | 0.65x | chordstream +tech | 192 | 110 | 18.2 | 2.12 | 29.0 / 24.5 | 90 / 78 | 58 / 14 / 1 | 54 | 98.10 | wa. vs ETIA./さ - Akasagarbha -Sabother- [Sabother] |
 | 5.45 | 4.32 | 5.45 | 5.00 / 4.77 / 4.32 | 0.70x | 0.70x | chordstream | 132 | 147 | 18.0 | 2.28 | 27.0 / 25.0 | 74 / 65 | 51 / 0 / 0 | 57 | 97.84 | ケットシー /obj:スノート - アレア→イデア [Snother] |
 | 5.47 | 4.36 | 5.47 | 5.03 / 4.80 / 4.36 | 0.65x | 0.60x | chordstream | 140 | 118 | 19.6 | 2.21 | 30.5 / 26.0 | 89 / 82 | 68 / 1 / 0 | 63 | 95.95 | Linne X SCTL - WHIRLWIND [EXTRA] |
 | 5.48 | 4.34 | 5.48 | 5.03 / 4.80 / 4.34 | 0.65x | 0.65x | chordstream | 173 | 147 | 19.9 | 2.30 | 28.0 / 26.0 | 93 / 77 | 60 / 6 / 6 | 62 |  | yukitani / DKN - Amusing Reflection Rag. [F] |
 | 5.49 | 4.33 | 5.49 | 5.03 / 4.80 / 4.33 | 0.65x | 0.60x | chordstream | 120 | 128 | 18.5 | 2.20 | 30.5 / 29.5 | 86 / 73 | 54 / 6 / 4 | 56 | 97.20 | Yu^ta / obj:Azel - 現実をカットアップしてみた [Append+] |
-| 5.49 | 4.39 | 6.29 | 5.85 / 5.63 / 5.18 | <0.6x | 0.65x | stream | 185 | 146 | 16.2 | 1.72 | 30.0 / 24.5 | 81 / 68 | 14 / 42 / 0 | 68 |  | Ark-Z  Illustration by 春雨 / obj:BAECON - Singing of Night birds [SKY] |
+| 5.49 | 4.39 | 5.79 | 5.35 / 5.13 / 4.68 | 0.60x | 0.65x | stream | 185 | 146 | 16.2 | 1.72 | 30.0 / 24.5 | 81 / 68 | 14 / 42 / 0 | 68 |  | Ark-Z  Illustration by 春雨 / obj:BAECON - Singing of Night birds [SKY] |
 | 5.50 | 4.38 | 5.50 | 5.05 / 4.83 / 4.38 | 0.65x | 0.65x | chordstream | 168* | 113 | 19.3 | 2.31 | 30.0 / 26.0 | 90 / 73 | 51 / 4 / 10 | 39 | 94.71 | Rocky / obj.siokaze - 多重極展開 [MANIAQ] |
-| 5.51 | 4.33 | 6.31 | 5.84 / 5.60 / 5.13 | <0.6x | 0.60x | stream | 175 | 107 | 13.3 | 1.46 | 30.5 / 26.5 | 60 / 51 | 16 / 23 / 0 | 53 | 95.11 | Nizikawa feat. nayuta - Babel [HARDEST] |
+| 5.51 | 4.33 | 5.81 | 5.34 / 5.10 / 4.63 | 0.60x | 0.60x | stream | 175 | 107 | 13.3 | 1.46 | 30.5 / 26.5 | 60 / 51 | 16 / 23 / 0 | 53 | 95.11 | Nizikawa feat. nayuta - Babel [HARDEST] |
 | 5.52 | 4.46 | 5.52 | 5.10 / 4.88 / 4.46 | 0.65x | 0.65x | chordstream | 199 | 125 | 16.9 | 2.19 | 28.0 / 24.0 | 77 / 61 | 48 / 3 / 5 | 47 |  | DENPA SAMPLER - NANI-KORE -はぁ?- |
-| 5.52 | 4.34 | 6.32 | 5.85 / 5.62 / 5.15 | <0.6x | 0.65x | stream | 180 | 128 | 16.6 | 1.83 | 29.5 / 27.0 | 92 / 79 | 18 / 49 / 0 | 60 |  | Lian - Remembrance [INSANE] |
+| 5.52 | 4.34 | 5.82 | 5.35 / 5.12 / 4.65 | 0.60x | 0.65x | stream | 180 | 128 | 16.6 | 1.83 | 29.5 / 27.0 | 92 / 79 | 18 / 49 / 0 | 60 |  | Lian - Remembrance [INSANE] |
 | 5.52 | 4.40 | 5.52 | 5.07 / 4.85 / 4.40 | 0.65x | 0.65x | chordstream | 190 | 121 | 16.8 | 2.17 | 29.5 / 25.0 | 81 / 73 | 31 / 10 / 20 | 42 |  | EBIMAYO - GOODTEK [鷺梁津駅1番出口から徒歩10分] |
-| 5.52 | 4.45 | 6.22 | 5.79 / 5.58 / 5.15 | <0.6x | 0.65x | stream +tech | 210 | 93 | 18.8 | 1.84 | 29.5 / 26.0 | 88 / 64 | 26 / 37 / 18 | 59 |  | Se-U-Ra - LOSHAXI -Hopeless- |
+| 5.52 | 4.45 | 5.82 | 5.39 / 5.18 / 4.75 | <0.6x | 0.65x | stream +tech | 210 | 93 | 18.8 | 1.84 | 29.5 / 26.0 | 88 / 64 | 26 / 37 / 18 | 59 |  | Se-U-Ra - LOSHAXI -Hopeless- |
 | 5.53 | 4.39 | 5.53 | 5.07 / 4.84 / 4.39 | 0.65x | 0.60x | chordstream +tech | 198 | 126 | 14.3 | 1.88 | 31.5 / 26.0 | 77 / 65 | 26 / 20 / 1 | 39 | 97.13 | にっすぃー - dimension_wanderer [dreamer] |
-| 5.53 | 4.36 | 6.33 | 5.86 / 5.63 / 5.16 | <0.6x | 0.65x | stream | 191 | 84 | 20.4 | 1.68 | 29.5 / 26.0 | 93 / 82 | 13 / 72 / 0 | 76 | 94.95 | WOOD - fuga(普通 Version) |
+| 5.53 | 4.36 | 5.83 | 5.36 / 5.13 / 4.66 | 0.60x | 0.65x | stream | 191 | 84 | 20.4 | 1.68 | 29.5 / 26.0 | 93 / 82 | 13 / 72 / 0 | 76 | 94.95 | WOOD - fuga(普通 Version) |
 | 5.55 | 4.35 | 5.55 | 5.07 / 4.83 / 4.35 | 0.65x | 0.65x | chordstream | 180 | 97 | 20.3 | 2.00 | 30.0 / 28.5 | 86 / 81 | 53 / 11 / 0 | 64 | 97.33 | Yu^ta - Ninja Castle [Slayer] |
 | 5.58 | 4.41 | 5.58 | 5.11 / 4.87 / 4.40 | 0.65x | 0.65x | chordstream | 170 | 119 | 18.2 | 1.85 | 30.0 / 28.0 | 87 / 66 | 28 / 24 / 0 | 76 |  | Is-m/steelyvibe - Fanciful False [Pain] |
 | 5.58 | 4.44 | 5.58 | 5.12 / 4.89 / 4.43 | 0.65x | 0.60x | chordstream +tech | 162 | 109 | 13.7 | 1.81 | 32.0 / 26.0 | 71 / 51 | 22 / 22 / 1 | 50 |  | U.P. - Sylvie [Teaching Feeling] |
@@ -327,33 +326,33 @@ Sorted by SR within each level.
 
 | SR | HT SR | eSR | eSR at 0.9 / 0.85 / 0.75x | Rate → C | Wall rate | Type | BPM | Len s | nps | Chord | Peak / p90 | ≥16 / ≥19 % | CS / S / JK % | Thumb/min | Best / now | Chart |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 4.87 | 3.82 | 5.67 | 5.25 / 5.04 / 4.63 | 0.60x | 0.70x | stream | 450 | 126 | 19.2 | 1.65 | 26.5 / 24.5 | 87 / 79 | 8 / 70 / 0 | 110 | 95.66 | Irish Kappa / selene. - Death Opera -Luna- |
+| 4.87 | 3.82 | 5.17 | 4.75 / 4.54 / 4.13 | 0.70x | 0.70x | stream | 450 | 126 | 19.2 | 1.65 | 26.5 / 24.5 | 87 / 79 | 8 / 70 / 0 | 110 | 95.66 | Irish Kappa / selene. - Death Opera -Luna- |
 | 4.90 | 3.98 | 4.90 | 4.53 / 4.35 / 3.98 | 0.75x | 0.70x | chordstream | 123 | 142 | 16.8 | 2.18 | 27.5 / 22.0 | 81 / 31 | 67 / 6 / 5 | 41 |  | 38k - レトロモダンの玩具工場 [INSANE] |
-| 5.01 | 3.95 | 5.81 | 5.39 / 5.18 / 4.75 | <0.6x | 0.75x | stream | 190* | 122 | 18.1 | 1.62 | 26.0 / 23.5 | 91 / 75 | 18 / 51 / 2 | 70 |  | うまるつふり/obj.sitoras - 和鸞 [紅翼鳥] |
-| 5.22 | 4.12 | 6.02 | 5.58 / 5.36 / 4.91 | <0.6x | 0.65x | stream | 145 | 99 | 18.7 | 1.41 | 28.0 / 24.5 | 81 / 75 | 17 / 44 / 0 | 99 | 94.77 | -45/わなな・BANI / obj:発汗BMS - Empress of Raizze [ストレッチ] |
+| 5.01 | 3.95 | 5.31 | 4.89 / 4.68 / 4.25 | 0.70x | 0.75x | stream | 190* | 122 | 18.1 | 1.62 | 26.0 / 23.5 | 91 / 75 | 18 / 51 / 2 | 70 |  | うまるつふり/obj.sitoras - 和鸞 [紅翼鳥] |
+| 5.22 | 4.12 | 5.52 | 5.08 / 4.86 / 4.41 | 0.65x | 0.65x | stream | 145 | 99 | 18.7 | 1.41 | 28.0 / 24.5 | 81 / 75 | 17 / 44 / 0 | 99 | 94.77 | -45/わなな・BANI / obj:発汗BMS - Empress of Raizze [ストレッチ] |
 | 5.38 | 4.27 | 5.78 | 5.34 / 5.12 / 4.67 | 0.60x | 0.70x | jack | 130 | 118 | 14.8 | 2.30 | 26.5 / 25.0 | 65 / 54 | 18 / 0 / 19 | 24 |  | music:litmus* / bms: :Poin7less - Flashdance [#] |
-| 5.38 | 4.26 | 6.18 | 5.73 / 5.51 / 5.06 | <0.6x | 0.70x | stream | 190 | 111 | 17.6 | 1.70 | 27.5 / 26.5 | 76 / 67 | 17 / 33 / 0 | 82 |  | しらいし - XIX [MM] |
+| 5.38 | 4.26 | 5.68 | 5.23 / 5.01 / 4.56 | 0.60x | 0.70x | stream | 190 | 111 | 17.6 | 1.70 | 27.5 / 26.5 | 76 / 67 | 17 / 33 / 0 | 82 |  | しらいし - XIX [MM] |
 | 5.43 | 4.37 | 5.43 | 5.01 / 4.79 / 4.37 | 0.65x | 0.65x | chordstream | 160 | 110 | 19.9 | 2.09 | 28.0 / 24.5 | 90 / 83 | 71 / 1 / 0 | 82 |  | Sakamiya feat.一花 - Impulse of destruction [Insane] |
 | 5.46 | 4.34 | 5.46 | 5.01 / 4.79 / 4.34 | 0.65x | 0.65x | chordstream | 140 | 118 | 20.6 | 2.25 | 29.0 / 26.0 | 93 / 87 | 80 / 0 / 0 | 70 | 97.27 | Linne X SCTL - WHIRLWIND [Wind Rush] |
-| 5.47 | 4.29 | 6.27 | 5.80 / 5.56 / 5.09 | <0.6x | 0.65x | stream | 192 | 120 | 19.6 | 1.81 | 28.5 / 25.5 | 88 / 85 | 24 / 45 / 0 | 88 | 95.20 | 痛男次郎 obj:C4 - 自強號 [333] |
+| 5.47 | 4.29 | 5.77 | 5.30 / 5.06 / 4.59 | 0.60x | 0.65x | stream | 192 | 120 | 19.6 | 1.81 | 28.5 / 25.5 | 88 / 85 | 24 / 45 / 0 | 88 | 95.20 | 痛男次郎 obj:C4 - 自強號 [333] |
 | 5.48 | 4.36 | 5.48 | 5.03 / 4.81 / 4.36 | 0.65x | 0.65x | chordstream +tech | 110 | 122 | 19.0 | 2.68 | 29.0 / 26.0 | 86 / 77 | 60 / 0 / 0 | 40 | 97.80 | er/ 差分 - 午後のこいしちゃん [HARDEST] |
 | 5.49 | 4.43 | 5.49 | 5.07 / 4.86 / 4.44 | 0.65x | 0.70x | chordstream | 160 | 150 | 15.1 | 1.91 | 27.5 / 23.5 | 62 / 48 | 30 / 8 / 3 | 48 |  | nitro - [line-epsilon] -DriFter- |
 | 5.52 | 4.39 | 6.22 | 5.77 / 5.54 / 5.09 | <0.6x | 0.65x | chordstream +tech | 315 | 134 | 19.5 | 2.38 | 28.5 / 25.5 | 92 / 81 | 61 / 2 / 6 | 35 |  | FALL feat. yufu_sekka - Goodbye My Phantasia [HAMUPOP] |
-| 5.54 | 4.36 | 6.24 | 5.77 / 5.53 / 5.06 | <0.6x | 0.65x | stream +tech | 140 | 138 | 16.2 | 1.72 | 29.5 / 27.0 | 85 / 71 | 20 / 27 / 0 | 65 | 94.12 | LeaF - MARENOL[HARDEST] |
+| 5.54 | 4.36 | 5.84 | 5.37 / 5.13 / 4.66 | 0.60x | 0.65x | stream +tech | 140 | 138 | 16.2 | 1.72 | 29.5 / 27.0 | 85 / 71 | 20 / 27 / 0 | 65 | 94.12 | LeaF - MARENOL[HARDEST] |
 | 5.54 | 4.36 | 5.54 | 5.07 / 4.83 / 4.36 | 0.65x | 0.65x | chordstream | 190 | 132 | 16.1 | 1.87 | 29.5 / 26.0 | 73 / 51 | 30 / 13 / 3 | 52 |  | Micelle - PhonDrome![GALAPAGOS'] |
-| 5.57 | 4.44 | 6.37 | 5.92 / 5.69 / 5.24 | <0.6x | 0.65x | stream | 212 | 131 | 18.9 | 1.91 | 29.5 / 27.5 | 81 / 70 | 19 / 33 / 1 | 70 | 96.63 | QJITAI - Holiday Ocean Resort [SP HOLIDAY] |
+| 5.57 | 4.44 | 5.87 | 5.42 / 5.19 / 4.74 | 0.60x | 0.65x | stream | 212 | 131 | 18.9 | 1.91 | 29.5 / 27.5 | 81 / 70 | 19 / 33 / 1 | 70 | 96.63 | QJITAI - Holiday Ocean Resort [SP HOLIDAY] |
 | 5.62 | 4.45 | 5.62 | 5.15 / 4.92 / 4.45 | 0.65x | 0.65x | chordstream | 180 | 128 | 21.5 | 2.38 | 30.0 / 27.5 | 97 / 87 | 70 / 4 / 2 | 59 | 98.11 | EBIMAYO / obj:みっと - GOODBOUNCE [Hurry up!] |
 | 5.64 | 4.44 | 5.64 | 5.16 / 4.92 / 4.44 | 0.65x | 0.65x | chordstream | 190 | 95 | 21.0 | 2.05 | 29.5 / 26.5 | 85 / 78 | 44 / 13 / 2 | 71 | 97.62 | S-10duck-TL12XD feat. re_you - JK★REVOLUTION!!!!!! -Hope- |
 | 5.66 | 4.49 | 5.66 | 5.19 / 4.96 / 4.49 | 0.65x | 0.55x | chordstream | 162 | 107 | 17.5 | 1.90 | 34.0 / 26.5 | 84 / 79 | 45 / 13 / 0 | 79 |  | enxel vs D.J.Nero - Misdirection[Black children] |
 | 5.67 | 4.46 | 5.67 | 5.19 / 4.95 / 4.47 | 0.65x | 0.60x | chordstream | 150 | 142 | 18.8 | 2.09 | 31.0 / 27.0 | 89 / 80 | 52 / 10 / 0 | 61 |  | R*uLuru / obj:C4 + monaka - Alitatrieb [Insanity] |
 | 5.67 | 4.49 | 5.67 | 5.20 / 4.96 / 4.49 | 0.65x | 0.65x | chordstream | 188* | 144 | 18.1 | 2.12 | 29.5 / 27.0 | 87 / 85 | 53 / 3 / 3 | 46 | 96.22 | MONO/さ - Artemis　-SABOTHER- |
 | 5.67 | 4.41 | 5.67 | 5.16 / 4.91 / 4.41 | 0.65x | 0.65x | chordstream | 146 | 118 | 20.6 | 2.46 | 29.0 / 28.5 | 86 / 83 | 55 / 0 / 5 | 48 |  | Ithaca Chasma - Tethys -Odysseus- |
-| 5.69 | 4.65 | 6.49 | 6.07 / 5.86 / 5.45 | <0.6x | 0.60x | stream | 220 | 139 | 13.9 | 1.94 | 31.0 / 25.5 | 73 / 58 | 9 / 21 / 12 | 44 |  | NASA / ZUN - marchendreams.（BMS edit） [7key Grimoire] |
+| 5.69 | 4.65 | 5.99 | 5.57 / 5.36 / 4.95 | <0.6x | 0.60x | stream | 220 | 139 | 13.9 | 1.94 | 31.0 / 25.5 | 73 / 58 | 9 / 21 / 12 | 44 |  | NASA / ZUN - marchendreams.（BMS edit） [7key Grimoire] |
 | 5.69 | 4.47 | 5.69 | 5.20 / 4.96 / 4.47 | 0.65x | 0.65x | chordstream | 158 | 110 | 22.5 | 2.42 | 30.0 / 27.5 | 94 / 91 | 82 / 0 / 0 | 54 | 96.29 | Chitose/仙人掌の人 - Hazy moon (SABOTHER) |
 | 5.70 | 4.54 | 5.70 | 5.23 / 5.00 / 4.54 | 0.65x | 0.65x | chordstream | 200 | 126 | 19.1 | 2.04 | 30.0 / 27.0 | 77 / 67 | 34 / 15 / 2 | 72 | 97.13 | srask - Prog-M -PragMaTiC- |
 | 5.72 | 4.64 | 5.72 | 5.29 / 5.07 / 4.64 | 0.60x | 0.60x | chordstream +tech | 135 | 153 | 12.7 | 2.24 | 31.5 / 27.0 | 74 / 67 | 27 / 0 / 4 | 27 | 96.08 | MALVA. - Trane [SP ELIXIR] |
 | 5.72 | 4.49 | 5.72 | 5.23 / 4.98 / 4.49 | 0.65x | 0.65x | chordstream | 142* | 117 | 19.5 | 2.52 | 30.0 / 29.0 | 93 / 85 | 55 / 1 / 0 | 54 |  | SHIKI - Orfevre -Expert- |
-| 5.73 | 4.55 | 6.43 | 5.96 / 5.72 / 5.25 | <0.6x | 0.55x | stream +tech | 160 | 121 | 18.3 | 1.71 | 33.0 / 26.0 | 82 / 64 | 23 / 26 / 0 | 95 | 96.87 | er - 年中夢中な好奇心 [ManiaK] |
+| 5.73 | 4.55 | 6.03 | 5.56 / 5.32 / 4.85 | <0.6x | 0.55x | stream +tech | 160 | 121 | 18.3 | 1.71 | 33.0 / 26.0 | 82 / 64 | 23 / 26 / 0 | 95 | 96.87 | er - 年中夢中な好奇心 [ManiaK] |
 | 5.74 | 4.49 | 5.74 | 5.24 / 4.99 / 4.49 | 0.65x | 0.65x | chordstream | 170 | 136 | 17.0 | 2.16 | 30.0 / 28.5 | 84 / 78 | 47 / 2 / 1 | 53 | 95.41 | be5moti / うまるつふり - Trahison [F] |
 | 5.74 | 4.53 | 5.74 | 5.26 / 5.01 / 4.53 | 0.65x | 0.60x | chordstream | 141 | 122 | 18.9 | 2.30 | 31.5 / 27.5 | 88 / 82 | 65 / 0 / 0 | 55 |  | Ark-Z feat. かなえゆめ / ill:tachi mov:わっふゑ - I'M HERE NOW [Sink Down a Frozen Atlantis] |
 | 5.74 | 4.65 | 6.14 | 5.70 / 5.48 / 5.05 | <0.6x | 0.65x | jack | 155 | 133 | 20.3 | 3.62 | 30.0 / 27.5 | 92 / 85 | 3 / 0 / 73 | 14 | 99.20 | ueotan / obj:秘密 - Mario Paint (Time Regression Mix for BMS) [Hi] |
@@ -409,17 +408,17 @@ Sorted by SR within each level.
 
 | SR | HT SR | eSR | eSR at 0.9 / 0.85 / 0.75x | Rate → C | Wall rate | Type | BPM | Len s | nps | Chord | Peak / p90 | ≥16 / ≥19 % | CS / S / JK % | Thumb/min | Best / now | Chart |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 5.11 | 4.05 | 5.91 | 5.48 / 5.27 / 4.85 | <0.6x | 0.70x | stream | 208 | 83 | 17.4 | 1.34 | 27.5 / 24.0 | 74 / 50 | 2 / 57 / 0 | 111 |  | DJ Ash Ketchum / obj : LindBlum - LOSTSILVER .EXE |
+| 5.11 | 4.05 | 5.41 | 4.98 / 4.77 / 4.35 | 0.65x | 0.70x | stream | 208 | 83 | 17.4 | 1.34 | 27.5 / 24.0 | 74 / 50 | 2 / 57 / 0 | 111 |  | DJ Ash Ketchum / obj : LindBlum - LOSTSILVER .EXE |
 | 5.12 | 4.07 | 5.12 | 4.70 / 4.48 / 4.06 | 0.75x | 0.75x | chordstream | 128 | 136 | 17.6 | 2.17 | 26.0 / 23.5 | 80 / 67 | 45 / 1 / 14 | 48 |  | crossworld / obj. Lennon - Zero Feet [INSANE] |
 | 5.34 | 4.23 | 5.34 | 4.89 / 4.67 / 4.22 | 0.70x | 0.75x | chordstream | 208 | 115 | 16.1 | 2.06 | 26.0 / 22.5 | 82 / 67 | 37 / 15 / 7 | 25 |  | ETIA. vs MM Sequence - DISCHARGE RUSH [metallic] |
 | 5.42 | 4.29 | 5.42 | 4.97 / 4.74 / 4.28 | 0.70x | 0.65x | chordstream +tech | 165 | 128 | 19.3 | 2.05 | 30.0 / 27.0 | 91 / 82 | 40 / 27 / 7 | 68 |  | LisicA - イナリッチ [MONEY] |
 | 5.44 | 4.33 | 5.44 | 5.00 / 4.77 / 4.33 | 0.65x | 0.65x | chordstream | 240 | 127 | 20.4 | 3.37 | 29.0 / 27.0 | 94 / 83 | 31 / 0 / 28 | 4 | 93.89 | Nurm/さ - Lonely Hina (-ω-) |
-| 5.45 | 4.29 | 6.25 | 5.79 / 5.56 / 5.10 | <0.6x | 0.65x | stream | 220 | 140 | 17.5 | 1.79 | 28.5 / 26.0 | 86 / 75 | 25 / 31 / 1 | 63 |  | ROKINA - キミとボクへの葬送歌 [Requiem] |
+| 5.45 | 4.29 | 5.75 | 5.29 / 5.06 / 4.60 | 0.60x | 0.65x | stream | 220 | 140 | 17.5 | 1.79 | 28.5 / 26.0 | 86 / 75 | 25 / 31 / 1 | 63 |  | ROKINA - キミとボクへの葬送歌 [Requiem] |
 | 5.53 | 4.34 | 6.23 | 5.75 / 5.52 / 5.04 | <0.6x | 0.65x | chordstream +tech | 122 | 110 | 19.8 | 2.62 | 30.0 / 28.5 | 85 / 79 | 41 / 0 / 14 | 35 |  | Yu^ta - CHAiNSAW [Educational Revolution] |
 | 5.62 | 4.45 | 6.02 | 5.55 / 5.32 / 4.85 | <0.6x | 0.65x | jack +tech | 180 | 159 | 17.8 | 2.36 | 30.0 / 27.5 | 76 / 66 | 14 / 7 / 26 | 41 | 97.99 | COWBELL MASTER 心愛 -COCOA- - GET ON WiTH FUNKOT [SP UNKNOWN] |
 | 5.66 | 4.54 | 5.66 | 5.21 / 4.99 / 4.54 | 0.65x | 0.60x | chordstream +tech | 260 | 138 | 18.6 | 1.95 | 31.5 / 26.0 | 92 / 68 | 42 / 24 / 10 | 60 |  | 菊田研究所/lactate - Free Hand zero [ANOTHER*] |
 | 5.67 | 4.49 | 5.67 | 5.20 / 4.96 / 4.49 | 0.65x | 0.65x | chordstream | 189 | 122 | 17.0 | 2.01 | 30.0 / 26.0 | 81 / 66 | 34 / 5 / 11 | 48 | 97.27 | 69 de 74 / obj:C4 vs 天真 - 新たなる決意 -黎明- |
-| 5.69 | 4.53 | 6.49 | 6.03 / 5.79 / 5.33 | <0.6x | 0.60x | stream | 196* | 140 | 18.4 | 1.81 | 32.5 / 27.5 | 90 / 85 | 25 / 38 / 1 | 70 |  | Luxion /差分 赤い人 - High-Priestess[HARDEST] |
+| 5.69 | 4.53 | 5.99 | 5.53 / 5.29 / 4.83 | <0.6x | 0.60x | stream | 196* | 140 | 18.4 | 1.81 | 32.5 / 27.5 | 90 / 85 | 25 / 38 / 1 | 70 |  | Luxion /差分 赤い人 - High-Priestess[HARDEST] |
 | 5.73 | 4.52 | 5.73 | 5.25 / 5.00 / 4.52 | 0.65x | 0.60x | chordstream | 165 | 113 | 23.4 | 2.21 | 31.5 / 29.0 | 94 / 91 | 76 / 5 / 0 | 86 | 97.04 | NIKITA / obj: Lennon - DESPERATE -Last Battle- |
 | 5.78 | 4.54 | 5.78 | 5.29 / 5.04 / 4.55 | 0.65x | 0.65x | chordstream | 145 | 155 | 17.2 | 2.14 | 30.0 / 28.0 | 77 / 73 | 45 / 0 / 0 | 30 |  | ohon - The Grinder [Lunatic] |
 | 5.78 | 4.56 | 5.78 | 5.29 / 5.05 / 4.56 | 0.65x | 0.55x | chordstream | 180 | 119 | 19.4 | 2.13 | 33.0 / 27.5 | 86 / 75 | 49 / 6 / 7 | 68 |  | lixound - Chasing Stars [LIMITLESS] |
@@ -451,7 +450,7 @@ Sorted by SR within each level.
 | 6.06 | 4.78 | 6.06 | 5.55 / 5.29 / 4.78 | 0.60x | 0.60x | chordstream +tech | 174 | 132 | 16.3 | 2.23 | 32.0 / 29.0 | 76 / 65 | 27 / 7 / 4 | 39 | 95.36 | テヅカ × Qayo - ニニ - ニサシゴ - |
 | 6.08 | 4.83 | 6.08 | 5.58 / 5.33 / 4.83 | 0.60x | 0.55x | chordstream | 165 | 140 | 18.6 | 2.52 | 33.0 / 30.0 | 87 / 83 | 46 / 0 / 9 | 43 | 96.23 | Airylic / obj:sagoo - Tears of the Sunrise [sagINSANE] |
 | 6.08 | 4.76 | 6.08 | 5.55 / 5.29 / 4.76 | 0.60x | 0.55x | chordstream | 152 | 112 | 22.3 | 2.32 | 33.0 / 31.5 | 92 / 88 | 59 / 0 / 0 | 65 |  | ETIA. - Damnation 565 [F] |
-| 6.08 | 4.81 | 6.78 | 6.27 / 6.02 / 5.51 | <0.6x | 0.55x | stream +tech | 1 | 145 | 15.1 | 1.81 | 35.0 / 29.5 | 85 / 77 | 2 / 4 / 2 | 57 |  | 紅蓮月影 - Andro [F] |
+| 6.08 | 4.81 | 6.38 | 5.87 / 5.62 / 5.11 | <0.6x | 0.55x | stream +tech | 1 | 145 | 15.1 | 1.81 | 35.0 / 29.5 | 85 / 77 | 2 / 4 / 2 | 57 |  | 紅蓮月影 - Andro [F] |
 | 6.10 | 4.86 | 6.10 | 5.60 / 5.35 / 4.86 | <0.6x | 0.60x | chordstream | 178 | 129 | 20.5 | 2.07 | 31.5 / 27.5 | 89 / 80 | 39 / 18 / 7 | 70 | 94.29 | Lime - Replica [Decadent] |
 | 6.15 | 4.85 | 6.15 | 5.63 / 5.37 / 4.85 | 0.60x | 0.55x | chordstream | 168 | 118 | 20.9 | 2.44 | 34.5 / 30.0 | 88 / 83 | 62 / 1 / 1 | 49 | 94.93 | nmk feat.橘花音 - 永劫綺譚の純潔葬花 -Red Lily- |
 | 6.16 | 4.85 | 6.16 | 5.64 / 5.38 / 4.85 | 0.60x | 0.55x | chordstream | 180 | 132 | 18.5 | 1.98 | 33.5 / 30.5 | 89 / 80 | 47 / 8 / 0 | 59 |  | Is-m - 時架け -Luna- |
@@ -473,18 +472,18 @@ Sorted by SR within each level.
 | 5.17 | 4.12 | 5.57 | 5.15 / 4.94 / 4.53 | 0.60x | 0.75x | jack | 215 | 133 | 15.8 | 1.91 | 26.0 / 22.0 | 65 / 38 | 15 / 7 / 21 | 27 |  | 3034 - NS20 [7key CHAOSDEATH] |
 | 5.30 | 4.21 | 5.30 | 4.86 / 4.64 / 4.21 | 0.70x | 0.70x | chordstream | 130 | 118 | 17.6 | 2.21 | 26.5 / 24.0 | 82 / 71 | 45 / 3 / 8 | 42 | 96.83 | music:litmus* / bms: :Poin7less - Flashdance [Crazy_Life] |
 | 5.42 | 4.34 | 5.42 | 4.99 / 4.77 / 4.34 | 0.65x | 0.65x | chordstream | 138 | 97 | 20.1 | 2.49 | 29.5 / 26.0 | 95 / 79 | 72 / 0 / 9 | 41 | 94.00 | あきやまうに - 踊る水飛沫 [KF7] |
-| 5.44 | 4.35 | 6.24 | 5.80 / 5.59 / 5.15 | <0.6x | 0.65x | stream | 242 | 125 | 18.7 | 1.89 | 29.5 / 26.0 | 93 / 72 | 24 / 25 / 14 | 69 |  | psi - EVERLASTING HAPPiNESS↑ [INSANE] |
+| 5.44 | 4.35 | 5.74 | 5.30 / 5.09 / 4.65 | 0.60x | 0.65x | stream | 242 | 125 | 18.7 | 1.89 | 29.5 / 26.0 | 93 / 72 | 24 / 25 / 14 | 69 |  | psi - EVERLASTING HAPPiNESS↑ [INSANE] |
 | 5.48 | 4.29 | 5.48 | 5.00 / 4.76 / 4.29 | 0.70x | 0.65x | chordstream +tech | 170 | 162 | 17.7 | 1.57 | 29.5 / 27.5 | 76 / 72 | 24 / 24 / 0 | 81 |  | ルゼ ☆ えみゅう。 ☆ 石王マサト - 運命論 [Atropos] |
-| 5.49 | 4.40 | 6.29 | 5.86 / 5.64 / 5.20 | <0.6x | 0.65x | stream | 500 | 106 | 18.6 | 1.77 | 28.0 / 25.0 | 84 / 73 | 26 / 34 / 8 | 63 | 94.35 | Iron Maiden Strength - Lolita Scaffold [sLUNATIC] |
+| 5.49 | 4.40 | 5.79 | 5.36 / 5.14 / 4.70 | 0.60x | 0.65x | stream | 500 | 106 | 18.6 | 1.77 | 28.0 / 25.0 | 84 / 73 | 26 / 34 / 8 | 63 | 94.35 | Iron Maiden Strength - Lolita Scaffold [sLUNATIC] |
 | 5.50 | 4.38 | 5.50 | 5.05 / 4.82 / 4.38 | 0.65x | 0.65x | chordstream | 160 | 123 | 20.1 | 1.71 | 28.0 / 26.0 | 93 / 90 | 38 / 37 / 0 | 91 |  | Omnipotenx /差分　赤い人 - PEACE BREAKER[HARDEST] |
-| 5.59 | 4.40 | 6.39 | 5.91 / 5.68 / 5.20 | <0.6x | 0.60x | stream | 210 | 137 | 19.8 | 1.86 | 31.0 / 26.5 | 88 / 82 | 24 / 30 / 2 | 74 |  | ZUN remixed by LeaF - Armageddon -Luna- |
+| 5.59 | 4.40 | 5.89 | 5.41 / 5.18 / 4.70 | 0.60x | 0.60x | stream | 210 | 137 | 19.8 | 1.86 | 31.0 / 26.5 | 88 / 82 | 24 / 30 / 2 | 74 |  | ZUN remixed by LeaF - Armageddon -Luna- |
 | 5.62 | 4.50 | 5.62 | 5.17 / 4.95 / 4.50 | 0.65x | 0.60x | chordstream | 135 | 146 | 18.6 | 2.39 | 31.0 / 27.5 | 84 / 81 | 61 / 0 / 0 | 51 | 95.14 | Sakamiya feat.mirina - A-chasing-Y [Pain] |
-| 5.65 | 4.49 | 6.45 | 5.99 / 5.76 / 5.29 | <0.6x | 0.65x | stream | 232 | 118 | 19.3 | 1.76 | 30.0 / 26.0 | 89 / 82 | 12 / 36 / 9 | 87 | 93.69 | sak feat.みゅい - Unleashed World -Luna- |
+| 5.65 | 4.49 | 5.95 | 5.49 / 5.26 / 4.79 | 0.60x | 0.65x | stream | 232 | 118 | 19.3 | 1.76 | 30.0 / 26.0 | 89 / 82 | 12 / 36 / 9 | 87 | 93.69 | sak feat.みゅい - Unleashed World -Luna- |
 | 5.65 | 4.52 | 5.65 | 5.20 / 4.97 / 4.52 | 0.65x | 0.65x | chordstream +tech | 190 | 137 | 14.3 | 1.83 | 30.0 / 27.0 | 76 / 65 | 3 / 2 / 1 | 47 |  | MALVA. vs. Venstant - Spiritoso Killer[SP DEATH] |
 | 5.67 | 4.44 | 5.67 | 5.18 / 4.93 / 4.44 | 0.65x | 0.65x | chordstream | 185 | 119 | 19.5 | 2.06 | 29.0 / 28.5 | 87 / 84 | 42 / 19 / 0 | 58 | 96.88 | goangra/さ - Fantasy (-ω-) |
 | 5.69 | 4.43 | 5.69 | 5.19 / 4.94 / 4.43 | 0.65x | 0.60x | chordstream | 150 | 134 | 21.9 | 2.39 | 31.0 / 29.0 | 93 / 92 | 73 / 1 / 0 | 51 |  | kanone / mov:deadblue238 - Cross Galaxy [microcosmos] |
 | 5.76 | 4.53 | 5.76 | 5.27 / 5.02 / 4.53 | 0.65x | 0.55x | chordstream | 180 | 139 | 15.9 | 1.94 | 33.5 / 28.0 | 71 / 63 | 29 / 16 / 2 | 57 |  | 鹿目まどか /差分　赤い人 - 円環の理 [HARDEST] |
-| 5.78 | 4.70 | 6.58 | 6.15 / 5.93 / 5.50 | <0.6x | 0.60x | stream | 234* | 142 | 15.7 | 1.77 | 32.5 / 26.0 | 74 / 61 | 19 / 24 / 1 | 54 |  | S.S.H / utakichi / obj:sarada - The Decisive Battle [DECISIVE DEATH] |
+| 5.78 | 4.70 | 6.08 | 5.65 / 5.43 / 5.00 | <0.6x | 0.60x | stream | 234* | 142 | 15.7 | 1.77 | 32.5 / 26.0 | 74 / 61 | 19 / 24 / 1 | 54 |  | S.S.H / utakichi / obj:sarada - The Decisive Battle [DECISIVE DEATH] |
 | 5.79 | 4.61 | 5.79 | 5.32 / 5.08 / 4.61 | 0.60x | 0.55x | chordstream | 210 | 157 | 16.5 | 2.01 | 33.0 / 27.0 | 85 / 73 | 40 / 13 / 1 | 47 | 96.93 | otoshi.b × みゅい & tolz × はしたかさん - 玉響サーチライト [SP INSANE] |
 | 5.82 | 4.59 | 5.82 | 5.33 / 5.09 / 4.60 | 0.60x | 0.55x | chordstream | 167 | 134 | 23.5 | 2.06 | 34.0 / 27.5 | 99 / 95 | 69 / 15 / 0 | 77 |  | orangentle / deadblue238/さ - HAELEQUIN (-ω-) |
 | 5.83 | 4.65 | 5.83 | 5.36 / 5.12 / 4.65 | 0.60x | 0.60x | chordstream | 142 | 132 | 19.7 | 2.26 | 31.5 / 26.5 | 90 / 76 | 65 / 4 / 0 | 61 | 97.35 | ポロロッカ - 蒼く爽昧な夢のようで[BlackAnother] |
@@ -548,20 +547,20 @@ Sorted by SR within each level.
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 5.38 | 4.32 | 5.38 | 4.95 / 4.74 / 4.32 | 0.65x | 0.70x | chordstream | 148 | 123 | 17.7 | 2.03 | 27.5 / 24.0 | 81 / 68 | 50 / 1 / 10 | 56 |  | P.E. / D - Central GRAY [Crazy] |
 | 5.58 | 4.44 | 5.58 | 5.12 / 4.90 / 4.44 | 0.65x | 0.65x | chordstream | 148* | 121 | 14.3 | 2.33 | 29.0 / 25.0 | 84 / 71 | 50 / 0 / 2 | 19 | 92.14 | shimizushi - LIGHTNING STAIRWAY [SPIRAL++] |
-| 5.63 | 4.42 | 6.43 | 5.95 / 5.70 / 5.22 | <0.6x | 0.65x | stream | 290 | 95 | 18.7 | 1.57 | 30.0 / 29.0 | 80 / 75 | 11 / 38 / 0 | 117 | 92.21 | beta / 差分 赤い人 - Blue-White Crazystars[HARDEST] |
+| 5.63 | 4.42 | 5.93 | 5.45 / 5.20 / 4.72 | 0.60x | 0.65x | stream | 290 | 95 | 18.7 | 1.57 | 30.0 / 29.0 | 80 / 75 | 11 / 38 / 0 | 117 | 92.21 | beta / 差分 赤い人 - Blue-White Crazystars[HARDEST] |
 | 5.72 | 4.58 | 6.12 | 5.66 / 5.43 / 4.98 | <0.6x | 0.65x | jack | 224* | 135 | 20.2 | 2.95 | 29.0 / 26.5 | 90 / 90 | 35 / 2 / 36 | 12 | 92.69 | 秋月アキラ feat. 保堂 京 - 黄昏のメロディア [トワイライト] |
 | 5.74 | 4.55 | 5.74 | 5.26 / 5.03 / 4.55 | 0.65x | 0.60x | chordstream | 200 | 96 | 21.9 | 2.23 | 30.5 / 27.5 | 93 / 82 | 43 / 15 / 12 | 45 | 96.21 | BMS Sound Team"DJ 筆箱" / BMS Designers"VJ 牛乳パック" - DEATH†TENGOQ ～怒りの天地合体野郎～ -Dystopia- |
-| 5.83 | 4.58 | 6.53 | 6.03 / 5.78 / 5.28 | <0.6x | 0.60x | stream +tech | 168 | 86 | 19.2 | 1.39 | 32.5 / 29.0 | 84 / 75 | 1 / 55 / 0 | 103 | 95.56 | TAK / 差分　赤い人 - Trinity [DELAYMASTER] |
-| 5.86 | 4.62 | 6.66 | 6.17 / 5.92 / 5.43 | <0.6x | 0.65x | stream | 218 | 121 | 21.4 | 1.97 | 30.0 / 27.0 | 90 / 86 | 25 / 36 / 9 | 77 | 94.34 | nmk / わっふゑ / selene. - Celestial Axes -Luna- |
+| 5.83 | 4.58 | 6.13 | 5.63 / 5.38 / 4.88 | <0.6x | 0.60x | stream +tech | 168 | 86 | 19.2 | 1.39 | 32.5 / 29.0 | 84 / 75 | 1 / 55 / 0 | 103 | 95.56 | TAK / 差分　赤い人 - Trinity [DELAYMASTER] |
+| 5.86 | 4.62 | 6.16 | 5.67 / 5.42 / 4.93 | <0.6x | 0.65x | stream | 218 | 121 | 21.4 | 1.97 | 30.0 / 27.0 | 90 / 86 | 25 / 36 / 9 | 77 | 94.34 | nmk / わっふゑ / selene. - Celestial Axes -Luna- |
 | 5.86 | 4.63 | 5.86 | 5.37 / 5.13 / 4.64 | 0.60x | 0.60x | chordstream | 248 | 118 | 18.0 | 2.00 | 32.0 / 28.0 | 90 / 81 | 41 / 15 / 3 | 46 | 93.75 | ptar124 - PANIC! BOUNCE!! ATTACK!!! [SP UNKNOWN] |
 | 5.87 | 4.72 | 5.87 | 5.41 / 5.18 / 4.72 | 0.60x | 0.55x | chordstream | 200 | 139 | 19.9 | 1.97 | 33.0 / 27.0 | 86 / 75 | 28 / 10 / 21 | 62 | 96.48 | kei_iwata - フロンティア↑↑エクスプローラー [EARTH] |
 | 5.88 | 4.63 | 5.88 | 5.38 / 5.13 / 4.63 | 0.60x | 0.60x | chordstream | 153* | 113 | 23.8 | 2.78 | 31.5 / 29.5 | 98 / 97 | 74 / 0 / 12 | 54 |  | keyc / obj : lemon_aided - Wondering Fortune [Lucky] |
-| 5.90 | 4.69 | 6.70 | 6.22 / 5.97 / 5.49 | <0.6x | 0.65x | stream | 208 | 166 | 18.1 | 1.97 | 28.5 / 26.0 | 82 / 78 | 9 / 31 / 11 | 56 |  | SP-# - tinnitus -7 Minether- |
-| 5.92 | 4.69 | 6.62 | 6.13 / 5.88 / 5.39 | <0.6x | 0.60x | stream +tech | 220 | 131 | 17.8 | 1.93 | 31.0 / 27.0 | 86 / 82 | 26 / 31 / 3 | 52 |  | Cataclysmic Order - VENDeTTA [INSANE] |
-| 5.96 | 4.72 | 6.75 | 6.26 / 6.01 / 5.52 | <0.6x | 0.60x | stream | 230 | 136 | 18.4 | 1.70 | 32.0 / 27.0 | 74 / 65 | 17 / 33 / 1 | 65 |  | 3034 / obj.siokaze - NS18 [ANOTHER+] |
+| 5.90 | 4.69 | 6.20 | 5.72 / 5.47 / 4.99 | <0.6x | 0.65x | stream | 208 | 166 | 18.1 | 1.97 | 28.5 / 26.0 | 82 / 78 | 9 / 31 / 11 | 56 |  | SP-# - tinnitus -7 Minether- |
+| 5.92 | 4.69 | 6.22 | 5.73 / 5.48 / 4.99 | <0.6x | 0.60x | stream +tech | 220 | 131 | 17.8 | 1.93 | 31.0 / 27.0 | 86 / 82 | 26 / 31 / 3 | 52 |  | Cataclysmic Order - VENDeTTA [INSANE] |
+| 5.96 | 4.72 | 6.25 | 5.76 / 5.51 / 5.02 | <0.6x | 0.60x | stream | 230 | 136 | 18.4 | 1.70 | 32.0 / 27.0 | 74 / 65 | 17 / 33 / 1 | 65 |  | 3034 / obj.siokaze - NS18 [ANOTHER+] |
 | 5.97 | 4.75 | 6.67 | 6.18 / 5.94 / 5.45 | <0.6x | 0.60x | chordstream +tech | 128 | 149 | 18.3 | 1.99 | 31.5 / 28.0 | 84 / 83 | 46 / 4 / 1 | 59 | 94.19 | * (Asterisk) / obj:スノート - Lonely Cat [雨] |
 | 5.99 | 4.71 | 5.99 | 5.48 / 5.22 / 4.71 | 0.60x | 0.60x | chordstream | 222 | 117 | 21.6 | 2.35 | 31.5 / 27.5 | 95 / 82 | 45 / 5 / 22 | 67 | 95.62 | EBIMAYO / obj.7zs - GOODRAGE [#MAGiCVL_R4G3] |
-| 5.99 | 4.78 | 6.79 | 6.30 / 6.06 / 5.58 | <0.6x | 0.60x | stream | 194 | 141 | 16.3 | 1.72 | 32.5 / 26.0 | 73 / 51 | 19 / 25 / 0 | 56 | 95.94 | ZUN remixed by翡乃イスカ - Bloody Scarlet Nightmare [Li] |
+| 5.99 | 4.78 | 6.29 | 5.80 / 5.56 / 5.08 | <0.6x | 0.60x | stream | 194 | 141 | 16.3 | 1.72 | 32.5 / 26.0 | 73 / 51 | 19 / 25 / 0 | 56 | 95.94 | ZUN remixed by翡乃イスカ - Bloody Scarlet Nightmare [Li] |
 | 6.00 | 4.70 | 6.00 | 5.48 / 5.22 / 4.71 | 0.60x | 0.60x | chordstream | 175 | 99 | 24.1 | 2.87 | 30.5 / 29.0 | 91 / 85 | 62 / 0 / 9 | 56 | 96.84 | DJ TAKUAN 及び 白羽美依 / obj:AMERIA - HAPPY☆LUCKY☆BABY [SP AMETHER-A] |
 | 6.03 | 4.76 | 6.03 | 5.52 / 5.27 / 4.77 | 0.60x | 0.55x | chordstream +tech | 165 | 144 | 17.4 | 2.18 | 33.0 / 30.5 | 88 / 85 | 54 / 0 / 0 | 43 |  | NS-Factory / obj.siokaze - MASAMUNE [MANIAQ] |
 | 6.04 | 4.79 | 6.44 | 5.94 / 5.70 / 5.20 | <0.6x | 0.60x | jack | 112 | 158 | 17.0 | 2.71 | 30.5 / 28.5 | 87 / 81 | 24 / 0 / 27 | 18 | 95.16 | Frums / obj :Lennon - Wavetapper[ATHLETIC] |
@@ -577,8 +576,8 @@ Sorted by SR within each level.
 | 6.16 | 4.94 | 6.86 | 6.37 / 6.13 / 5.64 | <0.6x | 0.60x | chordstream +tech | 96 | 120 | 17.5 | 2.40 | 31.5 / 29.5 | 70 / 66 | 41 / 0 / 0 | 39 | 95.92 | 宮水 三葉 / obj. Tristan97 - 結ばれる奇跡の願い [Shining] |
 | 6.16 | 4.89 | 6.16 | 5.65 / 5.40 / 4.89 | <0.6x | 0.55x | chordstream | 185 | 126 | 22.8 | 2.07 | 35.0 / 29.5 | 91 / 85 | 63 / 3 / 0 | 92 | 95.27 | ROKINA / C4 vs selene. - emergency call: Xeno [Unknown Encountered] |
 | 6.16 | 4.83 | 6.16 | 5.62 / 5.36 / 4.82 | 0.60x | 0.55x | chordstream | 154 | 137 | 21.9 | 2.52 | 33.5 / 31.0 | 91 / 88 | 66 / 0 / 0 | 53 | 95.76 | sukuramu42 - Final examination -Luna- |
-| 6.17 | 4.95 | 6.97 | 6.48 / 6.24 / 5.75 | <0.6x | 0.55x | stream | 450 | 126 | 19.3 | 1.78 | 34.5 / 28.0 | 91 / 79 | 18 / 41 / 3 | 72 | 94.20 | Irish Kappa - Death Opera [The Phantom] |
-| 6.18 | 4.85 | 6.88 | 6.35 / 6.08 / 5.55 | <0.6x | 0.60x | stream +tech | 193 | 115 | 15.0 | 1.47 | 32.5 / 30.5 | 82 / 73 | 12 / 35 / 1 | 80 |  | 風鈴奏 - Rhadamanthys[7A] |
+| 6.17 | 4.95 | 6.47 | 5.98 / 5.74 / 5.25 | <0.6x | 0.55x | stream | 450 | 126 | 19.3 | 1.78 | 34.5 / 28.0 | 91 / 79 | 18 / 41 / 3 | 72 | 94.20 | Irish Kappa - Death Opera [The Phantom] |
+| 6.18 | 4.85 | 6.48 | 5.95 / 5.68 / 5.15 | <0.6x | 0.60x | stream +tech | 193 | 115 | 15.0 | 1.47 | 32.5 / 30.5 | 82 / 73 | 12 / 35 / 1 | 80 |  | 風鈴奏 - Rhadamanthys[7A] |
 | 6.18 | 4.88 | 6.18 | 5.66 / 5.40 / 4.87 | 0.60x | 0.55x | chordstream | 196 | 116 | 19.9 | 2.11 | 34.0 / 29.5 | 83 / 78 | 41 / 9 / 5 | 60 |  | lazward - Re*incarnacion [MANIAQ] |
 | 6.21 | 5.00 | 6.21 | 5.72 / 5.48 / 5.00 | <0.6x | 0.55x | chordstream | 175 | 136 | 19.8 | 2.20 | 33.0 / 27.5 | 90 / 74 | 51 / 9 / 5 | 59 |  | siqlo /obj:Block - wholeheartedly[lightray] |
 | 6.21 | 4.93 | 6.21 | 5.70 / 5.44 / 4.93 | <0.6x | 0.60x | chordstream | 207 | 114 | 21.5 | 2.30 | 32.5 / 28.5 | 94 / 92 | 30 / 24 / 16 | 63 | 95.68 | Sakamiya / obj.fuko - Valkyrie Revolutia [Blossom] |
@@ -589,7 +588,7 @@ Sorted by SR within each level.
 | 6.29 | 4.99 | 6.69 | 6.17 / 5.91 / 5.40 | <0.6x | 0.55x | jack | 184 | 133 | 19.0 | 3.25 | 34.0 / 30.0 | 92 / 90 | 7 / 0 / 59 | 11 | 97.99 | Ym1024 feat. lamie* - 7 colors* -To The Future- |
 | 6.29 | 5.01 | 6.29 | 5.78 / 5.52 / 5.01 | <0.6x | 0.55x | chordstream | 220* | 137 | 17.4 | 1.99 | 33.5 / 28.5 | 86 / 75 | 18 / 12 / 14 | 46 |  | TJ.hangneil vs Jackz - ozma [World-atom-o-sphere] |
 | 6.30 | 5.00 | 6.30 | 5.78 / 5.52 / 5.01 | <0.6x | 0.50x | chordstream | 153 | 138 | 25.1 | 2.61 | 36.0 / 31.5 | 93 / 92 | 73 / 0 / 0 | 34 | 92.67 | 455 / *8284* / obj:秘密 - G e n g a o z o GOD⇒Side |
-| 6.30 | 5.01 | 7.10 | 6.58 / 6.32 / 5.80 | <0.6x | 0.55x | stream | 196 | 136 | 15.3 | 1.65 | 34.0 / 30.0 | 73 / 61 | 9 / 35 / 0 | 53 | 96.15 | 黒皇帝 / obj.Ovnize - Chronostasis [INSANE] |
+| 6.30 | 5.01 | 6.60 | 6.08 / 5.82 / 5.30 | <0.6x | 0.55x | stream | 196 | 136 | 15.3 | 1.65 | 34.0 / 30.0 | 73 / 61 | 9 / 35 / 0 | 53 | 96.15 | 黒皇帝 / obj.Ovnize - Chronostasis [INSANE] |
 | 6.30 | 4.97 | 6.30 | 5.77 / 5.50 / 4.97 | <0.6x | 0.55x | chordstream | 150 | 155 | 20.2 | 2.55 | 34.0 / 32.5 | 92 / 90 | 56 / 0 / 0 | 31 |  | CELLON. (anubasu-anubasu)/さ - The island of albatross -8bit Style RMX-[EX] |
 | 6.32 | 5.06 | 6.32 | 5.82 / 5.56 / 5.06 | <0.6x | 0.55x | chordstream | 185 | 146 | 17.7 | 1.85 | 34.0 / 29.0 | 79 / 68 | 27 / 19 / 1 | 63 | 93.72 | Ark-Z  Illustration by 春雨 / obj:夢瑠 - Singing of Night birds [yumether] |
 | 6.34 | 5.01 | 6.34 | 5.81 / 5.55 / 5.02 | <0.6x | 0.55x | chordstream | 180 | 149 | 21.6 | 2.25 | 34.5 / 31.5 | 86 / 82 | 21 / 14 / 16 | 61 | 98.08 | itaojirou / obj.fuko - ラストワード [Deflation world] |
@@ -625,22 +624,22 @@ Sorted by SR within each level.
 
 | SR | HT SR | eSR | eSR at 0.9 / 0.85 / 0.75x | Rate → C | Wall rate | Type | BPM | Len s | nps | Chord | Peak / p90 | ≥16 / ≥19 % | CS / S / JK % | Thumb/min | Best / now | Chart |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 5.37 | 4.20 | 6.17 | 5.70 / 5.47 / 5.01 | <0.6x | 0.65x | stream | 149 | 114 | 21.3 | 1.29 | 28.5 / 25.0 | 86 / 77 | 0 / 67 / 0 | 164 | 91.46 | カラフル・サウンズ・ポート / 差分　赤い人 - ETERNAL DRAIN(ETERNAL DELAY |
+| 5.37 | 4.20 | 5.67 | 5.20 / 4.97 / 4.51 | 0.65x | 0.65x | stream | 149 | 114 | 21.3 | 1.29 | 28.5 / 25.0 | 86 / 77 | 0 / 67 / 0 | 164 | 91.46 | カラフル・サウンズ・ポート / 差分　赤い人 - ETERNAL DRAIN(ETERNAL DELAY |
 | 5.52 | 4.41 | 5.52 | 5.08 / 4.85 / 4.41 | 0.65x | 0.65x | chordstream | 124 | 112 | 17.3 | 2.14 | 29.0 / 24.5 | 80 / 63 | 51 / 5 / 10 | 35 | 94.85 | mommy / obj:lime - Metropolis[7key,BITTER] |
 | 5.56 | 4.38 | 6.26 | 5.79 / 5.55 / 5.08 | <0.6x | 0.60x | stream +tech | 135 | 120 | 17.3 | 1.36 | 30.5 / 27.5 | 75 / 55 | 0 / 34 / 1 | 100 | 89.15 | sa10/さ - Drop! [SABOTHER] |
 | 5.58 | 4.43 | 5.58 | 5.12 / 4.89 / 4.43 | 0.65x | 0.65x | chordstream | 130 | 146 | 18.1 | 2.47 | 28.5 / 26.5 | 87 / 84 | 60 / 0 / 0 | 39 |  | ridis /obj. laner - Rigel [laner] |
-| 5.65 | 4.43 | 6.45 | 5.96 / 5.72 / 5.23 | <0.6x | 0.60x | stream | 135 | 100 | 22.8 | 1.45 | 31.0 / 28.5 | 95 / 90 | 22 / 50 / 0 | 121 | 92.41 | Yu^ta - Sunny [ディレイ&物量] |
+| 5.65 | 4.43 | 5.95 | 5.46 / 5.22 / 4.73 | 0.60x | 0.60x | stream | 135 | 100 | 22.8 | 1.45 | 31.0 / 28.5 | 95 / 90 | 22 / 50 / 0 | 121 | 92.41 | Yu^ta - Sunny [ディレイ&物量] |
 | 5.74 | 4.49 | 5.74 | 5.24 / 4.99 / 4.49 | 0.65x | 0.65x | chordstream | 190 | 141 | 18.6 | 2.00 | 30.0 / 28.5 | 84 / 77 | 43 / 11 / 0 | 93 | 96.99 | ZUN Remixed by NoKANY - 禁忌と緋色幻想 -The Primary Plasm- [SP ANOTHER] |
 | 5.75 | 4.60 | 5.75 | 5.29 / 5.06 / 4.60 | 0.60x | 0.60x | chordstream | 120 | 128 | 14.8 | 2.34 | 30.5 / 29.0 | 84 / 83 | 45 / 0 / 5 | 23 |  | uet - Suppress and Oppress |
 | 5.80 | 4.65 | 5.80 | 5.34 / 5.11 / 4.65 | 0.60x | 0.60x | chordstream +tech | 231 | 104 | 19.1 | 1.97 | 32.0 / 27.0 | 88 / 86 | 38 / 21 / 5 | 56 | 88.11 | うまるつふり - 天海原～あまみはら～【天穹】 |
 | 5.82 | 4.59 | 6.22 | 5.73 / 5.48 / 4.99 | <0.6x | 0.60x | jack | 120* | 138 | 17.6 | 2.50 | 32.0 / 30.0 | 87 / 78 | 8 / 0 / 41 | 25 |  | RAY - 哀の羽音色 [Maryther] |
-| 5.84 | 4.65 | 6.64 | 6.17 / 5.93 / 5.46 | <0.6x | 0.60x | stream | 196* | 140 | 19.7 | 1.91 | 31.5 / 27.0 | 89 / 82 | 31 / 36 / 1 | 57 | 94.47 | Luxion mixed by lemon - 煉獄-Priestess -Hopeless- |
-| 5.87 | 4.69 | 6.67 | 6.20 / 5.96 / 5.49 | <0.6x | 0.60x | stream | 232 | 118 | 18.2 | 1.79 | 32.5 / 25.5 | 85 / 76 | 18 / 28 / 4 | 93 | 93.41 | sak feat.みゅい - Unleashed World [EXTRA] |
+| 5.84 | 4.65 | 6.14 | 5.67 / 5.43 / 4.96 | <0.6x | 0.60x | stream | 196* | 140 | 19.7 | 1.91 | 31.5 / 27.0 | 89 / 82 | 31 / 36 / 1 | 57 | 94.47 | Luxion mixed by lemon - 煉獄-Priestess -Hopeless- |
+| 5.87 | 4.69 | 6.17 | 5.70 / 5.46 / 4.99 | <0.6x | 0.60x | stream | 232 | 118 | 18.2 | 1.79 | 32.5 / 25.5 | 85 / 76 | 18 / 28 / 4 | 93 | 93.41 | sak feat.みゅい - Unleashed World [EXTRA] |
 | 5.90 | 4.68 | 5.90 | 5.41 / 5.17 / 4.68 | 0.60x | 0.60x | chordstream | 174 | 121 | 19.4 | 1.88 | 31.0 / 27.5 | 82 / 75 | 42 / 18 / 0 | 60 | 96.46 | Aoi - c.s.q.n. -Modus ponens- |
 | 5.91 | 4.67 | 5.91 | 5.41 / 5.17 / 4.67 | 0.60x | 0.60x | chordstream +tech | 186 | 103 | 24.0 | 2.69 | 31.0 / 29.0 | 98 / 98 | 87 / 0 / 1 | 47 |  | Atomic Sphere / obj : Mary_Sue - Amaranth [SILLY] |
 | 5.92 | 4.79 | 6.32 | 5.87 / 5.64 / 5.19 | <0.6x | 0.60x | jack | 132 | 145 | 20.6 | 3.42 | 30.5 / 26.5 | 99 / 95 | 30 / 0 / 54 | 21 | 99.21 | ブースター / obj. hplaner - tightrope city [taxy] |
 | 5.97 | 4.72 | 5.97 | 5.47 / 5.22 / 4.73 | 0.60x | 0.60x | chordstream | 176 | 120 | 21.8 | 2.17 | 31.0 / 26.5 | 96 / 84 | 68 / 16 / 2 | 73 | 96.59 | しらいし - 硬核機動 -Assault 01- |
-| 5.98 | 4.68 | 6.78 | 6.26 / 6.00 / 5.48 | <0.6x | 0.55x | stream | 228 | 122 | 17.3 | 2.02 | 33.0 / 30.0 | 67 / 58 | 19 / 21 / 0 | 60 |  | 激辛マニア /差分赤い人 - Deublithick[HARDEST] |
+| 5.98 | 4.68 | 6.28 | 5.76 / 5.50 / 4.98 | <0.6x | 0.55x | stream | 228 | 122 | 17.3 | 2.02 | 33.0 / 30.0 | 67 / 58 | 19 / 21 / 0 | 60 |  | 激辛マニア /差分赤い人 - Deublithick[HARDEST] |
 | 5.99 | 4.74 | 5.99 | 5.49 / 5.24 / 4.74 | 0.60x | 0.50x | chordstream | 150 | 133 | 21.4 | 2.34 | 35.5 / 30.0 | 94 / 91 | 67 / 0 / 0 | 61 |  | kanone/差分　赤い人 - Cross Galaxy[INFELNO] |
 | 6.02 | 4.79 | 6.72 | 6.23 / 5.98 / 5.49 | <0.6x | 0.60x | chordstream +tech | 120 | 114 | 21.6 | 2.08 | 31.0 / 29.0 | 91 / 86 | 54 / 3 / 2 | 73 | 93.17 | utzbo - Kiss in the dark [入って来るのは自由だけど 出るのは出来ない] |
 | 6.02 | 4.75 | 6.42 | 5.91 / 5.65 / 5.14 | <0.6x | 0.60x | jack | 215 | 132 | 25.3 | 3.21 | 31.5 / 30.0 | 98 / 97 | 40 / 0 / 50 | 13 |  | Hidingpast/さ - 非徘徊主義 (-ω-) |
@@ -650,12 +649,12 @@ Sorted by SR within each level.
 | 6.10 | 4.85 | 6.10 | 5.60 / 5.35 / 4.85 | <0.6x | 0.55x | chordstream | 275 | 108 | 17.7 | 2.19 | 33.0 / 29.5 | 86 / 82 | 35 / 8 / 9 | 54 | 93.89 | sak feat.みゅい - ハニエルのうた [EXTRA] |
 | 6.14 | 4.82 | 6.14 | 5.61 / 5.35 / 4.82 | 0.60x | 0.55x | chordstream | 145 | 121 | 16.5 | 1.95 | 34.5 / 29.5 | 76 / 74 | 32 / 10 / 0 | 64 | 94.47 | 巴マミとキュゥべえ　/差分　赤い人 - Tiro finale [ティロティロMASTER] |
 | 6.15 | 4.91 | 6.55 | 6.05 / 5.81 / 5.31 | <0.6x | 0.60x | jack | 136 | 127 | 22.9 | 3.36 | 31.0 / 26.0 | 99 / 85 | 17 / 0 / 56 | 58 |  | maki / obj. hplaner vs. 関西マヨ会 - sunken azure world [マヨマヨ] |
-| 6.15 | 5.08 | 6.95 | 6.52 / 6.31 / 5.88 | <0.6x | 0.50x | stream | 200 | 105 | 19.5 | 1.90 | 36.5 / 29.0 | 86 / 76 | 25 / 38 / 0 | 75 |  | wa. / 百舌谷 obj:kuro - Black Lotus [SP CHALLENGER+] |
+| 6.15 | 5.08 | 6.45 | 6.02 / 5.81 / 5.38 | <0.6x | 0.50x | stream | 200 | 105 | 19.5 | 1.90 | 36.5 / 29.0 | 86 / 76 | 25 / 38 / 0 | 75 |  | wa. / 百舌谷 obj:kuro - Black Lotus [SP CHALLENGER+] |
 | 6.16 | 4.85 | 6.16 | 5.64 / 5.37 / 4.85 | 0.60x | 0.55x | chordstream | 172 | 139 | 22.1 | 2.18 | 33.0 / 28.5 | 94 / 91 | 67 / 8 / 0 | 108 | 93.27 | 髭姫 feat.しゆ＆橘花音/ 差分 赤い人 - しぇる☆どっきんぐ ～だめ！このままじゃ溢れちゃう！～[HARDEST] |
 | 6.16 | 4.94 | 6.16 | 5.67 / 5.43 / 4.94 | <0.6x | 0.60x | chordstream | 145 | 122 | 21.6 | 2.44 | 31.5 / 28.0 | 87 / 79 | 55 / 1 / 3 | 51 | 94.32 | Sakamiya feat.遊左 未 - Suffering of screw [chaotic world] |
 | 6.18 | 4.84 | 6.18 | 5.64 / 5.38 / 4.84 | 0.60x | 0.55x | chordstream | 142 | 171 | 23.4 | 2.69 | 34.0 / 29.5 | 92 / 91 | 77 / 0 / 0 | 49 | 96.38 | SB_YUNE feat. 初音ミク/さ - Rosario -輪廻幻想譚- (EX) |
 | 6.19 | 4.87 | 6.19 | 5.66 / 5.40 / 4.87 | 0.60x | 0.60x | chordstream | 159 | 120 | 24.6 | 2.59 | 31.5 / 31.0 | 90 / 88 | 77 / 0 / 0 | 54 |  | えびです - DANCING KIWI [WARK] |
-| 6.19 | 4.91 | 6.99 | 6.48 / 6.22 / 5.70 | <0.6x | 0.55x | stream | 185 | 146 | 21.5 | 1.62 | 33.5 / 28.5 | 93 / 83 | 22 / 39 / 5 | 116 | 92.94 | NASA - Chocomint Mille-feuille [Jammed] |
+| 6.19 | 4.91 | 6.49 | 5.98 / 5.72 / 5.20 | <0.6x | 0.55x | stream | 185 | 146 | 21.5 | 1.62 | 33.5 / 28.5 | 93 / 83 | 22 / 39 / 5 | 116 | 92.94 | NASA - Chocomint Mille-feuille [Jammed] |
 | 6.20 | 4.88 | 6.20 | 5.67 / 5.41 / 4.88 | 0.60x | 0.60x | chordstream | 170* | 136 | 19.5 | 2.46 | 32.5 / 31.5 | 83 / 75 | 36 / 3 / 11 | 35 |  | ZUN(Arranged by kinoco nyokki) - We Are CrazyBackDancerz!!!!! [Dance Evolution] |
 | 6.20 | 4.84 | 6.20 | 5.66 / 5.39 / 4.84 | 0.60x | 0.55x | chordstream | 165 | 130 | 23.6 | 2.01 | 34.5 / 31.0 | 98 / 95 | 62 / 19 / 0 | 84 | 92.80 | LisicA - タマモッチ [Snother] |
 | 6.21 | 4.86 | 6.21 | 5.67 / 5.40 / 4.86 | 0.60x | 0.55x | chordstream | 155 | 131 | 19.2 | 2.22 | 33.5 / 30.0 | 83 / 74 | 50 / 0 / 0 | 47 |  | xelloscope / obj:Monsta - Apollo [Monsther+] |
@@ -664,7 +663,7 @@ Sorted by SR within each level.
 | 6.25 | 4.94 | 6.25 | 5.73 / 5.46 / 4.94 | <0.6x | 0.55x | chordstream | 196 | 123 | 20.7 | 2.38 | 33.5 / 31.5 | 89 / 82 | 49 / 2 / 8 | 65 | 92.55 | LiA / obj.swa - 星少女ステラユニオン -叛逆の物語- |
 | 6.25 | 5.11 | 6.25 | 5.80 / 5.57 / 5.11 | <0.6x | 0.50x | chordstream | 120 | 132 | 23.0 | 3.04 | 35.5 / 30.5 | 95 / 94 | 5 / 0 / 2 | 39 | 95.06 | -45 / selene. - Total Eclipse of the Sun -Nightmare- |
 | 6.25 | 4.96 | 6.25 | 5.73 / 5.48 / 4.96 | <0.6x | 0.55x | chordstream +tech | 160 | 115 | 16.6 | 1.89 | 33.5 / 30.5 | 78 / 72 | 32 / 14 / 0 | 61 |  | Magic Mash Man / New Genuine Magicial Girl / obj:BAECON - AXION [αχιον] |
-| 6.26 | 5.05 | 7.06 | 6.58 / 6.34 / 5.85 | <0.6x | 0.55x | stream | 250 | 135 | 17.7 | 1.69 | 33.0 / 27.0 | 83 / 77 | 10 / 39 / 0 | 63 |  | 11.Soccer Team - ドキッ！けふぃーとひ・み・つｖのサッカータイム☆☆ニャホニャホしても、いいんですよ･･･？　～KEFIFAワールドカップ編 We love 汚滝健太郎～ |
+| 6.26 | 5.05 | 6.56 | 6.08 / 5.84 / 5.35 | <0.6x | 0.55x | stream | 250 | 135 | 17.7 | 1.69 | 33.0 / 27.0 | 83 / 77 | 10 / 39 / 0 | 63 |  | 11.Soccer Team - ドキッ！けふぃーとひ・み・つｖのサッカータイム☆☆ニャホニャホしても、いいんですよ･･･？　～KEFIFAワールドカップ編 We love 汚滝健太郎～ |
 | 6.26 | 4.94 | 6.26 | 5.73 / 5.47 / 4.94 | <0.6x | 0.50x | chordstream | 195 | 121 | 22.8 | 1.88 | 36.0 / 31.0 | 90 / 87 | 46 / 19 / 0 | 113 | 95.10 | bbangsami feat.Sugar Reactor / Haping,SMIN/ 差分　赤い人 - kkotipari Hangaduk[HARDEST] |
 | 6.27 | 4.96 | 6.27 | 5.75 / 5.49 / 4.97 | <0.6x | 0.60x | chordstream | 134 | 128 | 20.2 | 2.83 | 32.0 / 28.5 | 93 / 87 | 66 / 0 / 0 | 32 |  | 哀愁マニア - the lost dedicated [memory] |
 | 6.27 | 4.94 | 6.97 | 6.44 / 6.17 / 5.64 | <0.6x | 0.55x | stream +tech | 90 | 133 | 16.4 | 1.76 | 34.5 / 31.5 | 85 / 81 | 9 / 24 / 6 | 60 |  | w_tre - mom [サレン] |
@@ -707,7 +706,7 @@ Sorted by SR within each level.
 | 6.63 | 5.20 | 6.63 | 6.06 / 5.77 / 5.20 | <0.6x | 0.50x | chordstream | 185 | 148 | 19.5 | 2.14 | 37.5 / 33.0 | 83 / 81 | 52 / 1 / 0 | 44 |  | くっちー Movie:HEART CREATE obj_jakko - 秩序の秋桜 [OVERHEAT] |
 | 6.65 | 5.21 | 6.65 | 6.07 / 5.78 / 5.20 | <0.6x | 0.50x | chordstream | 155 | 157 | 27.0 | 2.67 | 37.5 / 33.0 | 98 / 95 | 78 / 0 / 0 | 54 | 94.43 | - 4 5 /  s e l e n e . - A D D i c T i O N 4 5 0 0 0 0 0 -L u N A- |
 | 6.66 | 5.25 | 6.66 | 6.10 / 5.82 / 5.25 | <0.6x | 0.45x | chordstream | 180 | 139 | 17.1 | 2.13 | 39.5 / 33.0 | 72 / 66 | 36 / 1 / 2 | 53 |  | 鹿目まどか /差分　赤い人 - 円環の理 [ＱＢTHER] |
-| 6.67 | 5.25 | 7.37 | 6.80 / 6.52 / 5.96 | <0.6x | 0.50x | stream +tech | 185 | 127 | 16.6 | 1.49 | 37.5 / 32.5 | 79 / 66 | 18 / 33 / 0 | 84 |  | Jun Kuroda - Terpsichore [Li] |
+| 6.67 | 5.25 | 6.97 | 6.40 / 6.12 / 5.56 | <0.6x | 0.50x | stream +tech | 185 | 127 | 16.6 | 1.49 | 37.5 / 32.5 | 79 / 66 | 18 / 33 / 0 | 84 |  | Jun Kuroda - Terpsichore [Li] |
 | 6.70 | 5.33 | 6.70 | 6.15 / 5.88 / 5.33 | <0.6x | 0.50x | chordstream +tech | 186 | 135 | 17.5 | 2.04 | 38.0 / 32.5 | 73 / 66 | 18 / 13 / 4 | 54 | 96.08 | sound piercer obj:goe - Castorpollux [G2] |
 | 6.74 | 5.24 | 6.74 | 6.14 / 5.84 / 5.24 | <0.6x | 0.50x | chordstream | 190 | 101 | 18.5 | 2.22 | 35.5 / 34.0 | 82 / 74 | 38 / 2 / 1 | 55 | 92.45 | Yu^ta feat. みずにんじん - Sigmoid [Analytic] |
 | 6.75 | 5.34 | 6.75 | 6.19 / 5.91 / 5.35 | <0.6x | 0.50x | chordstream | 200 | 143 | 19.2 | 2.30 | 36.5 / 32.5 | 83 / 73 | 22 / 7 / 17 | 56 | 96.36 | 翡乃イスカ / A - Cosmogazer[2844.10.10] |

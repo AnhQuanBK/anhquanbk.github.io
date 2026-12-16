@@ -1,11 +1,11 @@
 ---
 name: log-session
-description: File an osu!mania 7K practice session into .claude/log/sessions.md, read from the player's local osu! stable files (replays in Data/r, scores.db, osu!.db). Adds the log table rows, a replay timing breakdown, checks against the training plan's rules and a focus for the next session, and updates the log's Current values table. Use when the player types /log-session, says they just played or finished a set or session, or asks to log, file or analyse today's plays.
+description: File an osu!mania 7K practice session into the week's log file (.claude/log/week-NN.md), read from the player's local osu! stable files (replays in Data/r, scores.db, osu!.db). Adds the log table rows, a replay timing breakdown, checks against the training plan's rules and a focus for the next session, and updates the Current values table in .claude/log/sessions.md. Use when the player types /log-session, says they just played or finished a set or session, or asks to log, file or analyse today's plays.
 ---
 
 # Log a practice session
 
-The player trains for osu!mania 7K. The log is `.claude/log/sessions.md`, and its rules come from `.claude/plan/training-plan.md`. You're the trainer: file the facts, read what they mean, and say what to do next.
+The player trains for osu!mania 7K. The log is split by plan week: `.claude/log/sessions.md` is the hub (Current values, how to log, an index of weeks), and each week's days and its weekly review are in `.claude/log/week-NN.md` (week 1 = `week-01.md`). The rules come from `.claude/plan/training-plan.md`. You're the trainer: file the facts, read what they mean, and say what to do next.
 
 **Source of results: the osu! files only.** Don't log results from memory, from chat text or from screenshots. If the files can't be reached, stop and say so (step 1).
 
@@ -21,7 +21,8 @@ If that prints `False` (for example, this session runs on the Mac, which has no 
 
 ## 2. Read the context
 
-- `sessions.md`: the **Current values** table, the current week and the latest Day section, including its last set (the times in its heading) and its **Focus for the next session**.
+- `sessions.md`: the **Current values** table and the **Weeks** index.
+- The newest `week-NN.md`: the latest Day section, including its last set (the times in its heading) and its **Focus for the next session**. If the latest Day is a week back, the focus may be at the end of the previous week's file.
 - `training-plan.md`: Section 1 (the rules card), and the section for the current phase and week (start date `2026-12-09`).
 - `baseline.md` only when you need something there (setup, pre-break peaks, re-entry test charts).
 
@@ -54,7 +55,7 @@ That gives acc, misses and UR per section type (stream, chordstream, chordjack, 
 
 Match the existing log exactly in format and voice: plain, short sentences, absolute dates, real numbers, key numbers in **bold**.
 
-- **Headings.** Day N = (date − 2026-12-09) + 1. Open `## Week k` when a new week starts (k = ceil(N / 7)), and `### Day N — YYYY-MM-DD` on the first set of a date. Start the Day section with a line: `Minutes: ~M · Hands: ?` and anything about the setup. Then a set line, for example `Evening set (20:22–20:51, ~30 min).`, with the source of the numbers.
+- **File and headings.** Day N = (date − 2026-12-09) + 1, week k = ceil(N / 7). Write into `.claude/log/week-NN.md`, with k as two digits (`week-02.md`, `week-10.md`). When a new week starts, create that file with the heading `# Week k: <start> to <end>`, a one-line phase note with the link back to `sessions.md` (copy the line from the previous week's file), and an empty `## Week k review` section at the end; then add its row to the **Weeks** table in `sessions.md`. Open `## Day N — YYYY-MM-DD` on the first set of a date, above the week's review section. `tools/pickcharts.py` reads the table rows under these Day headings for earlier results, so keep the heading form. Start the Day section with a line: `Minutes: ~M · Hands: ?` and anything about the setup. Then a set line, for example `Evening set (20:22–20:51, ~30 min).`, with the source of the numbers.
 - **Table**, with the log's columns: `| Day | Map | SR | Rate / mods | Acc | MAX:300 | UR / mean | Miss | Note |`.
   - Map: `Artist - Title [Diff] (`slN`)`. Drop the `[[BMS] [sl_N]]` tag from the diff name, because the level goes in the backticks.
   - SR is at the rate played. For HT/DT: `5.02 at HT (6.42 NM)`, with the mean marked `(real time)`.
@@ -72,7 +73,7 @@ Match the existing log exactly in format and voice: plain, short sentences, abso
 
 ## 6. Update Current values
 
-Edit only rows the new results change, in `sessions.md`'s Current values table:
+Edit only rows the new results change, in `sessions.md`'s Current values table (it stays in the hub, not in the week files):
 - **Comfort SR C:** change it only by the plan's rule (≥96% on 3 different maps at the top of the band on 2 separate days → +0.2★), or when a re-entry test sets it. Otherwise add the new evidence in a few words.
 - **Mean hit error / UR:** put the newest result first, dated. Shrink older entries to one trend clause, so the cell doesn't keep growing. Aim for 3 sentences at most.
 - **Axis levels:** update them when a 7K Regular Dan Practice song was played (≥96% holds the tier).
@@ -85,9 +86,9 @@ Don't edit `baseline.md` or `training-plan.md` yourself. If the results call for
 ## 8. Reply
 
 Keep the chat reply short. The detail lives in the log. Give:
-- one line on what was filed and where (a link to `.claude/log/sessions.md`, plus the Day and set),
+- one line on what was filed and where (a link to the week file, `.claude/log/week-NN.md`, plus the Day and set),
 - 2–4 bullets with the main findings,
 - the top items of the next focus,
 - any proposed changes from step 7, as a question.
 
-If a full week has passed since the last weekly review, mention that the review is due (plan Section 6).
+If a full week has passed since the last weekly review, mention that the review is due (plan Section 6). The review goes in that week's `## Week k review` section, and its one-line outcome in the Review column of the Weeks table in `sessions.md`.

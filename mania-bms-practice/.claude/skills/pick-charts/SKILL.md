@@ -9,7 +9,7 @@ The player trains for osu!mania 7K (rice first). Charts come from three collecti
 
 ## 1. Work out the slot
 
-From the request, or from `.claude/log/sessions.md` (Current values: comfort SR **C**; the latest **Focus for the next session**) and `.claude/plan/training-plan.md` (Section 1 bands, Section 5 day types):
+From the request, or from the log (`.claude/log/sessions.md`, Current values: comfort SR **C**; the newest `.claude/log/week-NN.md`, the latest **Focus for the next session**) and `.claude/plan/training-plan.md` (Section 1 bands, Section 5 day types):
 - **Axis:** chordstream, speed (stream), jack, or tech. Endurance/stamina days use chordstream.
 - **eSR range:** from the plan's bands around C (consolidation C−0.3 to C, push C+0.8 to C+1.2, or what the focus set).
 - **Limits** the focus or log set, e.g. "no chordjack sections", a density wall, fresh charts only.

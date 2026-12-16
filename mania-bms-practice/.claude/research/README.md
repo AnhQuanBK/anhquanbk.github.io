@@ -1,6 +1,6 @@
 # Research notes: 7-key rhythm games (osu!mania 7K and BMS)
 
-Reference material for the training project. Step 1 (files 01–05) describes the games and their vocabulary. Step 2 (`reports/`) covers training methodology. The training plan is in [../plan/training-plan.md](../plan/training-plan.md) and the session log in [../log/sessions.md](../log/sessions.md).
+Reference material for the training project. Step 1 (files 01–05) describes the games and their vocabulary. Step 2 (`reports/`) covers training methodology. The training plan is in [../plan/training-plan.md](../plan/training-plan.md) and the session log in [../log/sessions.md](../log/sessions.md) (Current values and an index of the week files).
 
 **Project focus:** the goal is **osu!mania 7K**. Within 7K the priority is **rice (dense tap-note maps) over LN**. BMS matters only as a source of practice charts, played as 7K converts in osu! with the scratch lane removed. Read [02-osu-mania.md](02-osu-mania.md) and [04-glossary.md](04-glossary.md) first. In [03-bms.md](03-bms.md), only the difficulty-table section is directly useful; the rest is background.
 
