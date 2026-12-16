@@ -120,10 +120,11 @@ Example odds use 3.30 data and poe.ninja Covens prices from 2026-12-15 (1 Divine
 
 - **When**: endgame jewellery, helmets, gloves and boots that need two influenced mods (e.g. +1 gem levels, curse on hit).
 - **Steps**:
-  1. Make two items, each with one wanted influenced mod. Conqueror's Exalted Orbs on non-influenced rares add an influence and an influenced mod.
-  2. Use the Awakener's Orb: it destroys one item and moves one of its influenced mods onto the other.
-- **Usual odds**: influenced pools are small. Use `--influence Hunter` with `--method exalt` to price step 1. The Awakener step isn't modelled.
-- **Prices**: Conqueror Exalts 20–62c each.
+  1. Make two items, each with **exactly one** influenced mod, the one you want. Influence Exalts (Shaper's, Elder's or Conqueror's) on non-influenced rares add an influence and an influenced mod; the Craicic Maw beastcraft (~3c) adds more once the item has the influence.
+  2. Use the Awakener's Orb (~2.8 Div): it destroys one item and keeps one influenced mod from each item on the other. All other mods are rerolled. The two kept mods must be in different mod groups.
+- **Usual odds**: influenced pools are small. An influence Exalt rolls **only** influenced mods, so `--method exalt --influence X` (which mixes in normal mods) under-states the chance: divide the mod's weight by the total of the `[X]` lines from `mods <base> --influence X`. The Awakener step isn't modelled.
+- **Prices**: influence Exalts 14–63c each (2026-12-16).
+- **Full notes**: [research/influence-orbs.md](../research/influence-orbs.md), including the Orb of Dominance for Elevated mods.
 - **3.30**: Fated influenced items now guarantee an influenced mod.
 
 ### 10. Eldritch implicits [unchanged]

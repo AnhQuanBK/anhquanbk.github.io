@@ -64,9 +64,10 @@ Checked against GGG's official patch notes on 2026-12-15: 3.30.0 and every patch
 
 ### Influence and Eldritch [unchanged]
 
-- **Conqueror Exalted Orbs** add their influence + a mod to a non-influenced rare.
+- **Influence Exalted Orbs** (Shaper's, Elder's and the four Conqueror ones) add their influence + a mod from that influence's pool only, to a non-influenced rare.
 - **Awakener's Orb** destroys item A and moves its influence (one influenced mod) onto item B of the same class. B is rerolled as a rare with both influences.
-- **Orb of Dominance** (Maven's Orb), on an item with 2+ influenced mods, removes one and upgrades another.
+- **Orb of Dominance** (Maven's Orb), on an item with 2+ influenced mods, removes one at random and upgrades another one tier (T1 becomes an Elevated mod). **Body armour, helmet, gloves and boots only.**
+- Full notes, odds and prices: [influence-orbs.md](influence-orbs.md).
 - **Eldritch currency** (body, helmet, gloves, boots; not on Shaper, Elder or Conqueror items):
   - Embers (Exarch) and Ichors (Eater) add or reroll implicits. The higher-tier side is **dominant**.
   - Eldritch Chaos, Exalt and Annul touch **prefixes only** (Exarch dominant) or **suffixes only** (Eater dominant).

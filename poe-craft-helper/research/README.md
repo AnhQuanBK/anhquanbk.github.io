@@ -11,6 +11,7 @@ Researched 2026-12-15. These notes back the crafting instructions this project p
 | [beastcrafting.md](beastcrafting.md) | PoE 1 beastcraft recipes, 3.30 changes, beast prices, which crafts are worth it |
 | [reflecting-mist.md](reflecting-mist.md) | PoE 1 Reflecting Mist: what it does to rare jewellery, scaling, inverted mods, strategy, price |
 | [recombinators.md](recombinators.md) | PoE 1 Recombinator: how it works, 3.30 mod-count odds, exclusive mods, strategies that still work |
+| [influence-orbs.md](influence-orbs.md) | PoE 1 Shaper's/Elder's/Conqueror's Exalted Orbs, Awakener's Orb, Orb of Dominance and Elevated mods: rules, odds, prices, buy-vs-craft |
 | [poe2-crafting.md](poe2-crafting.md) | PoE 2 crafting, how it differs from PoE 1, 1.0 changes |
 | [data-sources.md](data-sources.md) | Where to get mod weights and prices (Craft of Exile, poedb), the file formats, and rules for using them |
 
