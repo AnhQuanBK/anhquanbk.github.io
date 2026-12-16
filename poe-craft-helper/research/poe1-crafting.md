@@ -118,6 +118,8 @@ Checked against GGG's official patch notes on 2026-12-15: 3.30.0 and every patch
 
 ### Recombinators [3.30]
 
+Full notes, odds and strategies: [recombinators.md](recombinators.md).
+
 - ★ The result keeps the **chosen base's item level** (no longer an average).
 - ★ When counting prefixes or suffixes for the result, mods that can't exist on the result base are now ignored. With 1–3 total on one side, the average result now has fewer. With 4+ the average is unchanged.
 - ★ Not usable on corrupted items, even "Can be modified while Corrupted" ones.

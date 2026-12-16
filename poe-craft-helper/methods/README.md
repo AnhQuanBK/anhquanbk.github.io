@@ -143,7 +143,10 @@ Example odds use 3.30 data and poe.ninja Covens prices from 2026-12-15 (1 Divine
   - With 1–3 mods on a side, the result tends to have fewer mods.
   - Some bench mods count as Exclusive (0e).
   - Not usable on corrupted items.
-- **Model**: not modelled. Odds come from Craft of Exile or by hand.
+  - Mods the result base can't roll no longer count toward the pool (NNN padding is dead).
+- **Odds (3.30, player-measured)**: 1+1 now keeps both only 4% of the time (was ~33%). Pools of 4+ are unchanged: a pool of 4 keeps 3 mods 30% of the time.
+- **Plan**: pad each side to a pool of 4 with the same non-exclusive craft on both items. Check that this still works after 3.30.0e on cheap items first.
+- **Model**: not modelled. Odds tables and strategies: [research/recombinators.md](../research/recombinators.md).
 
 ### 12. Fractured bases [3.30 supply change]
 
