@@ -9,6 +9,7 @@ Researched 2026-12-15. These notes back the crafting instructions this project p
 | [README.md](README.md) | The game, the two titles, the current leagues, and where to check facts |
 | [poe1-crafting.md](poe1-crafting.md) | PoE 1 item and affix rules, every crafting currency and method, 3.30 changes |
 | [beastcrafting.md](beastcrafting.md) | PoE 1 beastcraft recipes, 3.30 changes, beast prices, which crafts are worth it |
+| [reflecting-mist.md](reflecting-mist.md) | PoE 1 Reflecting Mist: what it does to rare jewellery, scaling, inverted mods, strategy, price |
 | [poe2-crafting.md](poe2-crafting.md) | PoE 2 crafting, how it differs from PoE 1, 1.0 changes |
 | [data-sources.md](data-sources.md) | Where to get mod weights and prices (Craft of Exile, poedb), the file formats, and rules for using them |
 
@@ -19,6 +20,8 @@ Each section in the crafting files carries one of these marks:
 - **[3.30]**: confirmed in GGG's official PoE 1 patch notes (3.30.0 through 3.30.0f Hotfix, read 2026-12-15).
 - **[unchanged]**: a PoE 1 system the 3.30 notes don't mention, so it works as it did in 3.29.
 - **[1.0]**: read in a third-party source written for PoE 2 1.0.
+- **[wiki 3.29]**: read on PoE Wiki in a version last edited during 3.29, with no 3.30 change found.
+- **[poedb]**: read on poedb.tw, which shows current game data, but not confirmed in the 3.30 patch notes.
 - **[old guide]**: read in a guide last updated before the current patch (mostly 3.24, March 2024). Probably still true, but check.
 - **[known]**: long-standing game rules from general knowledge, not re-read this time. Check numbers before building a craft on them.
 - **[unverified]**: sources disagreed, or none covered it.
