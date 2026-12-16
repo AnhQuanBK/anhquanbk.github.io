@@ -3,7 +3,7 @@
 Crafting instructions for **Path of Exile 1, patch 3.30 (Covens of Umbra), trade league**, backed by real mod weights and current prices. Plans assume currency and bases can be bought, and compare the craft cost with buying the finished item.
 
 - [methods/](methods/README.md): library of craft methods (when to use, steps, odds, traps), and [which fit each item type](methods/by-item-type.md).
-- [plans/](plans/): craft plans in a standard format ([TEMPLATE.md](plans/TEMPLATE.md)). First example: [Stygian Vise, life + triple resistance](plans/stygian-vise-life-res.md).
+- [plans/](plans/): craft plans in a standard format ([TEMPLATE.md](plans/TEMPLATE.md)). Examples: [Stygian Vise, life + triple resistance](plans/stygian-vise-life-res.md), [Twilight Regalia, double ES + Mana Reservation Efficiency](plans/twilight-regalia-es-reservation.md).
 - [research/](research/README.md): game and crafting notes (checked against GGG's official 3.30 patch notes), where the data comes from, and the [calculator check against Craft of Exile](research/calculator-check.md).
 - `poecraft/`: odds and cost calculator (Python 3.10+, standard library only).
 - [CREDITS.md](CREDITS.md): data sources and licences.
