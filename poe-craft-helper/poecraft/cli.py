@@ -16,6 +16,7 @@ from .engine import (
     build_pool,
     cost_items,
     fmt_values,
+    limit_note,
     parse_keep,
     parse_target,
     price_per_try,
@@ -107,6 +108,10 @@ def cmd_mods(args):
     print(f"{item.name} ({item.base_name}), item level {args.ilvl}"
           + (f", influence: {', '.join(_split(args.influence))}" if args.influence else "")
           + (f", fossils: {', '.join(f.name for f in fossils)}" if fossils else ""))
+    for rarity in ("rare", "magic"):
+        note = limit_note(item, rarity)
+        if note:
+            print("Note:", note)
     for side in ("prefix", "suffix"):
         if args.side and args.side != side:
             continue

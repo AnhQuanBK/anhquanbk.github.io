@@ -106,6 +106,7 @@ The mod data and the 4/5/6 mod-count weights come from Craft of Exile. Unlike Cr
   - Positive multipliers on the same tag **add up**: two ×10 Fossils on one tag give ×20. This is Craft of Exile's default.
   - Multipliers below 1 multiply together.
   - A weight of 0 or a blocked tag removes the mod.
+- **Experimented bases**: "±N Prefix/Suffix Modifier(s) allowed" implicits shift the normal limits (1+1 magic, 3+3 rare). Picking stops when no slot is left, so a rare Focused Amulet (2+1) always rolls exactly 3 mods and a magic one none. The output prints a note with the limits. Where a base has more magic slots than 2 (Composite and Ratcheting Rings: 4 on one side), Alteration still rolls 1 or 2 mods; whether the game does the same isn't checked.
 - **Rerolls** are simulated. The output gives a 95% range. With the default 100,000 tries the error is small, but add `--trials` for very rare targets (fewer than about 30 hits triggers a warning).
 - **Tests** (`python3 -m unittest discover -s tests -v`):
   - Stygian Vise weights match poedb's belt table (prefix total 51,550, suffix total 67,000).
@@ -113,6 +114,7 @@ The mod data and the 4/5/6 mod-count weights come from Craft of Exile. Unlike Cr
   - The Alteration simulation matches a hand calculation.
   - The Chaos and Fossil simulations match an exact walk through every pick order (including the Pristine + Scorched case where Craft of Exile's calculator is off).
   - "Either", "N of" and open-slot targets.
+  - Experimented-base limits (Focused/Simplex Amulet, Helical/Composite Rings…) and Focused Amulet rerolls against the exact walk.
 
 ### Not modelled yet
 

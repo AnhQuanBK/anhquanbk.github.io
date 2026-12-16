@@ -5,6 +5,11 @@ The rules follow Craft of Exile's model:
 * A rare reroll (Chaos, Alchemy, Essence, Fossil, Harvest reforge) gives 4, 5 or 6
   mods with chances 2/3, 1/4, 1/12 (Craft of Exile `affNumProbs`).
 * A magic reroll (Alteration, Transmutation) gives 1 or 2 mods, half the time each.
+* Bases with "+/-N Prefix/Suffix Modifier(s) allowed" implicits (Heist Experimented
+  bases: Focused/Simplex Amulet, Helical/Composite/... Rings) shift the rarity's
+  normal limits (1+1 magic, 3+3 rare), never below 0. Picking stops once no slot
+  is left, so a Focused Amulet (2+1) always gets exactly 3 mods from a rare reroll
+  and a magic one gets none, as the PoE Wiki describes.
 * Mods are picked one at a time, weighted, from every mod that still fits:
   the prefix/suffix limit isn't reached and no chosen mod shares a mod group.
   A picked mod's tier is then chosen by tier weight.
@@ -123,10 +128,39 @@ def used_groups(mods: list[Rolled]) -> set[str]:
     return groups
 
 
+ALLOWED_RE = re.compile(r"^([+-]\d+) (Prefix|Suffix) Modifiers? allowed$")
+
+
+def allowed_shift(item: BaseItem) -> tuple[int, int]:
+    """(prefix, suffix) change to the affix limits from the base's implicits."""
+    shift = {"Prefix": 0, "Suffix": 0}
+    for imp in item.implicits:
+        m = ALLOWED_RE.match(imp.strip())
+        if m:
+            shift[m[2]] += int(m[1])
+    return shift["Prefix"], shift["Suffix"]
+
+
 def affix_limits(item: BaseItem, rarity: str) -> tuple[int, int]:
     if item.group in ("Jewels", "Cluster Jewels"):
         raise CraftError("Jewels follow different affix rules (2+2, 3-4 mods) and aren't supported yet.")
-    return (1, 1) if rarity == "magic" else (3, 3)
+    base = 1 if rarity == "magic" else 3
+    dp, ds = allowed_shift(item)
+    return max(0, base + dp), max(0, base + ds)
+
+
+def limit_note(item: BaseItem, rarity: str) -> str | None:
+    """A note when this base doesn't use the normal limits, else None."""
+    if allowed_shift(item) == (0, 0):
+        return None
+    p, s = affix_limits(item, rarity)
+    plural = lambda n, word: f"{n} {word}" + ("" if n == 1 else "es")  # noqa: E731
+    note = f"{item.name}: a {rarity} item holds at most {plural(p, 'prefix')} + {plural(s, 'suffix')}"
+    if rarity == "rare" and p + s < 6:
+        note += f"; a rare reroll gives at most {p + s} mods"
+    if p + s == 0:
+        note += "; it can't have any mods"
+    return note + "."
 
 
 # --------------------------------------------------------------------------- pool
@@ -564,8 +598,13 @@ def run(setup: Setup, method: str, trials: int = 100000, seed: int | None = None
         raise CraftError("Flasks can only be magic: use alt or aug (and a bench craft or beast for the rest).")
 
     if method in ADD_METHODS:
-        return _exact_add(setup, method)
-    return _simulate_reroll(setup, method, trials, seed)
+        res = _exact_add(setup, method)
+    else:
+        res = _simulate_reroll(setup, method, trials, seed)
+    note = limit_note(setup.item, "magic" if method in ("alt", "aug") else "rare")
+    if note:
+        res.notes.insert(0, note)
+    return res
 
 
 def _exact_add(setup: Setup, method: str) -> Result:

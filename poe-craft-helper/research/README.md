@@ -10,6 +10,7 @@ Researched 2026-12-15. These notes back the crafting instructions this project p
 | [poe1-crafting.md](poe1-crafting.md) | PoE 1 item and affix rules, every crafting currency and method, 3.30 changes |
 | [beastcrafting.md](beastcrafting.md) | PoE 1 beastcraft recipes, 3.30 changes, beast prices, which crafts are worth it |
 | [reflecting-mist.md](reflecting-mist.md) | PoE 1 Reflecting Mist: what it does to rare jewellery, scaling, inverted mods, strategy, price |
+| [focused-amulet.md](focused-amulet.md) | PoE 1 Focused Amulet (Experimented base): 2 prefix + 1 suffix at double value, +4 gem-level targets, odds, how to get it |
 | [recombinators.md](recombinators.md) | PoE 1 Recombinator: how it works, 3.30 mod-count odds, exclusive mods, strategies that still work |
 | [influence-orbs.md](influence-orbs.md) | PoE 1 Shaper's/Elder's/Conqueror's Exalted Orbs, Awakener's Orb, Orb of Dominance and Elevated mods: rules, odds, prices, buy-vs-craft |
 | [poe2-crafting.md](poe2-crafting.md) | PoE 2 crafting, how it differs from PoE 1, 1.0 changes |

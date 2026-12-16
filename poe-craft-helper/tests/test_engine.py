@@ -17,6 +17,7 @@ from poecraft.engine import (
     MAGIC_COUNTS,
     RARE_COUNTS,
     affix_limits,
+    limit_note,
     Setup,
     build_pool,
     candidates,
@@ -226,6 +227,43 @@ class EngineTests(unittest.TestCase):
             self.assertLessEqual(len(mods) - pre, 3)
             groups = [g for r in mods for g in r.mod.groups]
             self.assertEqual(len(groups), len(set(groups)))
+
+    def test_experimented_base_limits(self):
+        # "+/-N Prefix/Suffix Modifier(s) allowed" implicits shift the 1+1 / 3+3 limits.
+        expected = {
+            "Focused Amulet": ((2, 1), (0, 0)),
+            "Simplex Amulet": ((1, 2), (0, 0)),
+            "Helical Ring": ((1, 4), (0, 2)),
+            "Composite Ring": ((6, 0), (4, 0)),
+            "Stygian Vise": ((3, 3), (1, 1)),
+        }
+        for name, (rare, magic) in expected.items():
+            item = self.game.item(name)
+            self.assertEqual(affix_limits(item, "rare"), rare, name)
+            self.assertEqual(affix_limits(item, "magic"), magic, name)
+        self.assertIsNone(limit_note(self.vise, "rare"))
+
+    def test_focused_amulet_rerolls(self):
+        focused = self.game.item("Focused Amulet")
+        fire = parse_target(self.game, focused, "Level of all Fire Skill Gems")
+        # Rare reroll: always exactly 2 prefixes + 1 suffix, checked against the exact walk.
+        pool = build_pool(self.game, focused, 86)
+        exact = exact_reroll(pool, fire, (2, 1), RARE_COUNTS)
+        res = run(Setup(self.game, focused, 86, targets=[fire]), "chaos", trials=200_000, seed=2)
+        self.assertLess(abs(res.p - exact), 4 * res.std_err, (res.p, exact))
+        # Every reroll fills all 3 slots: the prefix side is always full.
+        res = run(Setup(self.game, focused, 86, targets=[fire], open_prefix=1), "chaos", trials=5000, seed=2)
+        self.assertEqual(res.p, 0.0)
+        # Magic Focused Amulets can't have mods.
+        self.assertEqual(run(Setup(self.game, focused, 86, targets=[fire]), "alt", trials=2000, seed=2).p, 0.0)
+        self.assertEqual(run(Setup(self.game, focused, 86, targets=[fire]), "aug").p, 0.0)
+        # Exalt with the suffix full and one prefix open: only prefixes can be added.
+        keep = [parse_keep(self.game, focused, "Level of all Skill Gems", 86),
+                parse_keep(self.game, focused, "Fire Resistance", 86)]
+        res = run(Setup(self.game, focused, 86, keep=keep, targets=[fire]), "exalt")
+        pre = sum(e.total for e in pool.entries if e.prefix)
+        self.assertAlmostEqual(res.p, 200 / (pre - 50), places=12)
+        self.assertIn("2 prefixes + 1 suffix", res.notes[0])
 
     def test_counts_tables(self):
         self.assertEqual(sum(w for _, w in RARE_COUNTS), 12)
