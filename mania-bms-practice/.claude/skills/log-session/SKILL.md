@@ -67,7 +67,7 @@ Match the existing log exactly in format and voice: plain, short sentences, abso
   - **L–R gap** and the **late left thumb** (Space alone vs with left fingers),
   - **where the misses are** (thin stream vs chords),
   - repeated charts vs their earlier plays (acc, UR, mean).
-- **Plan rule checks**, stated plainly with numbers: plays under the week's acc floor, plays under 90% ("too hard"), more than 3 plays of one chart in a day, minutes against the week's budget, maps outside the bands around C, dan attempt rules, and any **gate** that the log's focus set (for example the XVOTO ≥97% gate for the re-entry test). Put off-plan plays under an **Off-plan:** bullet. Don't scold.
+- **Plan rule checks**, stated plainly with numbers: plays under the week's acc floor, plays under 90% ("too hard"), more than 1 play of one chart in a day (plan v1.4), minutes against the week's budget, maps outside the bands around C, dan attempt rules, and any **gate** that the log's focus set (for example the XVOTO ≥97% gate for the re-entry test). Put off-plan plays under an **Off-plan:** bullet. Don't scold.
 - **Session summary** when it's the day's last set (total plays, minutes, the main finding), and a **Focus for the next session** with 3–5 concrete items: time cap, warm-up, main block with SR/eSR ranges and specific charts when you can pick them (the chart docs `research/08`–`10` list them by role), cues, and the plan's next day type. Use rest days the plan sets.
   - **Pick and check charts with `pickcharts.py`**, as in the `pick-charts` skill: `find --axis <axis> --esr <lo> <hi>` for candidates, then `check` on every chart you name. Give each its type with the tech flag. A tech-flagged chart goes only in a tech slot, at its eSR as tech (SR + 0.7).
 

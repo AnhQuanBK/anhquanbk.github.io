@@ -38,7 +38,8 @@ Drop or move any chart whose WARN lines conflict with the slot:
 - **tech-flagged** → tech slot only, at its eSR as tech;
 - **chordjack/jack** share → not where the slot says no chordjacks;
 - **BPM changes, LN-heavy** → skip (plan Section 5);
-- a **LOG** row under 90% → it's "too hard" by the plan: 0.8–0.9x or later, not a repeat at 1.0x.
+- a **LOG** row under 90% → it's "too hard" by the plan: pick a fresh map with the same pattern 0.2–0.4★ lower instead (a 0.8–0.9x copy is optional), not a repeat at 1.0x;
+- a **LOG** row from today → the plan allows 1 play of a chart a day (v1.4): pick another. Prefer charts the player hasn't played for drills too: repeats make them nervous.
 
 Charts outside the CSVs (osu! maps, dan practice packs) aren't found: run `.claude/tools/chartinfo.py "F:/osu!" "<words>"` for their profile, on the PC only.
 

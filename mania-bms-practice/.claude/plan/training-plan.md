@@ -1,4 +1,4 @@
-# 7K rice training plan (v1.3)
+# 7K rice training plan (v1.4)
 
 Written 2026-12-09. `Start: 2026-12-09`.
 
@@ -7,6 +7,8 @@ Written 2026-12-09. `Start: 2026-12-09`.
 **v1.2 (2026-12-11):** the volume ramp is one step faster (player's decision). Week 2 is now 60–75 min, Week 3 about 90 min and Week 4 1.5–2 h, all in 2 blocks, so the full 1.5–2 h comes back in Week 4 instead of Week 5. Week 1 stays at 30–45 min. Why: recovery is faster than the plan assumed (familiar 5–5.5★ charts went from 6–12% to 2–3% below peak in 3 days; unfamiliar sl6 5.43★ 96.44% on Day 3), and there have been no signs of fatigue after ~115 min on Day 2 and ~60 min on Day 3. **Guardrail:** if the fatigue or pain rule in Section 1 fires, go back to the v1.1 ramp (45–60 / 60–90 / 75–120 min).
 
 **v1.3 (2026-12-14, Week 1 review, player's decision):** the **speed offset goes from +0.8 to +0.3**, re-checked at the Week 2 review. Why: 4 of 4 speed charts played like chordstream at the same raw SR plus 0.2–0.3 (zodiac ANOTHER7 4.22 → 98.10%, MK-ULTRA 5.20 → 96.08%, Remembrance 5.52 → 95.47%, Astraia 5.61 → 96.55%; chordstream Lapis 5.21 → 96.49%, QSHELL 5.74 → 96.15%). These speed charts stay mostly under 24 nps; thin stream above it is still the weak spot. The Jack day's chord-size progression stays as written (player's choice).
+
+**v1.4 (2026-12-18, Week 2 Day 3, player's decision):** **fresh maps instead of repeats.** The same chart is played once a day at most, failed pushes and drills are repaired with a new map built on the same pattern instead of a rate copy or a replay, and knock-list maps get one try a day. Rate copies stay available but optional. Why: the player gets nervous when repeating a map several times (2026-12-18), and the planned 0.85x copies went unplayed on 12-17 and 12-18. The library mostly has enough: on 12-18, `pickcharts.py find --fresh` gave 10–33 unplayed chordstream, speed and tech charts in a 0.2–0.4★ range around C. Jack is thin (none at 5.25–5.45, 4 at 5.0–5.6), so a jack drill may use a map last played long ago, or a rate copy.
 
 Built from [the step 2 report](<../research/reports/7K rice training methodologies.md>) and [baseline.md](../profile/baseline.md). The tags **[C]** (community practice), **[E]** (research) and **[I]** (my inference) mean the same as in the report. Every number in this plan is a starting value. The weekly review is where we change them.
 
@@ -28,10 +30,10 @@ Built from [the step 2 report](<../research/reports/7K rice training methodologi
 | Consolidation (about 60% of plays) | Maps at C−0.3 to C★, aiming for 95–97% |
 | Push / knock (about 25%) | Maps at C+0.8 to C+1.2★, aiming for about 93% |
 | Stamina (about 15%) | One 4–6 minute constant-density map a day, no pausing |
-| Too hard | Under 90%: lower the rate 0.1–0.2x, or drop the map. Never mash. |
-| Same chart | 2–3 full plays a day at most (stamina benchmark maps excepted) |
+| Too hard | Under 90%: drop the map for the day and play a fresh map with the same pattern 0.2–0.4★ lower (v1.4; a rate copy 0.1–0.2x slower is optional). Never mash. |
+| Same chart | 1 full play a day (v1.4; was 2–3). Stamina benchmark maps excepted |
 | Dan attempts | 1 a day, 2 a week at most. Fresh: after the warm-up and before the skill block. NoMod, no pausing inside a song. |
-| After a failed push | Don't retry the whole map. Replay the broken part at 0.85x, or find a map built on that pattern. |
+| After a failed push | Don't retry the map that day. Find a fresh map built on the broken pattern at about C to C+0.3★ (`pickcharts.py find --fresh`). A 0.85x copy of the broken part is optional (v1.4). |
 | Rests | 10 s to 2 min between maps. Stand up for 5 minutes every 20–30 minutes of dense play. |
 | Stop the day | Numbness, tingling, loss of finger control, or pain that lasts into the next day |
 
@@ -41,7 +43,7 @@ Sources: [C] midgy, Makise, matarin, Siimamu, komainu, iidx.org; [E] Duke 2009, 
 | Signal | Action |
 |---|---|
 | ≥96% on **3 different maps** at the top of the consolidation band, on **2 separate days** | Raise C by 0.2★ |
-| A rate copy held at ≥96% (≥98% for long stamina maps) on 2 days | Next rate step, +0.05x |
+| A rate copy held at ≥96% (≥98% for long stamina maps) on 2 days, if you use rate copies (optional since v1.4) | Next rate step, +0.05x |
 | First plays of the day (after warm-up) drop ≥2% below normal for 2 days in a row | Fatigue: drop one volume step for a week |
 | No rise in C for 3 weeks | Plateau: spend 1 week on C−0.5★ material (matarin's fix), and give more time to the weakest axis |
 | Pain that lasts into the next day | 2 rest days, then come back one volume step lower |
@@ -130,7 +132,7 @@ Each course song also exists as a single map in the four "7K Regular Dan {Jack, 
 
 Rules [I]:
 - **Axis level** = the highest tier whose anchor you hold at **≥96%**. Each axis has its own level, kept in the log's "Current values". The **weakest axis** is the one with the lowest level; on a tie, the one with the lowest accuracy on its next-tier song.
-- **Anchors are tests, not practice material.** Play them in the Week 4 test (one try each, fresh, NoMod, up to each axis's next tier), and in Phases 1–2 only inside the 7th dan attempts. A song you replay daily gets memorised and stops measuring the skill. One exception: the next-tier anchor of an axis may sit in the knock list (3 tries a day at most).
+- **Anchors are tests, not practice material.** Play them in the Week 4 test (one try each, fresh, NoMod, up to each axis's next tier), and in Phases 1–2 only inside the 7th dan attempts. A song you replay daily gets memorised and stops measuring the skill. One exception: the next-tier anchor of an axis may sit in the knock list (1 try a day, v1.4).
 - Practice volume still comes from other maps at the right eSR. To find maps that look like an anchor, compare their pattern numbers with `tools/danpattern.py --maps <folder>`.
 
 ### Block shape
@@ -144,9 +146,9 @@ Each day uses the same template: **warm-up 10–15 min → skill block 30–40 m
 
 | Day | Axis | Skill block (C−0.3 to C★, 95–97%) | Push / knock (C+0.8 to C+1.2★) |
 |---|---|---|---|
-| **A** | Jack / chordjack | Chordjack and minijack maps. Across the dans the jack speed stays at about 120–155 BPM 1/4; what grows is chord size (2.2 → 3.3 notes a row) and minijacks inside fast streams (the 8th-dan type). Progress by chord thickness and density, not by jack BPM, and include fast-stream minijack maps. One 0.85x repair drill on centre-thumb (Space) minijacks and jacks next to the centre. No vibro except as a cool-down. | Chordjack-heavy maps. BMS jack picks: ★15 Vantablack, ★15 Endymion [Selene], ★18 Whiteout, ★14 E reviver (Siimamu, others) |
+| **A** | Jack / chordjack | Chordjack and minijack maps. Across the dans the jack speed stays at about 120–155 BPM 1/4; what grows is chord size (2.2 → 3.3 notes a row) and minijacks inside fast streams (the 8th-dan type). Progress by chord thickness and density, not by jack BPM, and include fast-stream minijack maps. One repair drill on centre-thumb (Space) minijacks and jacks next to the centre: a fresh map with that pattern below C (v1.4; a 0.85x copy is optional). No vibro except as a cool-down. | Chordjack-heavy maps. BMS jack picks: ★15 Vantablack, ★15 Endymion [Selene], ★18 Whiteout, ★14 E reviver (Siimamu, others) |
 | **B** | Tech | Stairs, rolls, brackets, trills and denims across the middle, with frequent snap changes (1/3, 1/4, 1/6). The dans keep the rhythm irregular at every tier and add density, so progress by density at the same irregularity. Maps by spoonguy ("skill checks"). Converts on **Random**, except stair and symmetric charts. | Skill-check maps above C |
-| **C** | Speed | Fast streams and bursts. Maps by qodtjr (dense streams). The dans scale speed by how fast one hand moves (`hand` in danpattern.py, rows/s): 8th ≈ 13.5, 10th ≈ 15, Zenith ≈ 19. Pick maps by that number. Drill: a one-hand trill at half the target stream speed. Then **1–2 overspeed plays at 1.1x** of a consolidation map, followed by the same map at 1.0x. | Burst-heavy maps; dense BMS picks: ★14 Angelic Snow, ★18 図書室のエルザ, ★18 Kreuz |
+| **C** | Speed | Fast streams and bursts. Maps by qodtjr (dense streams). The dans scale speed by how fast one hand moves (`hand` in danpattern.py, rows/s): 8th ≈ 13.5, 10th ≈ 15, Zenith ≈ 19. Pick maps by that number. Drill: a one-hand trill at half the target stream speed. Then **1–2 overspeed plays at 1.1x** of a consolidation map, followed by a different consolidation map of the same pattern at 1.0x (v1.4). | Burst-heavy maps; dense BMS picks: ★14 Angelic Snow, ★18 図書室のエルザ, ★18 Kreuz |
 | **D** | Endurance | Chordstream, jumpstream and handstream. Long maps at C−0.5★. | **Stamina block is longer (15–20 min):** 4–6 min constant-density maps, chordjack maps first. Progress by BPM or rate, not by length: the dan stream/stamina songs climb by BPM (8th 188, 9th 195, 10th 200, Gamma 210) at 2.4–2.9 notes a row, for about 2 minutes. Later blocks: ★22 ヴェリエル, Happico, ロッカー |
 | **E** | Mixed / test | New maps and converts on Random at C. One **checkpoint**: a Satellite/Stella 4-chart level course as a collection, where "level done" means 3 of 4 at ≥96%. | **Dan attempt** (fresh, before the skill block), or the knock list |
 
@@ -154,7 +156,7 @@ BMS chart names come from Japanese kaiden players' lists [C]. They are rated by 
 
 ### The knock list (ノック式, from komainu)
 - Keep **3–5 target maps** at C+0.8 to C+1.2★ in the `K Knock` collection, at least one per axis.
-- **No more than 3 tries per map per day.** Stop the push block when your focus goes.
+- **One try per map per day** (v1.4; was 3). If a knock map makes you nervous that day, swap it for a fresh map of the same axis and eSR. Stop the push block when your focus goes.
 - When a target reaches 93%+, replace it with a harder one; it moves down into consolidation later.
 
 ### Where the convert levels fit (starting guess [I], recalibrate after 4 weeks)
@@ -174,7 +176,7 @@ Paste the week's log to me, or fill this in yourself in the week's file (`log/we
 1. New **C**? (Section 1 rule)
 2. Weakest axis: the lowest **axis level** (skill anchors, Section 5). Between tests, the axis with the lowest accuracy relative to eSR. It gets an extra slot next week.
 3. Mean hit error: if it stays more than about 3 ms early or late, fix the universal offset. Don't fix it by changing how you play.
-4. UR trend on repeated maps. Lower means more consistent.
+4. UR trend on comparable maps (same type, eSR within 0.2★). Lower means more consistent.
 5. Hands: any pain lasting into the next day? → volume rule.
 6. Knock list: any target at 93%+? Replace it.
 
