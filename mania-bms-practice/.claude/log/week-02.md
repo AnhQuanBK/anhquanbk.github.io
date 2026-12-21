@@ -315,6 +315,108 @@ Space at ≥12 nps by row: alone +9.0, with the left only +0.5, with the right o
 - Jack, in place of Term of Atrophy 0.85x: RiraN - Unshakable [Spiral Horn] (`sl3`, jack, no tech flag, eSR 5.54, peak 29.5, cj 37.4%: jack WARN, the point).
 - Stamina: TEN [Ryether] (`sl4`, chordstream, no tech flag, eSR 4.95, 203 s, peak 25, cj 1.7%).
 
+**Block 2 wasn't played** (no replays between 13:16 on 12-18 and 14:30 on 12-19). Day 10 ends at ~38 minutes.
+
+## Day 11 — 2026-12-19
+Minutes: ~40 (one sitting, ~18 min of play) · Hands: ? · Week 2 Day 4. RT on for all 7 keys.
+
+Afternoon set (14:30–15:10, ~40 min, with ~8-minute gaps before the last two maps). Off-plan: the player picked "some new maps for a change" in place of the plan's list. Two are first plays (Sunny, Yume no Kanatade); the other seven were last played in 2024–2025, none since the return. Acc and timing from the replays (`sessionreport.py --since 2026-12-18T13:17`), section types from `sections.py`, profiles from `pickcharts.py check` and `chartinfo.py`.
+
+| Day | Map | SR | Rate / mods | Acc | MAX:300 | UR / mean | Miss | Note |
+|---|---|---|---|---|---|---|---|---|
+| E | DJ'TEKINA//SOMETHING - Internet bitch P*Light Remix [7K // bill's HARD BITCH] | 3.06 | 1.0 | **98.23** | 742:377 | 194 / −0.2 ms | 0 | Warm-up. osu! map, stream, eSR 3.36 (LN 11%). One earlier pass, 98.26%, UR 181, −8.0 ms (2025-02): level |
+| E | Yu^ta - Sunny [Charmante] (`sl0`) | 3.98 | 1.0 | **97.13** | 762:520 | 225 / −4.2 ms | 6 | Warm-up. New, stream **+tech** (rhy 38, snapH 2.20), as tech eSR 4.68 (plan eSR 4.28), peak 20, cj 6.0%. Thirds **−13.7** / +0.9 / 0.0 |
+| C | Noah - Celestial stinger [Lulu's EXHAUST] | 4.84 | 1.0 | 95.47 | 728:575 | 226 / −3.5 ms | 12 | osu! map, stream, eSR 5.14, **LN 24.9%**. Peak 97.30%, UR 204, −5.7 ms (2025-05): −1.8%. Re-judged 96.96%: most of the gap is likely the LN releases. Stream 96.0%, chordstream 96.9%. Thirds −8.4 / −0.3 / −1.7 |
+| C | 7K Regular Dan Speed Practice [~ 5th ~ antiPLUR - Speed of Link [Jinjin's Limit Lv.10]] | 4.84 | 1.0 | 93.44 | 1025:655 | 266 / +6.2 ms | 28 | **5th Speed dan song.** Stream, eSR 5.14. Pre-break 94.76, 95.34, 95.53 (2024-03 to 2025-05): **−2.1%** from best. **Stream 91.88%** (1363 notes, 18 misses, UR 286; pre-break 92.8–94.3): runs of 31.8 s at 21.2 nps (17.1 rows/s, 77% single notes) and 28.1 s at 21.7 nps (19.9 rows/s, 92% single). Chordstream 98.78%, light 96.54%. Late throughout: thirds +7.8 / +7.0 / +3.6, early/late 59/215, 94.24% if centred |
+| B | Yu-dachi - Hoshi no Tooru Natsuzora ni Negau [EXHAUST] | 4.85 | 1.0 | 95.86 | 878:676 | 236 / −2.0 ms | 15 | osu! map, stream **+tech** (rhy 28, snapH 2.30), as tech eSR 5.85 (plan eSR 5.15), LN 9.5%. One earlier pass, 96.01%, UR 237, +0.4 ms (2025-07): −0.15%. Stream 94.60% (10 misses; 2025: 94.50), chordstream 95.46% |
+| D | Camellia - Yume no Kanatade [EXTREME] | 5.40 | 1.0 | 96.75 | 1336:915 | 230 / −0.9 ms | 21 | osu! map, new, chordstream, no tech flag, eSR 5.40, peak 28.5, cj 7.4%. **Chordjack 93.98%** (371 notes, 13 misses; the closing 9.8 s at 23.4 nps, 138 ms jacks), chordstream 96.15% (a 19.8 s run at 20.6 nps), stream 98.28%. Timing level |
+| D | technoplanet - Secret of the moon [the other side of the moon] | 5.89 | 1.0 | 95.25 | 1615:1208 | 247 / **+8.6 ms** | 27 | osu! map, chordstream, eSR 5.89, peak 30. Peak 97.97%, UR 200, −0.4 ms (2025-03); 96.00 and 96.90 later in 2025: **−2.7%** from peak. **Chordstream 94.13%** (2219 notes, 21 misses; 2025: 95.0–97.6): runs of 13.7 s, 13.7 s and 17.6 s at 22.6–26.4 nps, 10–11.5 rows/s. Chordjack 99.09%. Later through the map: thirds +2.4 / +9.8 / **+13.5**, early/late 52/269 |
+| C | Kuwagata / obj:MineC24 - シグナルほっぴんぐ [Delay] (`st0`) | 6.23 | 1.0 | 88.49 | 744:618 | **349** / −0.8 ms | 66 | Stream, no tech flag, eSR 6.53, push band. 7 earlier plays, best 93.19%; NoMod 2024-03 to 2025-05: 89.9–93.0: **−4.7%** from best. **Stream 83.74%** (1141 notes, 59 of the 66 misses, UR 396; NoMod pre-break 86.8–90.4): 23.2 s at 26.5 nps (19.0 rows/s, 74% single), 12.3 s at 23.4 nps (20.3 rows/s, 84% single), 7.7 s at 30.7 nps. Not late, spread: thirds −5.8 / −4.4 / +7.9 |
+| D | ptar124 - PANIC! BOUNCE!! ATTACK!!! [SP UNKNOWN] (`sl11`) | 5.86 | 1.0 | 89.67 | 973:718 | 334 / +7.5 ms | 61 | Chordstream, no tech flag, eSR 5.86, peak 32, 248 BPM. 3 plays, best 93.75% (2024-03): **−4.1%**. Chordstream 90.53% (24 misses; 2024: 92.7–94.7), stream 85.39% (16 misses; 2024: 90.9–92.6), light 91.35%. Later through the map: thirds +3.4 / +7.2 / **+12.0**. Columns 1, 6, 7 at +11 to +15 |
+
+**Pooled timing, 9 plays (mean hit error, ms):**
+
+| Notes/s | 1st third | 2nd third | Last third | L fingers | Space | R fingers |
+|---|---|---|---|---|---|---|
+| < 12 | −6.6 | −3.0 | −3.6 | −4.0 | +2.0 | −7.7 |
+| 12–16 | −9.0 | −1.0 | −5.6 | −5.3 | −1.6 | −6.2 |
+| 16–20 | −1.7 | +2.0 | −0.1 | −0.4 | +6.2 | −1.5 |
+| 20–24 | +3.8 | +6.9 | +3.2 | +5.3 | +5.7 | +3.1 |
+| 24+ | +6.7 | **+10.1** | **+12.6** | **+12.3** | +8.3 | **+10.2** |
+
+Space at ≥12 nps by row: **alone +10.3** (780 hits), with the left only +1.9, with the right only +7.1, with both hands −1.0.
+
+- **Thin single-note stream is where the points went, even at 21 nps.** Speed of Link's stream is only 21–22 nps, but at 17–20 rows/s and 77–92% single notes it gave 91.88% (its chordstream 98.78%). シグナルほっぴんぐ [Delay]'s stream at 19–20 rows/s gave 83.74%, its worst NoMod play. Chordstream at 10–12 rows/s held up at higher density: Secret of the moon 94.13% at 22–26 nps, Yume no Kanatade 96.15%. It fits Altale (18 rows/s, 94.81%) and Spiritoso Killer (19.5 rows/s, 85.64%) on 12-18. For thin stream the line looks like **~17 rows/s**, not a notes/s figure.
+- **Late drift through long dense maps, again:** Secret of the moon +2.4 → +13.5 ms over 152 s, PANIC +3.4 → +12.0, シグナル −5.8 → +7.9. Pooled above 24 nps: +6.7 / +10.1 / +12.6 by third. Same as the 12-18 consolidation maps (last third +9.5 to +10.6).
+- **Old charts are 0–5% under pre-break,** and the gap grows with density: Internet bitch and Hoshi no Tooru level (−0.0, −0.15), Celestial stinger −1.8 (LN), Speed of Link −2.1, Secret of the moon −2.7, PANIC −4.1, シグナル −4.7.
+- **Space is flat now:** alone +10.3 (12-18: +10.1 and +9.0). Above 24 nps left fingers +12.3, right +10.2, Space +8.3: the 2 ms L–R gap is small.
+- **Plan checks:** 9 plays, one per chart. **2 plays under 90%:** シグナル 88.49% (push, eSR 6.53) and PANIC 89.67% (eSR 5.86). PANIC came straight after シグナル, a chordstream map 0.67★ lower, not a fresh map on the broken pattern (thin stream) at 0.2–0.4★ lower. Speed of Link 93.44% is under the 95–97% consolidation aim. ~40 minutes in one sitting, against Week 2's 60–75 in 2 blocks. **C step, day 2 not met:** only Yume no Kanatade made ≥96% new at the top of the band (96.75 at 5.40); Celestial stinger and Speed of Link are at 5.14, below 5.2. **Speed axis:** the 5th Speed dan song at 93.44%, under 96, so Speed stays at 2nd (12-10, 97.65%); before the break this song's best was 95.53%. **Off-plan:** 1 push-band play (Week 2: 2–3); Secret of the moon (5.89) and PANIC (5.86) sit between consolidation (5.1–5.4) and push (6.2–6.6). Hoshi no Tooru is tech-flagged: as tech 5.85, above the consolidation band. Sunny 97.13% is under the ≥98% warm-up target. No knock map, no stamina finisher.
+
+**Session summary (Day 11):** 9 plays, ~40 minutes, ~18 of them playing. Main finding: thin single-note stream at ≥17 rows/s costs the most, at 21 nps as much as at 26. Second: long dense maps still drift +10 ms late by the last third.
+
+**Focus for the next session** (Week 2 Day 5, the last play day of Week 2; after 4 days in a row, a rest day first is fine):
+1. **60–75 minutes in 2 blocks**, 10 minutes off between them.
+2. **Warm-up, 2 new maps, ≥98%:** HEXAHEDRA - KRAKEN (`sl1`, chordstream, no tech flag, eSR 3.98, peak 20, cj 0.3%) and scytheleg - gazer [Another++] (`sl2`, chordstream, no tech flag, eSR 4.07, peak 21.5, cj 0.4%).
+3. **Block 1: the 7th dan attempt**, fresh, NoMod, no pausing: Regular Dan Phase II [7th Dan (Marathon)] (SR 6.43, eSR 6.73 by chartinfo, 552 s, peak 35, cj 5.5%, never played in this library). It's a measurement, not a pass/fail: log which of the 4 songs lost the most. Expect the speed song (Witches Brew, 30 s at 26.4 nps) and the stream song to be the wall.
+4. **Block 2: day 2 of the C step**, three new charts at eSR 5.2–5.4, ≥96% each: Sterrite - Σnergy -яevolution- [Steяrite] (`sl7`, chordstream, no tech flag, eSR 5.30, peak 29.5, cj 0.1%, 88% of notes at ≥19 nps), おみー - 白き星姫 [Another] (`sl3`, stream, no tech flag, eSR 5.20, peak 27, cj 2.5%), itaojirou - Chinese Tea -Re:O2ther- (`sl3`, stream, no tech flag, eSR 5.22, peak 26.5, cj 0.5%). Then the thin-stream repair: DJ Ash Ketchum - LOSTSILVER .EXE (`sl9`, stream, no tech flag, eSR 5.41, peak 27.5, cj 1.4%, 57% of the time thin stream).
+5. **Stamina finisher:** 2X - TEN [Ryether] (`sl4`, chordstream, no tech flag, eSR 4.95, 203 s, peak 25, cj 1.7%). Cue on every long map: keep the last minute on the beat, not behind it. Then the **Week 2 review** on the next rest day.
+
+## Day 13 — 2026-12-21
+Minutes: ~22 (2 blocks) · Hands: fatigued after the dan · Week 2 Day 5, the last play day of Week 2, after the 12-20 rest day. RT on for all 7 keys.
+
+Block 1 (19:45–20:02, ~17 min): warm-up, then the 7th dan attempt. Acc and timing from the replays (`sessionreport.py --since 2026-12-21T00:00`). The dan is split by song at its 3 breaks (126.9 s, 287.3 s, 396.6 s) and scored per song and section type with a scratch script on `hiterr.py`, using the bar types from `sections.py --bars`. Profiles from `chartinfo.py` and `pickcharts.py check`.
+
+| Day | Map | SR | Rate / mods | Acc | MAX:300 | UR / mean | Miss | Note |
+|---|---|---|---|---|---|---|---|---|
+| E | Kuwagata - シグナルほっぴんぐ [Hyper] (`sr5`) | 3.02 | 1.0 | **99.60** | 668:245 | 153 / +1.7 ms | 0 | Warm-up, in place of KRAKEN. Peak 99.21%, UR 150, +2.7 ms (2025-03); 98.59% on 12-10: **new best** |
+| E | scytheleg / obj.tigris - gazer [Lv.02 Another++] (`sl2`) | 4.07 | 1.0 | **97.69** | 1259:596 | 196 / +3.9 ms | 6 | Warm-up. The BetaVN copy, 5 earlier passes (the collection CSV's [Another++] showed it as never played). Peak 98.78%, UR 173, −4.8 ms (2025-03): −1.1%. Thirds +0.9 / +1.4 / +9.3 |
+| E | osu!mania 7K Dan Course - Regular Dan Phase II [7th Dan (Marathon)] | 6.43 | 1.0 | 90.21 | 4611:3557 | 288 / **+13.6 ms** | 243 | **7th dan attempt**, fresh, NoMod. First pass on record in this library (pre-break: ≥96%). eSR 6.73, 552 s, peak 35. Thirds **+16.7 / +12.7 / +11.4**, early/late 270/1712, 92.33% if centred. By section type: light 95.71%, chordstream 90.64%, stream 88.01%, **chordjack 81.16%** (60 misses, UR 354) |
+
+**7th dan by song** (acc points lost out of the 9.79 the run dropped; practice-pack best is the song alone, NoMod, before the break):
+
+| Song | Notes | Acc | Miss | UR / mean | Thirds (ms) | Points lost | Weakest part | Practice-pack best |
+|---|---|---|---|---|---|---|---|---|
+| 1 Sudden Romance [Koi] (jack, 6.21★) | 2689 | **85.90** | 83 | 319 / **+18.9** | +12.1 / +22.1 / +22.8 | **3.66** | **chordjack 80.60%** (1136 notes, 59 misses, UR 358, +22.3 ms); chordstream 88.53% | 94.92 (**−9.0**) |
+| 2 Rengoku [Lv.16.6] (tech, 5.45★) | 2876 | 90.24 | 43 | 288 / **+15.1** | +8.8 / +14.6 / **+22.2** | 2.71 | **stream 85.97%** (1627 notes, 38 misses, +22.0 ms); light 96.55% | — |
+| 3 Witches Brew [DERAY POTION] (speed, 5.47★) | 1938 | 91.74 | 32 | 291 / +7.4 | +3.5 / +6.1 / **+12.7** | 1.55 | stream 89.62% (1493 notes, all 32 misses); light 99.53% | 95.21 (−3.5) |
+| 4 Out Of The Blue [Ex Nihilo] (stream, 6.39★) | 2847 | 93.31 | 48 | 243 / **+11.4** | +7.1 / +9.9 / **+17.2** | 1.84 | chordstream 91.25% (1965 notes, 44 misses); light 97.84% | 97.97 (−4.7) |
+
+**Pooled timing, 3 plays (mean hit error, ms):**
+
+| Notes/s | 1st third | 2nd third | Last third | L fingers | Space | R fingers |
+|---|---|---|---|---|---|---|
+| < 12 | +0.3 | −1.5 | −0.6 | −2.5 | +5.4 | −0.8 |
+| 12–16 | +1.7 | +1.6 | +3.8 | +1.3 | +9.8 | +0.7 |
+| 16–20 | +5.6 | +3.6 | +8.2 | +4.9 | +10.8 | +5.1 |
+| 20–24 | **+18.9** | **+17.0** | +7.8 | **+15.0** | **+19.9** | **+17.5** |
+| 24+ | **+21.5** | **+15.2** | **+15.5** | **+16.0** | **+19.6** | **+16.8** |
+
+Space at ≥12 nps by row: **alone +21.6** (464 hits), with the left only +16.4, with the right only +19.4, with both hands +11.5.
+
+- **The jack song lost the most, as you said:** 3.66 of the 9.79 points, with 83 of the 243 misses. Its chordjack (25.4 nps, 3.47 notes a row, 132 ms jacks, 46% chordjack rows) gave 80.60% at +22 ms late. That is 9.0% under the song's pre-break best alone. It fits the knock list: Arcadia's 125 ms chordjack bursts 75.5% on 12-18.
+- **Thin stream is the second wall, again:** Rengoku's stream 85.97% (+22.0 ms) and Witches Brew's stream 89.62% hold 70 of the misses. Same finding as Day 11 (thin stream at ≥17 rows/s).
+- **Late from the first note, not only at the end.** Song 1's first third was already +12.1 ms, and the whole dan's first third +16.7. The warm-ups were on time (+1.7, +3.9) below 16 nps. So above 20 nps the hits go late at once: +18.9 ms in the first third at 20–24 nps, against +3.8 on Day 11. Each song then drifts later: Rengoku +8.8 → +22.2, Out Of The Blue +7.1 → +17.2. Centred, the run would be 92.33% (+2.1).
+- **Space is late again: alone +21.6** (Day 11: +10.3). Space with both hands +11.5. With fingers and Space all +15 to +20 above 20 nps, the gap is the density, not one hand.
+- **Plan checks:** 1 dan attempt, fresh after the warm-up, NoMod ✓. 90.21% overall, no song ≥96%, so the highest 96% dan since the return is none yet (pre-break 7th). The Week 2 aim was only to log where it dropped: song 1 (jack), then song 2 (tech/stream). **Off-plan:** warm-up シグナル [Hyper] in place of KRAKEN, and gazer [Lv.02 Another++] is a known chart, not new. gazer 97.69% is under the ≥98% warm-up aim. ~17 minutes so far, against 60–75.
+
+Block 2 (20:05–20:07): one map, about 3 minutes after the dan ended (plan: 10 minutes off). The player reports hands fatigued from the dan. Acc and timing from the replay (`sessionreport.py --since 2026-12-21T20:03`), section types from `sections.py`, the split at the final run from `hiterr.py`.
+
+| Day | Map | SR | Rate / mods | Acc | MAX:300 | UR / mean | Miss | Note |
+|---|---|---|---|---|---|---|---|---|
+| C | Sterrite - Σnergy -яevolution- [Steяrite] (`sl7`) | 5.30 | 1.0 | 94.25 | 1439:956 | 267 / +7.2 ms | 37 | C step, new, chordstream, no tech flag, eSR 5.30, peak 29.5. Thirds −2.2 / +8.8 / **+14.9**. Stream 98.86%, chordstream 92.81% (33 misses). First 81 s (18.7 nps) **96.08%**, +1.0 ms; the closing 51 s chordstream run at 24.0 nps **92.00%**, 19 misses, +15.0 ms (halves 92.62 / 91.38) |
+
+- **Σnergy held 96% until the final run.** The first 81 s gave 96.08% on time (+1.0 ms). The last 51 s, unbroken chordstream at 24 nps, gave 92.00% at +15 ms. That is the same late shift as the dan above 20 nps, on hands that had just played 9 minutes of it. It doesn't count for or against the C step: it's a fatigued play.
+- **Plan checks:** 94.25% is under 96, so day 2 of the C step isn't met today. The break between blocks was ~3 minutes, against 10. Hands: fatigued after the dan (no pain reported). Dan attempts are meant to come before the skill block, and Week 2 put the C step in the same day, so this clash comes from the plan.
+
+**Session summary (Day 13):** 4 plays, ~22 minutes. The 7th dan took 90.21%: the jack song (Sudden Romance) lost the most, then Rengoku's thin stream. Hits went +15 to +20 ms late above 20 nps from the first bar, and Σnergy's 24 nps closing run straight after it went the same way.
+
+**Focus for the next session** (Week 3 Day 1, 2026-12-23, after the 12-22 rest day and the Week 2 review):
+1. **Rest first.** The player stopped after Σnergy (no replays after 20:07); the stamina finisher 2X - TEN [Ryether] (`sl4`, chordstream, no tech flag, eSR 4.95, 203 s, peak 25, cj 1.7%) wasn't played and carries over. Report any pain, numbness or tingling the next day (volume rule).
+2. **Day 2 of the C step, on fresh hands:** three new charts at eSR 5.2–5.4, ≥96% each, first in the session after the warm-up: おみー - 白き星姫 [Another] (`sl3`, stream, no tech flag, eSR 5.20, peak 27, cj 2.5%), itaojirou - Chinese Tea -Re:O2ther- (`sl3`, stream, no tech flag, eSR 5.22, peak 26.5, cj 0.5%), 哀愁マニア - the lost dedicated [nostalgia] (`sl7`, chordstream, no tech flag, eSR 5.27, peak 26.5, cj 2.3%).
+3. **Thin-stream repair:** DJ Ash Ketchum - LOSTSILVER .EXE (`sl9`, stream, no tech flag, eSR 5.41, peak 27.5, cj 1.4%).
+4. **Chordjack repair for the dan's song 1**, a fresh map at C to C+0.3: RiraN - Unshakable [Spiral Horn] (`sl3`, jack, no tech flag, eSR 5.54, peak 29.5, chord 2.69, **cj 37.4%**; the jack WARN is the point of the slot).
+5. Cue on every dense part: hit with the beat from the first bar, don't wait for it.
+
 ## Week 2 review
 
 Due on a rest day at the end of the week (plan Section 6). Re-check the speed offset (+0.3) and Space timing: RT off on Space 12-14 to 12-16 midday, back on from the 12-16 evening set.
