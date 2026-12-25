@@ -417,6 +417,61 @@ Block 2 (20:05–20:07): one map, about 3 minutes after the dan ended (plan: 10 
 4. **Chordjack repair for the dan's song 1**, a fresh map at C to C+0.3: RiraN - Unshakable [Spiral Horn] (`sl3`, jack, no tech flag, eSR 5.54, peak 29.5, chord 2.69, **cj 37.4%**; the jack WARN is the point of the slot).
 5. Cue on every dense part: hit with the beat from the first bar, don't wait for it.
 
+## Day 14 — 2026-12-22
+Minutes: ~22 · Hands: ? · Planned as a rest day after the 7th dan; the player played the C step instead. RT on.
+
+Evening set (22:18–22:40, ~22 min). Acc and timing from the replays (`sessionreport.py --since 2026-12-22T00:00`), section types from `sections.py`. the lost dedicated and Σnergy split by part with a scratch script on `hiterr.py`; "jacked notes" = a note in the same column ≤130 ms after the previous one.
+
+| Day | Map | SR | Rate / mods | Acc | MAX:300 | UR / mean | Miss | Note |
+|---|---|---|---|---|---|---|---|---|
+| E | Sound piercer vs. Iriss - BOUNCE THE TECH [SP ANOTHER] (`sl1`) | 4.07 | 1.0 | 96.22 | 795:604 | 203 / **+13.9 ms** | 9 | Warm-up, stream, eSR 4.37, 5 earlier passes. Peak 98.97%, UR 165, −5.3 ms (2025-02): −2.8%. Thirds +7.7 / +18.8 / +15.3. Centred 97.91% |
+| E | Ponchi♪ feat.はぁち - ハッピーフェイクショー [SP Another] (`sl1`) | 4.12 | 1.0 | **97.30** | 1045:554 | 206 / +2.9 ms | 13 | Warm-up, stream, eSR 4.42, 2 earlier passes. Peak 99.39%, UR 161, −4.4 ms (2024-03) |
+| C | おみー - 白き星姫-Принцесса белая звезда- [Another] (`sl3`) | 4.90 | 1.0 | 96.39 | 995:681 | 229 / +8.7 ms | 8 | C step, new, stream, no tech flag, eSR 5.20. Stream 97.23%, chordstream 93.97% (4 misses), chordjack 98.01%. Space +15.7 |
+| C | itaojirou / obj.OXYGEN - Chinese Tea -Re:O2ther- (`sl3`) | 4.92 | 1.0 | **97.16** | 935:463 | 220 / +2.0 ms | 6 | C step, new, stream, no tech flag, eSR 5.22. On time throughout (thirds −1.6 / +0.7 / +6.8) |
+| C | 哀愁マニア / obj.siokaze - the lost dedicated [nostalgia] (`sl7`) | 5.27 | 1.0 | 94.12 | 1005:625 | 256 / +9.9 ms | 15 | C step, new, chordstream, no tech flag, eSR 5.27. Light 99.73%, chordstream 92.82% (12 misses). **Jacked notes 70% at +45 to +61 ms late**, other notes 95.2% (see below) |
+| C | Sterrite - Σnergy -яevolution- [Steяrite] (`sl7`) | 5.30 | 1.0 | 93.17 | 1219:1043 | 256 / **+13.9 ms** | 24 | Repeat of 12-21 (94.25%). First 81 s 95.54% (+8.4 ms; 12-21: 96.08%, +1.0), closing 24 nps run **90.47%** at **+20.5 ms** (12-21: 92.00%, +15.0). Thirds +4.5 / +18.2 / +19.0. Chordstream 91.73% |
+
+**the lost dedicated [nostalgia] by part.** Its two dense parts are 16th-note chordstream at 134 BPM: a row every 112 ms, 2.5–2.9 notes a row. With rows that close, 8–20% of the notes in each bar repeat a column from the row before (a 112 ms minijack). Only a few bars have true chordjack rows (cj 2.3% of the chart).
+
+| Part | Notes | Acc | Miss | Mean | Jacked notes (acc, mean) | Other notes (acc, mean) |
+|---|---|---|---|---|---|---|
+| Intro 0–30 s (light) | 197 | 100.00 | 0 | −6.8 | — | — |
+| CS 1a 30–57 s (21 nps, jack 5–8%) | 595 | 94.76 | 4 | +10.5 | 41: **74.80**, +45.2 | 96.24, +8.0 |
+| CS 1b 57–72 s (jack ~20%) | 278 | 91.79 | 1 | +16.8 | 49: **70.41**, +48.9 | 96.36, +10.1 |
+| Break 72–90 s | 121 | 99.17 | 0 | −2.9 | — | — |
+| CS 2a 90–102 s (24 nps, jack 10–21%) | 291 | 90.21 | 6 | +19.4 | 36: **67.13**, +43.7 | 93.46, +16.3 |
+| CS 2b 102–116 s (chord 2.9, cj 12%) | 354 | 92.42 | 1 | +12.2 | 30: **65.00**, +60.6 | 94.96, +7.7 |
+| Outro | 63 | 100.00 | 0 | −4.3 | — | — |
+
+- **the lost dedicated: you're half right.** By its rows it's chordstream, not chordjack (cj 2.3%, no jack bars). But the 16th rows are only 112 ms apart, so many chords repeat a column of the row before. Those 156 jacked notes (8% of the chart) gave about 70% at +45 to +61 ms late, and they cost about 40% of the points the run lost. The other notes held 96.2–96.4% in the first dense part and 93.5–95.0% in the second. It's the same weakness as the dan's song 1 (chordjack 80.60% at +22 ms) and Arcadia's 125 ms bursts: on fast jacks the second hit comes late.
+- **Late above 16 nps again, and later as the set went on.** Pooled: +5.9 / +13.8 / +9.7 ms by third at 16–20 nps, and +15.1 / +24.2 / +17.2 at 24+. Chinese Tea stayed on time (+2.0), but BOUNCE THE TECH was already +18.8 in its second third.
+- **Σnergy repeat went down, not up:** 93.17% against 94.25% on 12-21. The closing 24 nps chordstream run 90.47% at +20.5 ms, against 92.00% at +15.0. This time the hands were not after a dan, and the first 81 s were also later (+8.4 against +1.0).
+- **Space alone +20.8 ms** (12-21: +21.6), with both hands +3.5. Unchanged.
+- **Plan checks:** C step day 2 needs ≥96% on 3 new charts at eSR 5.2–5.4: 白き星姫 96.39 and Chinese Tea 97.16 qualify, the lost dedicated 94.12 doesn't. **2 of 3, so not met**; day 1 (12-17) still stands alone. No play under 90%. Warm-ups in band (eSR 4.37, 4.42), BOUNCE THE TECH under the ≥98% warm-up aim. **Off-plan:** played on the planned rest day, and Σnergy is a repeat of yesterday's chart (v1.4: fresh maps). 1 play per chart ✓. ~22 minutes against 60–75. LOSTSILVER, Unshakable and TEN not played.
+
+**Session summary (Day 14):** 6 plays, ~22 minutes. Two of three C-step charts at ≥96%. the lost dedicated lost most of its points on 112 ms minijacks inside the chordstream, hit about 45–60 ms late. Hits were late above 16 nps, as before.
+
+**Focus for the next session** (Week 3 Day 1, after the Week 2 review; a rest day first is fine after 2 days in a row):
+1. **Warm-up** with one fresh chart at eSR 3.9–4.4, aim ≥98%.
+2. **C step day 2, again:** three new charts at eSR 5.2–5.4, ≥96% each, first in the session after the warm-up: dust.c - My Hardcore [Difficult] (`sl5`, chordstream, no tech flag, eSR 5.25, peak 26.5, cj 3.6%), TKR - oo i s oo - Perfection - [IDENTITY] (`sl4`, chordstream, no tech flag, eSR 5.26, peak 28.0, cj 0.6%), qfeileadh - サカサマの空に在ったのは [Dreaming] (`sl6`, chordstream, no tech flag, eSR 5.25, peak 27.0, cj 1.3%). All never played.
+3. **Minijacks inside chordstream:** Iriss-Frantzz - Turndup [Refrain] (`sl4`, chordstream, no tech flag, eSR 5.25, peak 28.5, **cj 9.2%**, LN 2.7%; the jack WARN is the point of the slot). Then the chordjack repair RiraN - Unshakable [Spiral Horn] (`sl3`, jack, no tech flag, eSR 5.54, peak 29.5, cj 37.4%; WARN on purpose).
+4. **Thin-stream repair:** DJ Ash Ketchum - LOSTSILVER .EXE (`sl9`, stream, no tech flag, eSR 5.41, peak 27.5, cj 1.4%), and the stamina finisher 2X - TEN [Ryether] (`sl4`, chordstream, no tech flag, eSR 4.95, 203 s, peak 25, cj 1.7%) if the hands are fresh.
+5. **Cue on jacks:** press the repeated key as its own beat, on the grid, not as a follow-up to the chord before it. On every dense part, hit with the beat from the first bar.
+
 ## Week 2 review
 
-Due on a rest day at the end of the week (plan Section 6). Re-check the speed offset (+0.3) and Space timing: RT off on Space 12-14 to 12-16 midday, back on from the 12-16 evening set.
+Done 2026-12-22, evening, after Day 14. Covers 12-16 to 12-22: 6 playing days (~66 / ~30 / ~38 / ~40 / rest / ~22 / ~22 min, about 218 min in all), 1 rest day (12-20; 12-22 was planned as rest and played). Week 2's budget was 60–75 min on 5 days, in 2 blocks.
+
+- **New C: ≈ 5.4★, unchanged since 12-16.** The step to 5.6 needs a second day with 3 new charts ≥96% at eSR 5.2–5.4. Day 1 was 12-17 (Angel dust 96.16, Dstorv 96.84, Immigrants From Fantasy 96.94). The other days gave 1 of 3 (12-18), 1 of 1 (12-19), 0 of 1 (12-21, after the dan) and 2 of 3 (12-22). Over the week, **7 of 11 new charts in that band made 96%**, and the 4 misses were 94.12–95.89%. So C is close to 5.6 but not there yet. Pushes at eSR 6.0–6.3 still fit C 5.4: chordstream 94.47–95.32%, Arcadia 94.66–95.17%.
+- **Weakest axis: jack, by speed.** The 7th dan gave **Jack 85.90%** (Sudden Romance, −9.0% from its pre-break play alone), Tech 90.24, Speed 91.74 (−3.5), Stream 93.31 (−4.7). Jacks at 160–250 ms were fine all week: Luca 99.1% (163 ms), Hope 99.4% (173), ametsuchi 96.8% (246), cranberry city 93.1% (217, 3.1 notes a row, push level). Fast jacks weren't: **Arcadia's 125 ms bursts 73.5 → 75.5%**, Term of Atrophy's 130 ms chordjack 93.2% (the same at 153 ms 99.2%), tinnitus's 144 ms chordjack 72.3%, the dan's 132 ms chordjack 80.60%, and the lost dedicated's 112 ms minijacks inside chordstream about 70%. On all of them the second hit comes late (+22 to +60 ms). **Jack keeps the extra slot in Week 3.** **Second gap: thin stream at ≥17 rows/s or long runs above 24 nps** (Speed of Link 91.88% stream at 17–20 rows/s, シグナル [Delay] 83.74%, Deublithick's back half 80.7–86.0%, Etude 84.60%, Rengoku's stream in the dan 85.97%). Axis levels unchanged: Speed of Link (5th Speed) 93.44% on 12-19 keeps Speed at 2nd.
+- **Speed offset (+0.3): right below the wall, too small above it.** New speed charts at eSR 5.0–5.4 averaged **96.71%** (Rin-Rin 97.97, Angel dust 96.16, H∀TE 95.89, 白き星姫 96.39, Chinese Tea 97.16; Blue-White Crazystars, a 36 s osu! map, 90.69% left out). New chordstream charts at 5.0–5.4 averaged **96.33%** (rough, Lucifuge, Dstorv, STAR OF ANDROMEDA, Yume no Kanatade, the lost dedicated; Σnergy after the dan left out). Level, so +0.3 fits there. At push level it doesn't: **speed pushes at eSR 6.2–6.5 gave 85.45–89.78%** (Deublithick 6.28, tinnitus 6.20, シグナル [Delay] 6.53), **chordstream pushes at 6.15–6.27 gave 92.34–95.32%** (island dream, conflict, 佐渡の二ッ岩), about 6% apart. By `hand` (rows/s for one hand), the speed charts that held 96% sit at 9.5–12.5; Deublithick is 14.0 and シグナル [Delay] 15.0. tinnitus (12.5) lost half its misses in a chordjack section, so it doesn't say much about speed. See proposal 1.
+- **Mean hit error / offset: keep −30 ms.** Below 16 nps the warm-ups and easy parts were −10 to +4 ms all week, so there's no constant bias to move. The slope with density is the problem: pooled 20–24 nps +3 to +19 ms, 24+ +7 to +24, and later by the last third on long runs (Secret of the moon +2.4 → +13.5, Etude +5.4 → +21.9, Rengoku +8.8 → +22.2). An offset change can't fix a slope. **Space (RT on since the 12-16 evening):** alone +20.8 (12-16 evening), +12.1, +10.1, +10.3 (12-17 to 12-19, with the cue), then **+21.6 (dan) and +20.8 (12-22)**. RT isn't what makes it late. It's the thumb, and it was on time only when the cue was used on 20–24 nps maps. Space with both hands stays on time (−2 to +12).
+- **UR on comparable maps: flat.** New consolidation charts at eSR 5.0–5.1: 203–216 (12-16); at 5.2–5.3: 220–256 (12-17, 12-22); at 5.3–5.4: 242–252 (12-18). Arcadia 258 → 259. Warm-ups 171–211 against 130–190 at peak. No fall like Week 1's.
+- **Hands: no pain reported this week.** "Fatigued" after the 7th dan on 12-21, and that play (Σnergy) is left out of the C rule. The fatigue rule didn't fire: no two days in a row with first plays ≥2% under normal.
+- **Knock list: no target at 93%+ by its own rule.** Arcadia 94.66% overall, but its bursts are 75.5% (replace at 90% on them). Spiritoso Killer [SP DEATH] 91.99% (12-18). albatross [EX] and Deublithick not played this week (90.99% on 12-14, 89.78% on 12-16). The list stays as it is; knock maps were played on 2 of 6 days.
+- **Rule checks over the week:** the 60–75 min budget was reached on 1 of 6 days (12-16), and block 2 was skipped on 12-17 and 12-18. The 0.85x drills were never played: that led to plan v1.4 (fresh maps). Push plays: 5 on 12-16 and 4 on 12-18 against 2–3; 1–0 on the other days. 4 plays under 90% over the week: three speed pushes (Deublithick, tinnitus, シグナル [Delay]) and PANIC (eSR 5.86, played straight after シグナル). The dan came before the C step on 12-21 as planned, but the C play straight after it was a fatigued play (proposal 3).
+
+**Plan changes proposed at the review** (not applied; they need the player's yes):
+1. **Speed offset by hand speed:** +0.3 when the chart's `hand` is ≤ 13, **+0.8 when it's ≥ 13.5** (the value before v1.3). Changes `pickcharts.py`/`collscan.py` and the three collection CSVs. Re-check at the Week 4 review.
+2. **Week 3 volume: 60–75 min in 2 blocks again, not ~90.** The week averaged ~36 min a play day, and 60–75 was reached once. Move to ~90 at the Week 3 review if 3 days that week reach 60+.
+3. **No C-step plays on a dan day.** Plays after a dan attempt don't count for or against the C rule. On Day E, the dan is followed by the knock list or easy work only.
