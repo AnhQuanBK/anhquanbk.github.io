@@ -52,7 +52,7 @@ Sources: [C] midgy, Makise, matarin, Siimamu, komainu, iidx.org; [E] Duke 2009, 
 
 ## 2. Phase 0: setup (before Week 1, about 1 hour, no playing)
 
-- [ ] Restore your old setup **before** changing anything: keyboard, `S D F Space J K L`, skin, scroll speed, offset. [E] Skill comes back best in the same context it was learned in.
+- [ ] Restore your old setup **before** changing anything: keyboard, `S D F Space . ; '`, skin, scroll speed, offset. [E] Skill comes back best in the same context it was learned in.
 - [ ] Options: turn off "Scale osu!mania scroll speed with BPM". Write down your scroll speed and universal offset in `baseline.md`.
 - [ ] Download the dan packs: [Phase II 451788](https://osu.ppy.sh/beatmapsets/451788) (4th–8th) and [Phase III 930218](https://osu.ppy.sh/beatmapsets/930218) (9th, 10th, Gamma, Azimuth, Zenith).
 - [ ] Download the BMS converts: [5ynt3ck's pack, topic 1628820](https://osu.ppy.sh/community/forums/topics/1628820). The full pack is about 10.9 GB, so to save space take only the **Satellite** and **Stella** folders first.

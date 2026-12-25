@@ -12,7 +12,7 @@ Per play (chronological):
 - the log-table fields: map, table level (from the [sl_N] / [st_N] tag in BMS convert names), SR at the
   rate played (osu!.db), rate / mods, acc and MAX:300 and misses (replay header), UR / mean hit error;
 - timing: mean by third (thirds of the judged hits, as in hiterr.py), mean per column, left fingers
-  (S D F) / Space / right fingers (J K L), early / late outside the 300 window, acc if the mean bias
+  (S D F) / Space / right fingers (. ; '), early / late outside the 300 window, acc if the mean bias
   were removed ("centred"), failed-at for exported fails;
 - history of the same .osu: best pass before RETURN (the "peak", with its replay's UR and mean when the
   replay exists), and every earlier pass since RETURN.
