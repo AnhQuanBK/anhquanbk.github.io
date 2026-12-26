@@ -1,4 +1,4 @@
-# 7K rice training plan (v1.4)
+# 7K rice training plan (v1.5)
 
 Written 2026-12-09. `Start: 2026-12-09`.
 
@@ -9,6 +9,8 @@ Written 2026-12-09. `Start: 2026-12-09`.
 **v1.3 (2026-12-14, Week 1 review, player's decision):** the **speed offset goes from +0.8 to +0.3**, re-checked at the Week 2 review. Why: 4 of 4 speed charts played like chordstream at the same raw SR plus 0.2–0.3 (zodiac ANOTHER7 4.22 → 98.10%, MK-ULTRA 5.20 → 96.08%, Remembrance 5.52 → 95.47%, Astraia 5.61 → 96.55%; chordstream Lapis 5.21 → 96.49%, QSHELL 5.74 → 96.15%). These speed charts stay mostly under 24 nps; thin stream above it is still the weak spot. The Jack day's chord-size progression stays as written (player's choice).
 
 **v1.4 (2026-12-18, Week 2 Day 3, player's decision):** **fresh maps instead of repeats.** The same chart is played once a day at most, failed pushes and drills are repaired with a new map built on the same pattern instead of a rate copy or a replay, and knock-list maps get one try a day. Rate copies stay available but optional. Why: the player gets nervous when repeating a map several times (2026-12-18), and the planned 0.85x copies went unplayed on 12-17 and 12-18. The library mostly has enough: on 12-18, `pickcharts.py find --fresh` gave 10–33 unplayed chordstream, speed and tech charts in a 0.2–0.4★ range around C. Jack is thin (none at 5.25–5.45, 4 at 5.0–5.6), so a jack drill may use a map last played long ago, or a rate copy.
+
+**v1.5 (2026-12-26, Week 3, player's decision):** **tech and stream picks are checked by table level and row speed too, not eSR alone** (Section 1). Why: on 2026-12-26 four new tech charts at eSR 5.32–5.59 gave 98.38, 98.66 and 98.87% on `sl1`–`sl2` but 95.73% on the `sl5` (Marmot, 48 s and 39 s of stream at about 13 rows/s; Asgard's main section is about 9). The flat +0.7 offset hides that. Chordstream didn't show it: `sl4`, `sl5` and `sl6` at eSR 5.25–5.26 gave 96.85, 96.80 and 96.52% (2026-12-25). The offsets are unchanged until the review after Week 4.
 
 Built from [the step 2 report](<../research/reports/7K rice training methodologies.md>) and [baseline.md](../profile/baseline.md). The tags **[C]** (community practice), **[E]** (research) and **[I]** (my inference) mean the same as in the report. Every number in this plan is a starting value. The weekly review is where we change them.
 
@@ -25,6 +27,7 @@ Built from [the step 2 report](<../research/reports/7K rice training methodologi
 | Rule | Value |
 |---|---|
 | Effective SR, **eSR** | SR plus an offset for the map's main skill: **speed** (thin fast streams) **+0.3** (v1.3; was +0.8), **tech** (irregular rhythm, snap changes) **+0.7**, **jack** (chordjack, minijacks) **+0.4**, **chordstream / stamina +0**. A map that mixes two skills takes the smaller offset. Use eSR everywhere this plan says ★. [I] from the dan courses' own calibration (06-dan-difficulty.md); your own offsets may differ, and the weekly review checks them. |
+| Level and row speed (v1.5) | For **tech and stream** charts, also compare the table level and the row speed (rows/s of the main sections) before calling two charts equal. At the same eSR, treat the higher level or the faster rows as the harder chart, and don't mix levels like `sl1` and `sl5` as one step. [I], from one session. |
 | Comfort SR, **C** | The highest **eSR** where you currently get **≥97%**. Set it from the re-entry test, and update it every week. All the bands below hang off C. |
 | Warm-up | Maps at C−1.5 to C−1.0★, ≥98%. The first 1–2 plays of the day never count as a measure of skill. |
 | Consolidation (about 60% of plays) | Maps at C−0.3 to C★, aiming for 95–97% |

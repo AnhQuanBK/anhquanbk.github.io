@@ -65,4 +65,62 @@ Evening set (18:38–19:03, ~25 min). First plays of the [left-elbow-in test](..
 4. **Tech push, one try, only if the forearm is fresh:** MALVA. - Heilenwelt [SP N/A] (`sl8`, chordstream **+tech**, as tech 6.57, peak 32.0, cj 2.5%, never played), aim ~93%.
 5. **Next speed day (C), thin stream a step below C:** NIKITA - Believe the Future -ANOTHER- (`sl3`, stream, no tech flag, eSR 5.13, peak 26.5, cj 0.8%), LunaticSounds / ShiginoEicar - Drop Down [SP Insane] (`sl4`, stream, no tech flag, eSR 5.13, peak 26.0, cj 1.5%). Never played. Aim ≥95% with even, light presses.
 
+## Day 18 — 2026-12-26
+Minutes: ~36 · Hands: left forearm fine, didn't tire faster than usual (player). **Posture test: session 1 of 3**
+
+Evening set (22:13–22:25, ~12 min). Played with the new posture: **left forearm resting on the desk** (player). Acc and timing from the replays (`sessionreport.py --since 2026-12-26T00:00`), section types from `sections.py`, chart profiles from `pickcharts.py check`. The first four charts of the Day B list, in order.
+
+| Day | Map | SR | Rate / mods | Acc | MAX:300 | UR / mean | Miss | Note |
+|---|---|---|---|---|---|---|---|---|
+| E | DJ LATI - The World of Cyber [SP INSANE] (`sl1`) | 4.15 | 1.0 | **98.02** | 1003:498 | 203 / +0.4 ms | 3 | Warm-up, new, chordstream, no tech flag, eSR 4.15, peak 22.0, cj 0.0%. Chordstream 98.04%, stream 97.00, light 98.26. Thirds −6.9 / +3.8 / +4.3 |
+| E | TKR/obj_jakko - Meaning of Existence [niche] (`sl2`) | 4.38 | 1.0 | **98.63** | 1388:627 | 185 / −1.9 ms | 4 | Warm-up, new, chordstream, no tech flag, eSR 4.38, peak 23.0, cj 3.0%. Chordstream 98.70% (0 misses). Thirds level |
+| B | * (Asterisk) / obj:スノート - Lonely Cat [Snother] (`sl2`) | 4.62 | 1.0 | **98.38** | 1273:783 | 197 / −6.4 ms | 5 | New, stream **+tech**, as tech eSR 5.32, peak 25.5, cj 0.2%. Stream 97.85% (800 notes, 2 misses; 31.8 s at 19.1 nps, 10.4 rows/s), chordstream 98.78. Early: thirds −9.2 / −6.3 / −3.8 |
+| B | だい / dn3r - YOU from "ひぐらしのなく頃に" (`sl2`) | 4.68 | 1.0 | **98.66** | 1127:517 | 186 / +3.1 ms | 3 | New, chordstream **+tech**, as tech eSR 5.38, peak 25.0, cj 3.5%. Chordstream 98.31% (2 misses). Thirds −3.2 / +5.3 / +7.1, columns 1–2 +8.6 / +5.7 |
+
+- **Tech accuracy is clearly up on the nearest earlier charts:** 98.38 and 98.66% (UR 197, 186) at eSR 5.32–5.38 as tech. Earlier new tech charts: Immigrants From Fantasy 96.94% (UR 225, eSR 5.25, 12-17) and Altale 95.76% (UR 247, eSR 5.39). Not a clean comparison: Altale has single-note stream at 18 rows/s, today's longest stream run is 10.4 rows/s.
+- **Warm-ups normal:** 98.02 and 98.63%, in the range of earlier ones (Day 17: 99.12, Day 15: 98.90 and 99.01).
+- **Hands level:** L +3.6 / R +3.5 ms at 20–24 notes/s, +0.7 / −1.0 at 16–20. That matches Day 17's C-step charts (−1.4 / +1.1) and not Day 15 (+13.3 / +3.4). Space alone +7.5 ms (155 hits; Day 17's C-step charts +11.8, Day 15 +17.2).
+- **Not tested yet: density.** Only 30 hits above 24 notes/s, and no fast thin stream. Those are where the left hand fell behind on Day 17 (Empress of Raizze, 89.50% on stream). The posture isn't proven as the cause: one day, easier patterns.
+- **Plan checks:** one play per chart ✓, warm-ups ≥98% ✓, tech above the 95–97% aim ✓. **C unchanged:** eSR 5.32 and 5.38 are below the top of the band (5.4–5.6), so neither counts towards 5.8. Random was planned for the tech charts; both were played without it. ~12 minutes against ~90.
+
+Second set (22:28–22:33, ~5 min), the end of the tech block. Same sources (`--since 2026-12-26T22:26`).
+
+| Day | Map | SR | Rate / mods | Acc | MAX:300 | UR / mean | Miss | Note |
+|---|---|---|---|---|---|---|---|---|
+| B | Ym1024 - Asgard [ZOI] (`sl1`) | 4.72 | 1.0 | **98.87** | 1073:550 | 169 / −7.7 ms | 1 | New, chordstream **+tech**, as tech eSR 5.42, peak 26.0, cj 4.6%. Chordstream **99.28%** (1065 notes, 0 misses; 56.3 s at 18.9 nps), light 98.16. Early: thirds −13.2 / −6.0 / −3.9 |
+| B | Lian - Marmot [INSANE] (`sl5`) | 4.89 | 1.0 | 95.73 | 1106:669 | 250 / +0.5 ms | 11 | New, stream **+tech**, as tech eSR 5.59, peak 25.5, cj 0.0%. **Stream 95.32%** (1728 notes, 10 misses, UR 258; 47.9 s and 38.9 s at ~20 nps, 13 rows/s, 60% single), light 99.18. Thirds level |
+
+- **Tech block: 98.38, 98.66, 98.87, 95.73%,** all new, all at or above the 95–97% aim. The first three have slower rows (chordstream, or stream at about 10 rows/s).
+- **Thin stream hasn't clearly moved.** Marmot's stream 95.32% (UR 258) is level with Perfection's on Day 17 (95.34%), and close to Angel dust (95.99%, 12-17) and Altale (94.81%, 12-19, up to 18 rows/s). The gain so far is in chordstream and slower tech.
+- **Timing held in the thin stream:** at 20–24 notes/s L +3.2 / R +1.0 ms, no late drift. Marmot's loss is spread (UR), not lateness: centring gains nothing. Space alone +4.3 ms (154 hits; first set +7.5).
+- **Above 24 notes/s:** 74 hits, still too few to judge.
+- **C step: 0 of 3 for day 1.** Asgard (98.87%) isn't counted: its 5.42 is mostly the +0.7 tech offset on an `sl1` chart (SR 4.72, about 9 rows/s). Marmot (5.59) just missed at 95.73%.
+- **eSR hid a real difference (player's point):** three `sl1`–`sl2` tech charts gave 98.4–98.9%, the `sl5` 95.73%, at eSR 5.32–5.59. Marmot has long stream at 13 rows/s. Plan v1.5 adds a level and row speed check for tech and stream picks.
+- **Plan checks:** one play per chart ✓. Both without Random.
+
+Third set (22:38–22:49, ~11 min), after a ~5 min break: the C step and the tech push. Same sources (`--since 2026-12-26T22:34`).
+
+| Day | Map | SR | Rate / mods | Acc | MAX:300 | UR / mean | Miss | Note |
+|---|---|---|---|---|---|---|---|---|
+| E | SHIKI / 壱air - Jade Star [Dimlight] (`sl5`) | 5.55 | 1.0 | **97.87** | 1174:557 | 200 / −0.8 ms | 7 | New, C step, chordstream, no tech flag, eSR 5.55, peak 30.5, cj 0.4%. Chordstream 97.29% (1249 notes, 7 misses; 26.7 s and 23.6 s at ~25 nps), stream 98.96, light 99.25. Thirds level |
+| E | urimu/obj:るっくん - Bicolor Spirit [EXHARD] (`sl6`) | 5.56 | 1.0 | 95.28 | 1076:644 | 261 / −3.4 ms | 18 | New, C step, chordstream, no tech flag, eSR 5.56, peak 30.5, cj 0.2%. **Stream 93.81%** (501 notes, UR 291; short runs up to 17–21 rows/s), chordstream 95.55 (8 misses), light 97.29 |
+| E | ikaruga_nex - After The Rain [MANIAC] (`sl6`) | 5.56 | 1.0 | **97.89** | 1240:595 | 206 / −0.8 ms | 12 | New, C step, chordstream, no tech flag, eSR 5.56, peak 29.5, cj 2.4%. Chordstream 96.15% (9 misses), stream 99.61, light 99.86. Thirds level |
+| B | MALVA. - Heilenwelt [SP N/A] (`sl8`) | 5.87 | 1.0 | 94.80 | 1261:962 | 251 / **−10.9 ms** | 30 | New, push, chordstream **+tech**, as tech eSR 6.57, peak 32.0, cj 2.5%. Chordstream 93.68% (13 misses), **stream 91.96%** (481 notes, 7 misses, UR 310), chordjack 94.98, light 97.55. Early: thirds −16.4 / −9.1 / −7.1, early/late 172/68; 95.17% if centred |
+
+- **C step: 2 of 3, not met.** 97.87 and 97.89% are well over the line, Bicolor Spirit 95.28% is under it. **C stays 5.6★** and day 1 for 5.8 is still open.
+- **The left hand held above 24 notes/s:** L +2.9 / R +2.1 ms on about 1,000 hits each. Day 15 was +18.5 / +10.7, Day 17's C-step charts +6.5 / +8.9, Empress of Raizze +15.0 / +7.0. The last third at 24+ was +2.8 ms (Day 17: +10.1). Second day running with level hands on the C-step charts. The posture fits, but general recovery could explain it too.
+- **Space alone 0.0 ms** (237 hits; Day 17's C-step charts +11.8, Day 15 +17.2).
+- **Tech push met:** 94.80% at eSR 6.57 as tech on an `sl8` (aim ~93%). Earlier tech pushes: Spiritoso Killer 91.99% (`sl10`, 6.35, 12-18), コスモノート 94.53% (`sl7`, 6.10, 12-23).
+- **Thin stream is what's left:** Marmot 95.32, Bicolor Spirit 93.81, Heilenwelt 91.96% (UR 258–310). Slower stream was fine (Jade Star 98.96, After The Rain 99.61%, both around 10–11 rows/s). The problem is uneven hits, not late ones.
+- **Plan checks:** one play per chart ✓, nothing under 90% ✓. ~36 minutes against ~90; the break was ~5 minutes (plan: 10). The stamina map wasn't played.
+
+**Session summary (Day 18):** 10 plays, all new charts, ~36 minutes. The best tech results since the return, hands level even above 24 notes/s, and Space on time. C stays 5.6★ (2 of 3). Fast thin stream is the one clear gap.
+
+**Focus for the next session** (Week 3, Day C speed):
+1. **Posture test, session 2 of 3:** keep exactly the Day 18 setup (left forearm resting on the desk), and report the left forearm afterwards.
+2. **Warm-up:** canonball mukai - island dream [maniac] (`sl2`, chordstream, no tech flag, eSR 4.52, peak 23.0, cj 0.1%, never played), aim ≥98%.
+3. **Thin stream, one speed step (all about 12 rows/s, just under Marmot's 13):** NIKITA - Believe the Future -ANOTHER- (`sl3`, stream, no tech flag, eSR 5.13, peak 26.5, cj 0.8%), LunaticSounds / ShiginoEicar - Drop Down [SP Insane] (`sl4`, stream, no tech flag, eSR 5.13, peak 26.0, cj 1.5%), ginkiha - EOS [女神] (`sl4`, stream, no tech flag, eSR 5.41, peak 28.5, cj 1.0%). Never played. Aim ≥95% with even, light presses; watch UR, not lateness.
+4. **C step, day 1 again:** Is-m/steelyvibe - Fanciful False [Pain] (`sl7`, chordstream, no tech flag, eSR 5.58, peak 30.0, cj 1.3%), Micelle - PhonDrome![GALAPAGOS'] (`sl8`, chordstream, no tech flag, eSR 5.54, peak 29.5, cj 4.2%), ARForest - Altros -VIRTUAL REALITY- (`sl5`, chordstream, no tech flag, eSR 5.57, peak 34.0, cj 3.5%). Never played. ≥96% on all three.
+5. **Stamina, if the forearm is fresh:** 2X - TEN [Ryether] (`sl4`, chordstream, no tech flag, eSR 4.95, 203 s, peak 25.0, cj 1.7%, never played). No speed push: the thin stream needs the lower step first.
+
 ## Week 3 review
