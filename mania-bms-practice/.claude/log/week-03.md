@@ -124,7 +124,7 @@ Third set (22:38–22:49, ~11 min), after a ~5 min break: the C step and the tec
 5. **Stamina, if the forearm is fresh:** 2X - TEN [Ryether] (`sl4`, chordstream, no tech flag, eSR 4.95, 203 s, peak 25.0, cj 1.7%, never played). No speed push: the thin stream needs the lower step first.
 
 ## Day 19 — 2026-12-27
-Minutes: ~28 · Hands: left forearm fine, no strain or tiredness (player). **Posture test: session 2 of 3**
+Minutes: ~35 · Hands: left forearm fine, no strain or tiredness (player). **Posture test: session 2 of 3**
 
 Evening set (19:37–19:50, ~13 min). Acc and timing from the replays (`sessionreport.py --since 2026-12-27T00:00`), section types from `sections.py`, chart profiles from `pickcharts.py check`. Four of the eight charts from the Day 18 focus, in order; PhonDrome and Altros followed in the second set; EOS and TEN weren't played.
 
@@ -191,13 +191,39 @@ Fifth set (20:17–20:19, one map), about 5 minutes later: the push. Same source
 - **Space alone +7.0 ms** (61 hits), the best of the day (the other sets +12 to +23).
 - **Plan checks:** third harder chart of the day (plan: 2–3 pushes) ✓, one play ✓, nothing under 90% ✓.
 
-**Session summary (Day 19):** 10 plays, 8 of them new charts, ~28 minutes. Warm-up and both thin-stream charts met their aims; the C step got 2 of 3 for the second day running. The day ended with a 95.41% push at eSR 6.42. イナリッチ is +2.6% since 12-11, Red Lily within 0.2% of its pre-break best. No sign of tiring in the results.
+Sixth set (20:25–20:27, one map), about 5 minutes later, the player's own pick. The player feels old reading and speed coming back and wants to push more before the rest day. Same sources (`--since 2026-12-27T20:20:30`), comparison from `hiterr.py`.
+
+| Day | Map | SR | Rate / mods | Acc | MAX:300 | UR / mean | Miss | Note |
+|---|---|---|---|---|---|---|---|---|
+| D | Ark-Z / obj:夢瑠 - Singing of Night birds [yumether] (`sl11`) | 6.32 | 1.0 | 95.07 | 1556:789 | 258 / −1.4 ms | 37 | Familiar (1 pass), chordstream, no tech flag, eSR 6.32, peak 34.0, cj 1.1%. **Above its pre-break play: 93.72%, UR 270, +6.5 ms, 58 misses (2025-07).** Chordstream 93.25% (21 misses; 2025: 91.65), stream 93.80 (9 misses, UR 288; 91.35), light 97.82. Thirds level |
+
+- **First push chart above its pre-break result:** 95.07 against 93.72% at eSR 6.32. Only one earlier play, from July 2025, so it's one comparison and not the old peak form.
+- **On time above 24 notes/s:** L +2.5 / R +3.4 ms, thirds +2.5 / +0.7 / +4.0 (over 1,300 hits), with runs at 28–29 nps. The two harder charts at 20:08 were +12.9 / +12.2.
+- **Space alone +3.8 ms** (87 hits), the best of the day.
+- **What's left is spread:** stream UR 288 and chordstream UR 276, against 188 on light parts. Centring gains nothing.
+- **Plan checks:** fourth harder chart of the day, over the plan's 2–3 pushes (**off-plan**, player's choice). Nothing under 90% ✓. No drop in accuracy or timing.
+
+Seventh set (20:30–20:37, ~7 min), about 3 minutes later: two `st0` charts from the coach's list. Same sources (`--since 2026-12-27T20:28:30`), single sections scored with a scratch script on `hiterr.py` and `sections.py`.
+
+| Day | Map | SR | Rate / mods | Acc | MAX:300 | UR / mean | Miss | Note |
+|---|---|---|---|---|---|---|---|---|
+| D | m108 - XIII Charlotte [Rasalhague] (`st0`) | 6.40 | 1.0 | 90.97 | 1354:759 | 298 / +1.2 ms | 92 | New, push, chordstream, no tech flag, eSR 6.40, peak 35.5, cj 1.6%. **Stream 84.85%** (780 notes, 47 misses, UR 370), chordstream 92.45 (25 misses; 15.4 s at 29.1 nps 91.11), light 96.44. Thirds +5.6 / −1.0 / −0.9 |
+| D | メスクラ / selene. - アズール リミックス -Eclipse- (`st0`) | 6.34 | 1.0 | 92.97 | 1414:1012 | 286 / +4.5 ms | 64 | New, push, chordstream, no tech flag, eSR 6.34, peak 34.0, cj 2.9%. Chordstream 90.95% (1786 notes, 42 misses, UR 314), stream 93.29, chordjack 97.22 (154 ms jacks), light 97.54. Thirds −2.9 / +11.4 / +5.1 |
+
+- **In the old `st0` range, as the player said, with Charlotte at its low end.** Pre-break bests on the 35 played `st0` charts at SR 6.1–6.7: median 93.30%, middle half 91.8–94.6%, range 88.7–98.6. アズール 92.97 is close to the median, Charlotte 90.97 is under the middle half. Many of those are bests of several plays; these two are first plays.
+- **Charlotte broke on row speed, not on density.** Its four fast stream sections (85–129 s, 16–22 rows/s, 54–100% single notes) gave 86.19, 85.27, 86.61 and 82.10%, UR 325–383. Its chordstream at 29 nps but 12 rows/s gave 91.11%. Same gap as Empress of Raizze (89.50% at 16–19.5 rows/s, 12-25).
+- **Uneven, not late:** the means there are between −17 and +7 ms, and centring the play gains nothing.
+- **アズール faded at the end:** chordstream 94.60 / 94.13 / 93.16% to 75 s, then 87.14 / 90.48 / 84.93%, the last at 30.9 nps with UR 420. The closing run is also the densest, so this is density, tiredness or both.
+- **Plan checks:** nothing under 90% ✓, one play per chart ✓. Harder charts 5 and 6 of the day, over the plan's 2–3 (**off-plan**, player's choice). About 2 minutes between the two, against the 5–10 advised.
+
+**Session summary (Day 19):** 13 plays, 10 of them new charts, ~35 minutes. The C step got 2 of 3 for the second day running. Then six harder charts: 95.41% on a new 6.42, 95.07% at 6.32 above its July 2025 play, and two `st0` charts at 90.97 and 92.97%, inside the pre-break `st0` range. Chordstream is close to its old level. Single-note stream at 16+ rows/s is the gap that's left.
 
 **Focus for the next session:**
-1. **Done for 2026-12-27.** Next C step in Week 4, with 3 fresh charts at eSR 5.4–5.6.
+1. **Next C step** in Week 4, with 3 fresh charts at eSR 5.4–5.6.
 2. **2026-12-28: rest day**, so the dan is played fresh.
 3. **2026-12-29, Day E, the week's 7th dan attempt.** Warm-up: litmus* - The NightScape [Insane] (`sl1`, chordstream, no tech flag, eSR 4.16, peak 21.5, cj 1.9%, never played), aim ≥98%. Then Regular Dan Phase II [7th Dan (Marathon)] (SR 6.43, eSR 6.73, 552 s, peak 35, cj 5.5%; 90.21% on 12-21), one try, NoMod, no pausing. It's a measurement: compare song by song with 12-21 (85.90 / 90.24 / 91.74 / 93.31). No C step after it: that clash cost Σnergy on 12-21.
 4. **Cues:** press Space as its own beat when it comes alone, and keep the left hand on the music in long streams. Keep the Day 18 forearm position, and report the left forearm afterwards (12-29 is session 3 of 3).
-5. **Week 3 review** after the 12-29 session. To settle there: the C rule. The log asks for 3 charts at ≥96% on each of 2 days; the plan's wording ("3 different maps, on 2 separate days") can also mean 3 in total, which 12-26 and 12-27 would meet (Jade Star, After The Rain, Fanciful False, Altros).
+5. **Week 4 speed day, stream row speed step by step:** Is-m // あまね - 虹夜パレッド -Rainbow- (`sl5`, stream, no tech flag, eSR 5.55, peak 28.0, cj 2.1%; about 14 rows/s), しらいし - XIX [MM] (`sl8`, stream, no tech flag, eSR 5.68, peak 27.5, cj 0.5%; 12–15 rows/s), m108 - XIII Charlotte -BLACK ANOTHER- (`sl5`, stream, no tech flag, eSR 5.71, peak 28.0, cj 2.3%; 12–17 rows/s). Never played. Aim ≥95% with UR under 250 on the stream before going faster.
+6. **Week 3 review** after the 12-29 session. To settle there: the C rule. The log asks for 3 charts at ≥96% on each of 2 days; the plan's wording ("3 different maps, on 2 separate days") can also mean 3 in total, which 12-26 and 12-27 would meet (Jade Star, After The Rain, Fanciful False, Altros).
 
 ## Week 3 review
