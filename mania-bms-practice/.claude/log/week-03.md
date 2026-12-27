@@ -123,4 +123,81 @@ Third set (22:38–22:49, ~11 min), after a ~5 min break: the C step and the tec
 4. **C step, day 1 again:** Is-m/steelyvibe - Fanciful False [Pain] (`sl7`, chordstream, no tech flag, eSR 5.58, peak 30.0, cj 1.3%), Micelle - PhonDrome![GALAPAGOS'] (`sl8`, chordstream, no tech flag, eSR 5.54, peak 29.5, cj 4.2%), ARForest - Altros -VIRTUAL REALITY- (`sl5`, chordstream, no tech flag, eSR 5.57, peak 34.0, cj 3.5%). Never played. ≥96% on all three.
 5. **Stamina, if the forearm is fresh:** 2X - TEN [Ryether] (`sl4`, chordstream, no tech flag, eSR 4.95, 203 s, peak 25.0, cj 1.7%, never played). No speed push: the thin stream needs the lower step first.
 
+## Day 19 — 2026-12-27
+Minutes: ~28 · Hands: left forearm fine, no strain or tiredness (player). **Posture test: session 2 of 3**
+
+Evening set (19:37–19:50, ~13 min). Acc and timing from the replays (`sessionreport.py --since 2026-12-27T00:00`), section types from `sections.py`, chart profiles from `pickcharts.py check`. Four of the eight charts from the Day 18 focus, in order; PhonDrome and Altros followed in the second set; EOS and TEN weren't played.
+
+| Day | Map | SR | Rate / mods | Acc | MAX:300 | UR / mean | Miss | Note |
+|---|---|---|---|---|---|---|---|---|
+| E | canonball mukai - island dream [maniac] (`sl2`) | 4.52 | 1.0 | **99.01** | 1372:558 | 177 / +0.9 ms | 1 | Warm-up, new, chordstream, no tech flag, eSR 4.52, peak 23.0, cj 0.1%. Chordstream 98.90% (1654 notes, 0 misses; two 33 s runs at ~21 nps) |
+| C | NIKITA - Believe the Future -ANOTHER- (`sl3`) | 4.83 | 1.0 | 96.94 | 887:594 | 218 / +8.6 ms | 5 | New, stream (speed), no tech flag, eSR 5.13, peak 26.5, cj 0.8%. **Stream 97.04%** (1188 notes, 1 miss, UR 191; 12 rows/s, 26.6 s at 20.3 nps), light 96.52 (4 misses). Later through the map: thirds +2.1 / +10.1 / +13.7; 97.39% if centred |
+| C | LunaticSounds / ShiginoEicar - Drop Down [SP Insane] (`sl4`) | 4.83 | 1.0 | 95.45 | 1079:727 | 237 / +6.3 ms | 28 | New, stream (speed), no tech flag, eSR 5.13, peak 26.0, cj 1.5%. **Stream 94.29%** (1410 notes, 19 misses, UR 249; 11–13 rows/s, one 2.4 s run at 17), light 97.85 (6 misses). Thirds +8.3 / +0.7 / +9.9. L +8.4, Space +17.2, R +0.6 |
+| E | Is-m/steelyvibe - Fanciful False [Pain] (`sl7`) | 5.58 | 1.0 | 96.49 | 1323:686 | 223 / −1.7 ms | 22 | New, C step, chordstream, no tech flag, eSR 5.58, peak 30.0, cj 1.3%. Stream 95.86% (9 misses), chordstream 95.23 (13 misses; short runs at 23–29 nps), light 98.94. Thirds −5.3 / −0.5 / +0.6 |
+
+- **Thin stream: both charts met the ≥95% aim, but the stream itself is split.** Believe the Future 97.04% with UR 191, Drop Down 94.29% with UR 249, at the same eSR and about the same row speed (12–13 rows/s). Day 18: Marmot 95.32% (UR 258), Bicolor Spirit 93.81% (UR 291). One good chart, not yet a change.
+- **C step: 1 of 1 so far.** Fanciful False 96.49% at eSR 5.58 counts towards day 1 for 5.8. It needs two more new charts at ≥96% on the same day. **C stays 5.6★.**
+- **The left hand is behind again:** L +7.2 / R +2.4 ms at 20–24 notes/s, +10.7 / +3.0 above 24 (Day 18's third set, above 24: +2.9 / +2.1). Still under Day 15 (+18.5 / +10.7). The gap shows on Drop Down (7.8 ms) and Fanciful False (6.9), less on Believe the Future (2.1).
+- **Space alone is late again: +20.9 ms** (275 hits; Day 18 0 to +7.5, Day 15 +17.2). With both hands +4.6. So Day 18's level hands and on-time Space didn't carry over to these charts, and the posture result is open.
+- **Above 24 notes/s:** +4.3 / +7.6 / +9.7 ms by third: a small drift, well under the 12-21 dan (+21.5 / +15.2 / +15.5).
+- **Plan checks:** one play per chart ✓, warm-up ≥98% ✓, nothing under 90% ✓. The two stream charts sit a step below C on purpose. ~13 minutes against ~90, one block, no stamina map.
+
+Second set (19:53–19:57, ~5 min), about 3 minutes later: the other two C-step charts. Same sources (`--since 2026-12-27T19:51`).
+
+| Day | Map | SR | Rate / mods | Acc | MAX:300 | UR / mean | Miss | Note |
+|---|---|---|---|---|---|---|---|---|
+| E | Micelle - PhonDrome![GALAPAGOS'] (`sl8`) | 5.54 | 1.0 | 94.82 | 1103:800 | 265 / −1.4 ms | 29 | New, C step, chordstream, no tech flag, eSR 5.54, peak 29.5, cj 4.2%. **Chordstream 93.61%** (1006 notes, 18 misses, UR 281), stream 92.98 (UR 304; the closing 5 s run at 27 nps, 17.6 rows/s), chordjack 98.53, light 97.03 (4 misses). Thirds −9.6 / +0.7 / +4.6 |
+| E | ARForest - Altros -VIRTUAL REALITY- (`sl5`) | 5.57 | 1.0 | **97.19** | 1007:363 | 213 / −1.4 ms | 10 | New, C step, chordstream, no tech flag, eSR 5.57, peak 34.0, cj 3.5%. Chordstream 95.81% (9 misses), chordjack 100 (66 notes), light 99.11. Thirds level |
+
+- **C step: 2 of 3, not met.** Fanciful False 96.49 and Altros 97.19% are over the line, PhonDrome 94.82% is under it. Same result as Day 18. **C stays 5.6★**, day 1 for 5.8 still open.
+- **PhonDrome lost its points to uneven hits, not lateness:** centring gains nothing (94.65%). Its rhythm is the least regular of the three (rhy 34, snapH 2.21, against 22–29 and 1.36–1.54), just without the tech flag. Both charts that missed the line in the last two days (Bicolor Spirit, PhonDrome) have short stream runs at about 17 rows/s or more.
+- **Left hand late above 24 notes/s:** L +14.5 / R +5.4 ms (first set +10.7 / +3.0, Day 18's third set +2.9 / +2.1). At 20–24 it was on time (+0.3 / −4.8), but still about 5 ms behind the right. Space alone +11.6 ms (99 hits).
+- **Plan checks:** one play per chart ✓, nothing under 90% ✓. ~18 minutes in total against ~90. EOS and the stamina map weren't played.
+
+Third set (20:02–20:04, one map), about 5 minutes later, the player's own pick. Same sources (`--since 2026-12-27T19:58:30`), comparison from `hiterr.py`.
+
+| Day | Map | SR | Rate / mods | Acc | MAX:300 | UR / mean | Miss | Note |
+|---|---|---|---|---|---|---|---|---|
+| B | LisicA - イナリッチ [MONEY] (`sl9`) | 5.42 | 1.0 | 96.89 | 1502:810 | 225 / −0.2 ms | 16 | Chordstream **+tech**, as tech eSR 6.12, peak 30.0, cj 4.7%, second play since the return (12-11: 94.33%, UR 258, +10.7 ms, 30 misses). Chordstream 96.10% (9 misses; 12-11: 92.46), stream 97.67 (95.82), chordjack 98.31 (95.24), light 98.03. Thirds −3.8 / +1.3 / +1.9 (12-11: +8.1 / +10.9 / +13.2) |
+
+- **The same chart, 16 days apart: 94.33 → 96.89%.** The mean went from +10.7 ms to −0.2, UR from 258 to 225, misses from 30 to 16. Centring the 12-11 play gives 95.26% and today's 96.83%, so most of the gain is steadier hits and fewer misses, not only the shift. It's a second play, but 16 days later.
+- **Above 24 notes/s the hands are level:** L +3.8 / R +3.9 ms (over 500 hits each; earlier today +10.7 / +3.0 and +14.5 / +5.4). It drifts a little by third, +0.3 / +4.9 / +7.5. So today's left-hand lateness changes from chart to chart.
+- **Space alone +14.6 ms** (71 hits), with both hands −1.0. Late on its own in all three sets today.
+- **Plan checks:** doesn't count for the C step (tech-flagged, and not a new chart). As tech at 6.12 it's between consolidation and push, above the 93% push aim. One play today ✓.
+
+Fourth set (20:08–20:12, ~5 min), about 3 minutes later: two harder charts, the player's own picks. No strain or tiredness (player). Same sources (`--since 2026-12-27T20:05:30`).
+
+| Day | Map | SR | Rate / mods | Acc | MAX:300 | UR / mean | Miss | Note |
+|---|---|---|---|---|---|---|---|---|
+| D | ATEMAK - ロッカー -Unlock- (`sl9`) | 5.87 | 1.0 | 93.29 | 1202:932 | 267 / +9.1 ms | 48 | New, chordstream, no tech flag, eSR 5.87 (jack WARN, 15% of the time), peak 29.0, cj 7.0%. **Chordstream 90.94%** (1422 notes, 37 misses, UR 290; 21 s at 26.7 nps), stream 93.10 (5 misses), **chordjack 95.59%** (423 notes, 6 misses; 155 ms jacks, up to 4.3 a row), light 98.29. Thirds +1.6 / **+18.2** / +7.5; 93.83% if centred |
+| D | nmk feat.橘花音 - 永劫綺譚の純潔葬花 -Red Lily- (`sl9`) | 6.15 | 1.0 | 94.69 | 1383:823 | 259 / +5.3 ms | 40 | Familiar (1 pass), chordstream, no tech flag, eSR 6.15 (small jack WARN), peak 34.5, cj 5.0%. **Peak 94.93%, UR 242, +4.7 ms (2025-03): −0.2%.** Chordstream 93.63% (1995 notes, 37 misses; 2025: 93.85, 42 misses), chordjack 97.69, light 99.21. Thirds +1.0 / +6.1 / +8.9 |
+
+- **Red Lily is back at its pre-break level:** 94.69 against 94.93%, at eSR 6.15 with an 18.5 s closing run at 28.7 nps. Earlier familiar push charts were further off: Happy Time −3.7% (Week 2), 佐渡 at 0.94x −1.8%.
+- **The loss is dense chordstream:** 74 of the 88 misses, at 23–29 nps. ロッカー's gave 90.94%, Red Lily's 93.63%.
+- **Late above 24 notes/s, both hands together:** L +12.9 / R +12.2 ms (over 1,300 hits each), thirds +7.1 / +14.7 / +10.5. This is the density wall, not the left hand. イナリッチ, just before, was +3.8 / +3.9 there.
+- **Slower chordjack is fine:** ロッカー's 155 ms jacks 95.59% at 26–29 nps. The jack gap stays the fast kind (≤144 ms).
+- **Space alone +22.7 ms** (79 hits), with both hands −2.0: late on its own in all four sets today.
+- **Plan checks:** nothing under 90% ✓, one play per chart ✓. At 5.87 and 6.15 both sit between consolidation (5.3–5.6) and push (6.4–6.8); 93.29 and 94.69% meet the ~93% push aim. Neither counts for the C step.
+
+Fifth set (20:17–20:19, one map), about 5 minutes later: the push. Same sources (`--since 2026-12-27T20:13:30`).
+
+| Day | Map | SR | Rate / mods | Acc | MAX:300 | UR / mean | Miss | Note |
+|---|---|---|---|---|---|---|---|---|
+| D | vorbis / obj:marquee - Ravers Rave Anthem II [Fever] (`sl10`) | 6.42 | 1.0 | 95.41 | 1443:712 | 237 / +2.8 ms | 37 | New, push, chordstream, no tech flag, eSR 6.42, peak 33.5, cj 4.6%. **Chordstream 94.30%** (1445 notes, 23 misses, UR 250; 16.4 s at 30.5 nps and 17.7 s at 28.4), stream 98.97 (0 misses), chordjack 96.58 (171 ms jacks, 4.7 a row), light 97.42 (6 misses). Thirds +5.1 / −3.9 / +7.2 |
+
+- **Push aim beaten:** 95.41% at eSR 6.42 (aim ~93%), on a new chart. The nearest new chordstream pushes: conflict 94.47% (6.27, Week 2), island dream [lunatic] 95.32% (6.15, 12-16).
+- **Dense chordstream was better than on the two charts before it, at higher density:** 94.30% with runs at 28–30 nps, against 90.94% (ロッカー) and 93.63% (Red Lily). Different charts, so it isn't proof of a gain within the evening.
+- **Above 24 notes/s the right hand was the late one:** L +5.4 / R +13.2 ms. Late in the first and last thirds (+9.3 / +9.9), on time in the middle (−0.8). The late hand changes by chart: left in two sets, level, both, now right.
+- **Space alone +7.0 ms** (61 hits), the best of the day (the other sets +12 to +23).
+- **Plan checks:** third harder chart of the day (plan: 2–3 pushes) ✓, one play ✓, nothing under 90% ✓.
+
+**Session summary (Day 19):** 10 plays, 8 of them new charts, ~28 minutes. Warm-up and both thin-stream charts met their aims; the C step got 2 of 3 for the second day running. The day ended with a 95.41% push at eSR 6.42. イナリッチ is +2.6% since 12-11, Red Lily within 0.2% of its pre-break best. No sign of tiring in the results.
+
+**Focus for the next session:**
+1. **Done for 2026-12-27.** Next C step in Week 4, with 3 fresh charts at eSR 5.4–5.6.
+2. **2026-12-28: rest day**, so the dan is played fresh.
+3. **2026-12-29, Day E, the week's 7th dan attempt.** Warm-up: litmus* - The NightScape [Insane] (`sl1`, chordstream, no tech flag, eSR 4.16, peak 21.5, cj 1.9%, never played), aim ≥98%. Then Regular Dan Phase II [7th Dan (Marathon)] (SR 6.43, eSR 6.73, 552 s, peak 35, cj 5.5%; 90.21% on 12-21), one try, NoMod, no pausing. It's a measurement: compare song by song with 12-21 (85.90 / 90.24 / 91.74 / 93.31). No C step after it: that clash cost Σnergy on 12-21.
+4. **Cues:** press Space as its own beat when it comes alone, and keep the left hand on the music in long streams. Keep the Day 18 forearm position, and report the left forearm afterwards (12-29 is session 3 of 3).
+5. **Week 3 review** after the 12-29 session. To settle there: the C rule. The log asks for 3 charts at ≥96% on each of 2 days; the plan's wording ("3 different maps, on 2 separate days") can also mean 3 in total, which 12-26 and 12-27 would meet (Jade Star, After The Rain, Fanciful False, Altros).
+
 ## Week 3 review
