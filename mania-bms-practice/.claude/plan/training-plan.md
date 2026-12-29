@@ -1,4 +1,4 @@
-# 7K rice training plan (v1.5)
+# 7K rice training plan (v1.6)
 
 Written 2026-12-09. `Start: 2026-12-09`.
 
@@ -11,6 +11,8 @@ Written 2026-12-09. `Start: 2026-12-09`.
 **v1.4 (2026-12-18, Week 2 Day 3, player's decision):** **fresh maps instead of repeats.** The same chart is played once a day at most, failed pushes and drills are repaired with a new map built on the same pattern instead of a rate copy or a replay, and knock-list maps get one try a day. Rate copies stay available but optional. Why: the player gets nervous when repeating a map several times (2026-12-18), and the planned 0.85x copies went unplayed on 12-17 and 12-18. The library mostly has enough: on 12-18, `pickcharts.py find --fresh` gave 10–33 unplayed chordstream, speed and tech charts in a 0.2–0.4★ range around C. Jack is thin (none at 5.25–5.45, 4 at 5.0–5.6), so a jack drill may use a map last played long ago, or a rate copy.
 
 **v1.5 (2026-12-26, Week 3, player's decision):** **tech and stream picks are checked by table level and row speed too, not eSR alone** (Section 1). Why: on 2026-12-26 four new tech charts at eSR 5.32–5.59 gave 98.38, 98.66 and 98.87% on `sl1`–`sl2` but 95.73% on the `sl5` (Marmot, 48 s and 39 s of stream at about 13 rows/s; Asgard's main section is about 9). The flat +0.7 offset hides that. Chordstream didn't show it: `sl4`, `sl5` and `sl6` at eSR 5.25–5.26 gave 96.85, 96.80 and 96.52% (2026-12-25). The offsets are unchanged until the review after Week 4.
+
+**v1.6 (2026-12-29, Week 3 review, player's decision):** three changes. (1) **The C rule needs 3 new maps on each of 2 days,** as it was applied for both raises so far; the old wording could also mean 3 in total. (2) **Week 4 is 45–60 min in 2 blocks,** not 1.5–2 h: playing days averaged ~36 min in Week 2 and ~27 in Week 3, and skill still rose. Add time only once 45 min is normal. (3) **After a dan attempt, stop or play easy maps only:** Σnergy (12-21, 94.25%) and Apollo (12-29, 91.49%) both faded on their dense runs right after the dan.
 
 Built from [the step 2 report](<../research/reports/7K rice training methodologies.md>) and [baseline.md](../profile/baseline.md). The tags **[C]** (community practice), **[E]** (research) and **[I]** (my inference) mean the same as in the report. Every number in this plan is a starting value. The weekly review is where we change them.
 
@@ -35,7 +37,7 @@ Built from [the step 2 report](<../research/reports/7K rice training methodologi
 | Stamina (about 15%) | One 4–6 minute constant-density map a day, no pausing |
 | Too hard | Under 90%: drop the map for the day and play a fresh map with the same pattern 0.2–0.4★ lower (v1.4; a rate copy 0.1–0.2x slower is optional). Never mash. |
 | Same chart | 1 full play a day (v1.4; was 2–3). Stamina benchmark maps excepted |
-| Dan attempts | 1 a day, 2 a week at most. Fresh: after the warm-up and before the skill block. NoMod, no pausing inside a song. |
+| Dan attempts | 1 a day, 2 a week at most. Fresh: right after the warm-up. NoMod, no pausing inside a song. **Afterwards, stop or play easy maps only** (v1.6): no C step, no push, no skill block. |
 | After a failed push | Don't retry the map that day. Find a fresh map built on the broken pattern at about C to C+0.3★ (`pickcharts.py find --fresh`). A 0.85x copy of the broken part is optional (v1.4). |
 | Rests | 10 s to 2 min between maps. Stand up for 5 minutes every 20–30 minutes of dense play. |
 | Stop the day | Numbness, tingling, loss of finger control, or pain that lasts into the next day |
@@ -45,7 +47,7 @@ Sources: [C] midgy, Makise, matarin, Siimamu, komainu, iidx.org; [E] Duke 2009, 
 ### Moving the bands up or down
 | Signal | Action |
 |---|---|
-| ≥96% on **3 different maps** at the top of the consolidation band, on **2 separate days** | Raise C by 0.2★ |
+| ≥96% on **3 different new maps** at the top of the consolidation band, on **each of 2 separate days** (v1.6) | Raise C by 0.2★ |
 | A rate copy held at ≥96% (≥98% for long stamina maps) on 2 days, if you use rate copies (optional since v1.4) | Next rate step, +0.05x |
 | First plays of the day (after warm-up) drop ≥2% below normal for 2 days in a row | Fatigue: drop one volume step for a week |
 | No rise in C for 3 weeks | Plateau: spend 1 week on C−0.5★ material (matarin's fix), and give more time to the weakest axis |
@@ -102,7 +104,7 @@ Goal: rung **R1** (re-entry charts 1–4 within 1% of peak) and **R2** (7th dan 
 | Week | Time | Content |
 |---|---|---|
 | 3 | About 90 minutes, 2 blocks (v1.2; was 60–90) | Start the day-type rotation (Section 5), close to full length: 10-minute warm-up, 30-minute skill block, 10-minute break, 20-minute push, 5–10-minute stamina. One 7th dan attempt on Day E. |
-| 4 | 1.5–2 hours, 2 blocks (v1.2; was 75–120 min) | Full rotation at the steady-state volume. End of week: **re-entry test again (charts 1–5)**, plus one 7th dan attempt (or 8th if 7th is already passed). Compare with Week 1. |
+| 4 | 45–60 min, 2 blocks (v1.6; was 1.5–2 h) | The rotation, with jack in the extra slot. Add time only once 45 min is normal. End of week: **re-entry test again (charts 1–5)**, plus one 7th dan attempt (or 8th if 7th is already passed). Compare with Week 1. |
 
 **Exit:** R1 and R2 both met → Phase 3. Otherwise repeat Week 4 (at most twice), then reassess together.
 
@@ -153,7 +155,7 @@ Each day uses the same template: **warm-up 10–15 min → skill block 30–40 m
 | **B** | Tech | Stairs, rolls, brackets, trills and denims across the middle, with frequent snap changes (1/3, 1/4, 1/6). The dans keep the rhythm irregular at every tier and add density, so progress by density at the same irregularity. Maps by spoonguy ("skill checks"). Converts on **Random**, except stair and symmetric charts. | Skill-check maps above C |
 | **C** | Speed | Fast streams and bursts. Maps by qodtjr (dense streams). The dans scale speed by how fast one hand moves (`hand` in danpattern.py, rows/s): 8th ≈ 13.5, 10th ≈ 15, Zenith ≈ 19. Pick maps by that number. Drill: a one-hand trill at half the target stream speed. Then **1–2 overspeed plays at 1.1x** of a consolidation map, followed by a different consolidation map of the same pattern at 1.0x (v1.4). | Burst-heavy maps; dense BMS picks: ★14 Angelic Snow, ★18 図書室のエルザ, ★18 Kreuz |
 | **D** | Endurance | Chordstream, jumpstream and handstream. Long maps at C−0.5★. | **Stamina block is longer (15–20 min):** 4–6 min constant-density maps, chordjack maps first. Progress by BPM or rate, not by length: the dan stream/stamina songs climb by BPM (8th 188, 9th 195, 10th 200, Gamma 210) at 2.4–2.9 notes a row, for about 2 minutes. Later blocks: ★22 ヴェリエル, Happico, ロッカー |
-| **E** | Mixed / test | New maps and converts on Random at C. One **checkpoint**: a Satellite/Stella 4-chart level course as a collection, where "level done" means 3 of 4 at ≥96%. | **Dan attempt** (fresh, before the skill block), or the knock list |
+| **E** | Mixed / test | New maps and converts on Random at C. One **checkpoint**: a Satellite/Stella 4-chart level course as a collection, where "level done" means 3 of 4 at ≥96%. | **Dan attempt** (fresh, right after the warm-up; it replaces the skill block that day, v1.6), or the knock list |
 
 BMS chart names come from Japanese kaiden players' lists [C]. They are rated by BMS table level, so **check each one's osu! SR in the convert pack** and add the skill offset before placing it in a band. If a chart isn't in the pack, skip it.
 

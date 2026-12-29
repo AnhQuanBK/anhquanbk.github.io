@@ -224,6 +224,96 @@ Seventh set (20:30–20:37, ~7 min), about 3 minutes later: two `st0` charts fro
 3. **2026-12-29, Day E, the week's 7th dan attempt.** Warm-up: litmus* - The NightScape [Insane] (`sl1`, chordstream, no tech flag, eSR 4.16, peak 21.5, cj 1.9%, never played), aim ≥98%. Then Regular Dan Phase II [7th Dan (Marathon)] (SR 6.43, eSR 6.73, 552 s, peak 35, cj 5.5%; 90.21% on 12-21), one try, NoMod, no pausing. It's a measurement: compare song by song with 12-21 (85.90 / 90.24 / 91.74 / 93.31). No C step after it: that clash cost Σnergy on 12-21.
 4. **Cues:** press Space as its own beat when it comes alone, and keep the left hand on the music in long streams. Keep the Day 18 forearm position, and report the left forearm afterwards (12-29 is session 3 of 3).
 5. **Week 4 speed day, stream row speed step by step:** Is-m // あまね - 虹夜パレッド -Rainbow- (`sl5`, stream, no tech flag, eSR 5.55, peak 28.0, cj 2.1%; about 14 rows/s), しらいし - XIX [MM] (`sl8`, stream, no tech flag, eSR 5.68, peak 27.5, cj 0.5%; 12–15 rows/s), m108 - XIII Charlotte -BLACK ANOTHER- (`sl5`, stream, no tech flag, eSR 5.71, peak 28.0, cj 2.3%; 12–17 rows/s). Never played. Aim ≥95% with UR under 250 on the stream before going faster.
-6. **Week 3 review** after the 12-29 session. To settle there: the C rule. The log asks for 3 charts at ≥96% on each of 2 days; the plan's wording ("3 different maps, on 2 separate days") can also mean 3 in total, which 12-26 and 12-27 would meet (Jade Star, After The Rain, Fanciful False, Altros).
+6. **Week 4 pushes, `sl11` to `st0` (player's request), after the dan:** 2–3 a day at most, one play each, aim ~93%; under 90%, drop it and take an easier one. On a speed day, one or two charts from item 5 come first. All never played, no tech flag, easiest fast parts first:
+   - xelloscope / obj:Monsta - Apollo [Monsther+] (`sl12`, chordstream, eSR 6.21, peak 33.5, cj 3.4%; 10–12 rows/s, one 31 s run)
+   - HOUJIROU / obj:marquee - MOREЯAVES [EX] (`sl12`, chordstream, eSR 6.29, peak 33.5, cj 2.6%; 11 rows/s, runs of 24 and 30 s)
+   - ZUN Remixed by NoKANY - 禁忌と緋色幻想 -The Primary Plasm- [SP ANOTHER], the 6.22★ one (`sl12`, chordstream, eSR 6.22, peak 32.0, cj 2.2%; 12–14 rows/s). Not a fully new pattern: its slower rate copy (SR 5.74) was played once, 96.99% (2025-03)
+   - 3034 / obj.siokaze - NS18 [ANOTHER+] (`sl11`, stream, SR 5.96, eSR 6.25, peak 32.0, cj 1.7%; 12–15 rows/s, stream runs of 17 and 19 s)
+   - ARMYTOM - ΩXIII [GOD] (`st0`, chordstream, eSR 6.31, peak 33.0, cj 0.2%; three 11 s streams at 18 rows/s). **The test for Charlotte's gap:** only once The Primary Plasm and NS18 reach about 93%.
+7. **Week 3 review** after the 12-29 session. To settle there: the C rule. The log asks for 3 charts at ≥96% on each of 2 days; the plan's wording ("3 different maps, on 2 separate days") can also mean 3 in total, which 12-26 and 12-27 would meet (Jade Star, After The Rain, Fanciful False, Altros).
+
+## Day 21 — 2026-12-29
+Minutes: ~18 · Hands: left forearm fine (player) · Week 3 Day E, after the 12-28 rest day. **Posture test: session 3 of 3**
+
+Midday set (13:06–13:21, ~16 min): two warm-ups, then the 7th dan attempt. Acc and timing from the replays (`sessionreport.py --since 2026-12-29T00:00`), chart profiles from `pickcharts.py check` and `chartinfo.py`. The dan is split by song at its 3 breaks (126.9 s, 287.3 s, 396.6 s) and scored per song and section type with a scratch script on `hiterr.py` and `sections.py`, run on both replays (12-21 and today) so the numbers compare directly. Its 12-21 section scores differ from the Day 13 table by up to 0.2%.
+
+| Day | Map | SR | Rate / mods | Acc | MAX:300 | UR / mean | Miss | Note |
+|---|---|---|---|---|---|---|---|---|
+| E | litmus* - The NightScape [Insane] (`sl1`) | 4.16 | 1.0 | **98.41** | 985:410 | 188 / +1.8 ms | 4 | Warm-up, new, chordstream, no tech flag, eSR 4.16, peak 21.5, cj 1.9% |
+| E | uma feat. ましろ - Brave My Soul -Flareness Heart- (`sl1`) | 4.58 | 1.0 | **98.68** | 1356:513 | 178 / +2.4 ms | 5 | Second warm-up, new, chordstream, no tech flag, eSR 4.58, peak 22.0, cj 1.6%; 55% of its notes at 19+ nps, to meet some density before the dan |
+| E | osu!mania 7K Dan Course - Regular Dan Phase II [7th Dan (Marathon)] | 6.43 | 1.0 | 92.06 | 4977:3610 | 282 / +6.1 ms | 222 | **7th dan attempt**, fresh, NoMod, second since the return. eSR 6.73, 552 s, peak 35. **12-21: 90.21%, UR 288, +13.6 ms, 243 misses.** Thirds +10.1 / +3.8 / +4.6 (12-21: +16.7 / +12.7 / +11.4), early/late 396/1167 (270/1712), 92.49% if centred (92.33) |
+
+**7th dan by song, against 12-21:**
+
+| Song | 12-21 | 12-29 | Change | Misses | UR | Mean (ms) | Thirds today (ms) | Weakest part (12-21 → 12-29) |
+|---|---|---|---|---|---|---|---|---|
+| 1 Sudden Romance (jack) | 85.90 | **88.75** | +2.85 | 83 → 80 | 319 → 300 | +18.9 → **+12.9** | +2.3 / +18.2 / +18.5 | chordjack 80.62 → **84.00%** (1131 notes, 53 misses, still +20.9 ms) |
+| 2 Rengoku (tech) | 90.24 | **92.75** | +2.51 | 43 → 43 | 288 → 276 | +15.1 → +6.3 | −0.3 / +3.9 / **+15.4** | stream 86.04 → **90.00%** (1627 notes, 36 misses, +13.6 ms) |
+| 3 Witches Brew (speed) | 91.74 | **92.48** | +0.74 | 32 → 29 | 291 → 290 | +7.4 → −0.8 | −7.2 / −1.2 / +5.8 | stream 89.69 → **90.48%** (1485 notes, all 29 misses, UR 316) |
+| 4 Out Of The Blue (stream) | 93.31 | **94.29** | +0.98 | 48 → 50 | 243 → 249 | +11.4 → +4.4 | +0.1 / +4.7 / +8.6 | chordstream 91.24 → **92.00%** (1964 notes, all 50 misses, UR 277) |
+
+- **Every song went up, +1.85% in total.** The jack and tech songs gained the most. Highest 96% dan since the return: still none; the best song is 94.29%.
+- **Most of the gain is timing, not steadier hits.** The mean halved (+13.6 → +6.1 ms), but UR barely moved (288 → 282), and with the mean bias removed the two runs are almost equal (92.33 → 92.49%). The next gains have to come from UR and misses.
+- **Points lost today: 7.91** (12-21: 9.76). Sudden Romance 2.92, Rengoku 2.01, Out Of The Blue 1.57, Witches Brew 1.41. Chordjack is still the weakest pattern at 84.61% over the whole dan, stream next at 90.34%, chordstream 92.11%, light 96.79%.
+- **Sudden Romance started on time, then went late:** first third +2.3 ms (12-21: +12.1), then +18.2 / +18.5. Its chordjack is +20.9 ms late, close to 12-21 (+22.5). Fast jacks are still where the second hit lags.
+- **Out Of The Blue gained less than the coach expected** from the 12-27 chordstream results: +0.98%, with its chordstream at 92.00% and UR 277.
+- **Left hand behind again above 24 notes/s:** L +13.0 / R +6.3 ms (12-21: +16.0 / +16.8). The right hand caught up and the left mostly didn't. Out Of The Blue's last third: L +15.5 / R +2.6.
+- **Space alone +16.1 ms** (468 hits; 12-21: +21.6): better, still late.
+- **Posture test, session 3 of 3:** no clear effect on timing. The left hand was level on Day 18, behind in two of Day 19's sets and behind today. The left forearm felt fine after all three sessions, the 9-minute dan included (player).
+- **Plan checks:** both warm-ups ≥98% ✓, 1 dan attempt, after the warm-up, NoMod ✓, no C step after it ✓. ~16 minutes against ~90, as planned for a dan-only day.
+
+Second set (13:30–13:32, one map), about 8 minutes after the dan: the first push from the Day 19 list (item 6). Same sources (`--since 2026-12-29T13:22:30`), section types from `sections.py`, single sections scored with a scratch script on `hiterr.py`.
+
+| Day | Map | SR | Rate / mods | Acc | MAX:300 | UR / mean | Miss | Note |
+|---|---|---|---|---|---|---|---|---|
+| D | xelloscope / obj:Monsta - Apollo [Monsther+] (`sl12`) | 6.21 | 1.0 | 91.49 | 1282:832 | 302 / +1.3 ms | 77 | New, push, chordstream, no tech flag, eSR 6.21, peak 33.5, cj 3.4%. **Chordstream 89.51%** (1862 notes, 67 misses, UR 320), light 97.23. Thirds −4.8 / −1.6 / **+10.5** |
+
+| Apollo's chordstream | Notes/s | Notes a row | Jacked notes | Acc | Miss | UR | Mean L / R (ms) |
+|---|---|---|---|---|---|---|---|
+| 14–25 s | 26.7 | 2.33 | 0% | **96.54** | 4 | 227 | −2.8 / +2.3 |
+| 39–51 s | 29.4 | 2.53 | 1% | 92.77 | 9 | 278 | +2.5 / +4.0 |
+| 70–82 s | 27.9 | 2.78 | 8% | 88.70 | 14 | 332 | +6.3 / +8.4 |
+| 101–132 s | 27.9 | 2.63 | 8% | **86.11** | 40 | 352 | +15.7 / +7.0 |
+
+- **Under the ~93% aim, over the 90% floor.** It started at push quality or better and fell in every section.
+- **Not note density:** all four sections run at 27–29 nps. Two things change: the later ones have thicker chords and 8% jacked notes at 97 ms (the minijack weakness from the lost dedicated, 12-22), and the hands were 10+ minutes into dense play after the dan. One play can't separate the two.
+- **Uneven more than late:** centring gains nothing overall. In the closing 31 s run the left hand went late first (+23.9 ms in its first third), and its last third gave 82.66% at UR 400.
+- **Read it as a tired play:** Ravers Rave Anthem II, harder by eSR (6.42), gave 95.41% on 12-27. No replay of Apollo needed.
+- **Plan checks:** nothing under 90% ✓, one play ✓. The list was meant for Week 4 days, not for right after the dan.
+
+**Session summary (Day 21):** 4 plays, ~18 minutes. The 7th dan went from 90.21 to 92.06% in 8 days, mostly by hitting less late. Fast chordjack and thin stream remain the two weakest parts. Apollo straight after gave 91.49%, fading from 96.54 to 86.11% on its dense runs.
+
+**Focus for the next session:** see the Week 4 schedule at the end of the Week 3 review.
 
 ## Week 3 review
+
+Done 2026-12-29, after Day 21. Covers 12-23 to 12-29: 5 playing days (~20 / ~25 / ~36 / ~35 / ~18 min, about 134 min in all), 2 rest days (12-24, 12-28). 40 plays, 29 of them new charts. Week 3's budget was about 90 min a day in 2 blocks.
+
+- **New C: ≈ 5.6★ (raised from 5.4 on 12-25), no step to 5.8 yet.** At eSR 5.54–5.58, 4 of 6 new charts made 96%: Jade Star 97.87, After The Rain 97.89, Bicolor Spirit 95.28 (12-26); Fanciful False 96.49, Altros 97.19, PhonDrome 94.82 (12-27). The average is 96.59%. **The rule is read as 3 charts on each of 2 days**, as it was for both earlier raises (12-13 and 12-16, 12-17 and 12-25); the looser reading would give 5.8 now. Both misses have short stream runs at about 17+ rows/s, so they show the real gap and not bad luck.
+- **Weakest axis: jack, by the dan.** Sudden Romance 88.75% is the lowest dan song again, and chordjack the lowest pattern (84.61%; 12-21: 81.16%), still about +20 ms late. Canonloid's 136 ms chordjack gave 94.02 then 96.55% (12-23). Slower jacks are fine (Citrus Sunset 173 ms 97.33%, ロッカー 155 ms 95.59%). **Jack was meant to get the extra slot and got one short day** (12-23, one jack chart played twice). It keeps the extra slot in Week 4.
+- **Second gap: fast single-note stream, 16+ rows/s.** Empress of Raizze's stream 89.50%, Charlotte's 84.85% (UR 345–370). In the dan, Witches Brew's stream gave 90.48% (UR 316; its row speed wasn't measured). At 12–13 rows/s it's 94.3–97.0%. The cause is uneven hits, not late ones.
+- **Biggest gain: chordstream and tech.** New chordstream pushes at eSR 6.2–6.4: 95.41, 92.97, 91.49 (after the dan), 90.97%. Singing of Night birds 95.07% beat its July 2025 play (93.72%). Tech at `sl1`–`sl2` 98.4–98.9%, tech push Heilenwelt 94.80% (6.57). イナリッチ, the same chart 16 days apart, 94.33 → 96.89%.
+- **7th dan: 90.21 → 92.06%.** All four songs up. Centred, the two runs are almost equal (92.33 / 92.49%), so the gain is timing. 96% is still 4 points away.
+- **Mean hit error / offset: keep −30 ms.** Chart means were −11 to +11 ms, with no constant bias; below 12 nps today's hits were early, above 24 late. An offset change can't fix a slope. **Space alone** ranged from 0 to +23 ms over the week, +16.1 in the dan.
+- **Left hand:** level on 12-26, behind above 24 nps in two of the 12-27 sets and in the dan (L +13.0 / R +6.3).
+- **UR: about flat.** New charts at eSR 5.25–5.26 225–244 (Week 2 at 5.2–5.3: 220–256); at 5.54–5.58 200–265.
+- **Hands: no pain.** The left forearm tired faster on 12-25 with the elbow held in; resting the forearm on the desk was fine on all three test sessions (12-26, 12-27, 12-29). **Keep the forearm on the desk.** No clear timing effect.
+- **Knock list: not played this week.** Arcadia, albatross [EX], Spiritoso Killer and Deublithick stay as they are.
+- **Rule checks:** no play under 90%. Repeats on 12-23 only (2 charts played twice). 6 harder charts on 12-27 against 2–3. Volume averaged ~27 min a playing day; no day reached 60. The stamina map was never played.
+- **Week 2 proposals:** (1) speed offset by `hand`: not supported. Empress of Raizze (`hand` 13.0) and Charlotte [Rasalhague] (13.0) both broke under the 13.5 line, so row speed (v1.5) is the better check. (2) Volume: still unmet, see proposal 2. (3) No C step on a dan day: followed today, see proposal 3.
+
+**Plan changes proposed at the review** (**all three accepted by the player on 2026-12-29: plan v1.6**):
+1. **C rule wording:** "≥96% on 3 different new maps at the top of the band **on each of** 2 separate days".
+2. **Week 4 volume: 45–60 min in 2 blocks,** not 1.5–2 h. The last two weeks averaged ~36 and ~27 min a playing day, and skill still rose. Add time only once 45 min is normal.
+3. **After a dan attempt, stop or play easy maps only.** No C step, no push. Σnergy (12-21) and Apollo (12-29) both faded on dense runs straight after the dan.
+
+**Week 4 schedule** (2026-12-30 to 2027-01-05; the charts named for 12-30 and 12-31 are unplayed and have no tech flag):
+1. **12-30, Day A, jack.** Warm-up 影虎。 - Reimei [Futabather] (`sl1`, chordstream, eSR 4.51, peak 23.5, cj 1.7%), aim ≥98%. Then RiraN / obj.7zs - Unshakable [Spiral Horn] (`sl3`, jack, eSR 5.54, peak 29.5, cj 37.4%) and Nardis - LOSTAIR -SA- (`sl3`, jack, eSR 5.60, peak 25.5, cj 18.1%); the jacks are the point. Aim 95%.
+2. **12-31, C step, then stream.** Umiai - End Point [ZOI] (`sl4`, chordstream, eSR 5.42, peak 30.0, cj 1.7%), sak feat.みゅい - ハニエルのうた [ZOI] (`sl4`, chordstream, eSR 5.55, peak 31.0, cj 4.8%), ridis /obj. laner - Rigel [laner] (`sl12`, chordstream, eSR 5.58, peak 28.5, cj 0.6%); ≥96% on all three. Then Is-m // あまね - 虹夜パレッド -Rainbow- (`sl5`, stream, eSR 5.55, peak 28.0, cj 2.1%) and しらいし - XIX [MM] (`sl8`, stream, eSR 5.68, peak 27.5, cj 0.5%), ≥95% with stream UR under 250.
+3. **01-01, rest.**
+4. **01-02, second jack slot** (fresh charts from `pickcharts.py find --axis jack`) **and one push on fresh hands** from the Day 19 list.
+5. **01-03, re-entry test, charts 1–5,** one try each, with the 4% stop rule (chart 1 97.00%, chart 2 97.62%, chart 3 91.20% last time).
+6. **01-04, rest.**
+7. **01-05, 7th dan attempt.** Then stop.
+
+The second C step day comes in Week 5 if 12-31 goes 3 of 3.
