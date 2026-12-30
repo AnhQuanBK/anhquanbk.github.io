@@ -233,7 +233,7 @@ Seventh set (20:30–20:37, ~7 min), about 3 minutes later: two `st0` charts fro
 7. **Week 3 review** after the 12-29 session. To settle there: the C rule. The log asks for 3 charts at ≥96% on each of 2 days; the plan's wording ("3 different maps, on 2 separate days") can also mean 3 in total, which 12-26 and 12-27 would meet (Jade Star, After The Rain, Fanciful False, Altros).
 
 ## Day 21 — 2026-12-29
-Minutes: ~18 · Hands: left forearm fine (player) · Week 3 Day E, after the 12-28 rest day. **Posture test: session 3 of 3**
+Minutes: ~55 (midday ~18, evening ~37 with a 13-min gap) · Hands: left forearm fine after the midday sets, hands fine after the evening set (player) · Week 3 Day E, after the 12-28 rest day. **Posture test: session 3 of 3**
 
 Midday set (13:06–13:21, ~16 min): two warm-ups, then the 7th dan attempt. Acc and timing from the replays (`sessionreport.py --since 2026-12-29T00:00`), chart profiles from `pickcharts.py check` and `chartinfo.py`. The dan is split by song at its 3 breaks (126.9 s, 287.3 s, 396.6 s) and scored per song and section type with a scratch script on `hiterr.py` and `sections.py`, run on both replays (12-21 and today) so the numbers compare directly. Its 12-21 section scores differ from the Day 13 table by up to 0.2%.
 
@@ -281,9 +281,45 @@ Second set (13:30–13:32, one map), about 8 minutes after the dan: the first pu
 - **Read it as a tired play:** Ravers Rave Anthem II, harder by eSR (6.42), gave 95.41% on 12-27. No replay of Apollo needed.
 - **Plan checks:** nothing under 90% ✓, one play ✓. The list was meant for Week 4 days, not for right after the dan.
 
-**Session summary (Day 21):** 4 plays, ~18 minutes. The 7th dan went from 90.21 to 92.06% in 8 days, mostly by hitting less late. Fast chordjack and thin stream remain the two weakest parts. Apollo straight after gave 91.49%, fading from 96.54 to 86.11% on its dense runs.
+**Midday summary:** 4 plays, ~18 minutes. The 7th dan went from 90.21 to 92.06% in 8 days, mostly by hitting less late. Fast chordjack and thin stream remain the two weakest parts. Apollo straight after gave 91.49%, fading from 96.54 to 86.11% on its dense runs.
 
-**Focus for the next session:** see the Week 4 schedule at the end of the Week 3 review.
+Evening set (20:53–21:30, ~37 min with a 13-min gap before Coda), about 7.5 hours after the dan, eight extra maps of the player's own choice. Same sources (`--since 2026-12-29T20:00`), section types from `sections.py`, single sections scored with a scratch script on `hiterr.py` and `sections.py`.
+
+| Day | Map | SR | Rate / mods | Acc | MAX:300 | UR / mean | Miss | Note |
+|---|---|---|---|---|---|---|---|---|
+| A | Various Artists - 7k Jack Maps in 2024.12 Part1 [[chordjack]Tetoris // reg2] | 4.53 | 1.0 | **99.59** | 1926:513 | 130 / +3.7 ms | 7 | New, osu! map, chordjack, no tech flag, eSR 4.93, peak 21.5, cj 29.3%. Slow jacks (177 ms), 3.4 notes a row. Chordjack 99.50% (1920 notes, all 7 misses, UR 128) |
+| E | Kankitsu - Breeze [BITTER7] (`sl3`) | 4.56 | 1.0 | **99.22** | 1235:478 | 167 / −2.3 ms | 1 | Familiar (4 passes), chordstream, no tech flag, eSR 4.56, peak 24.0. **At its pre-break best:** 99.15%, UR 162, +0.3 ms (2024-03) |
+| D | Lime - BEYOND [Insane] | 4.71 | 1.0 | **97.38** | 1274:712 | 217 / −0.6 ms | 6 | Familiar (10 passes), osu! map, chordstream, eSR 4.71, peak 24.0. Peak 98.10%, UR 192 (2024-03). Since the return 95.97 → 96.37 → 97.38; chordstream 94.24 → 95.02 → 96.54% |
+| D | LiA - 桜シロガネ妖狐伝説 [ZOI] (`sl6`) | 5.12 | 1.0 | **97.26** | 1452:640 | 221 / −3.1 ms | 8 | Familiar (4 passes), chordstream, no tech flag, eSR 5.12, peak 27.0, cj 5.1%. Peak 98.52%, UR 180, −4.4 ms (2024-03). Chordstream 96.19, stream 96.49, chordjack 99.19 (196 ms jacks) |
+| D | Ym1024 feat. lamie* - sweet pop [Sugar Rush!!] (`sl8`) | 6.35 | 1.0 | 94.91 | 1224:931 | 267 / +2.0 ms | 33 | New, chordstream, no tech flag, eSR 6.35, peak 38.0, cj 6.7%. Chordstream 93.94% (26 misses), chordjack 98.67 (152 ms jacks), stream 92.32, light 98.36. Weakest: 90–98 s at 14–16 rows/s, about 88% |
+| D | ARMYTOM - ΩXIII [GOD] (`st0`) | 6.31 | 1.0 | 90.05 | 1202:1055 | 305 / **+11.3 ms** | 87 | New, chordstream, no tech flag, eSR 6.31, peak 33.0, cj 0.2%. **Stream 84.51%** (938 notes, 40 misses, UR 367), chordstream 91.60 (30 misses, UR 269), light 97.34. Thirds +6.4 / +13.1 / +14.4; 91.63% if centred |
+| C | mossari / obj:NASA - Coda [★] (`sl4`) | 5.02 | 1.0 | **99.13** | 1254:450 | 156 / −3.8 ms | 4 | Familiar (1 pass), stream, no tech flag, eSR 5.32, peak 27.5, cj 5.5%. **Above its pre-break play:** 98.74%, UR 162, −7.7 ms (2025-02) |
+| D | KA-KU feat.春歌ナナ - ハートマークとエンドロール [Coeur] (`sl10`) | 6.09 | 1.0 | 94.63 | 1313:977 | 259 / +4.4 ms | 42 | Familiar (3 passes), chordstream, no tech flag, eSR 6.09, peak 36.5, cj 4.5%. Pre-break 96.41 / 94.73 / 96.58% (UR 222). Chordstream 92.85% (25 misses), stream 93.69 (11), chordjack 99.37 (272 ms jacks). Thirds −3.0 / +7.0 / +9.1 |
+
+| ΩXIII's dense sections | Notes/s | Rows/s | Acc | Miss | UR | Mean (ms) |
+|---|---|---|---|---|---|---|
+| Chordstream 12–23 s | 30.6 | 11.7 | 92.66 | 8 | 239 | +15.4 |
+| Stream 34–45 s | 27.1 | 17.5 | 89.39 | 8 | 329 | +8.4 |
+| Chordstream 56–78 s | 29.7 | 11.7 | 89.98 | 17 | 295 | +13.6 |
+| Stream 78–89 s | 29.6 | 17.5 | **81.79** | 17 | 379 | +17.9 |
+| Chordstream 95–111 s | 25.3 | 11.7 | 93.29 | 5 | 250 | +15.2 |
+| Stream 111–122 s | 28.8 | 17.5 | **82.70** | 15 | 384 | +15.1 |
+
+- **Easy and mid charts are back at or near their old level.** Coda is above its one pre-break play, Breeze level with its best, BEYOND at its best of three since the return (0.7% under peak). 桜シロガネ妖狐伝説 is still 1.3% under.
+- **sweet pop is the good result among the hard ones:** 94.91% on a new chart at eSR 6.35, second only to Ravers Rave Anthem II (95.41% at 6.42, 12-27) among new charts at 6.2 and up.
+- **ΩXIII confirms the stream gap:** 84.51% on single-note stream at 17.5 rows/s, almost the same as Charlotte (84.85% at 16–22, 12-27). The first run held 89.39%, the next two about 82%. Even with the lateness removed those two stay at 85%, so uneven hits are most of it.
+- **ΩXIII was also late throughout,** its chordstream included (+14 to +15 ms). sweet pop, just before it, was +2.0. Centring gives back about 1.5%.
+- **ハートマークとエンドロール: 2% under its best, level with March 2025.** Its long run at 56–73 s gave 91.51% (98.00% in 2025-05), and the closing run was +21.0 ms late: 92.49%, or 96.65% centred.
+- **Slow jacks stay solid, and don't test the weak spot:** Tetoris is 177 ms; the gap is at about 144 ms and faster.
+- **Above 24 notes/s:** L +10.2 / R +12.0 ms, level but late. **Space alone +9.4 ms** (432 hits; +16.1 in the dan).
+- **Plan checks:** nothing under 90% ✓ (ΩXIII by 0.05), 1 play per chart ✓. No C step evidence: the charts near the band were familiar.
+- **Off-plan:** three hard charts (6.09–6.35) on a dan day, where v1.6 says easy maps only. The 7.5-hour gap makes it a milder case than Apollo. ΩXIII came before its gate (The Primary Plasm and NS18 at about 93%).
+
+**Session summary (Day 21):** 12 plays, ~55 minutes, the first day this week inside Week 4's 45–60 min. The 7th dan rose to 92.06%. In the evening, familiar charts up to eSR 5.3 landed at 97.3–99.2%, and sweet pop gave 94.91% at 6.35. Stream at 16+ rows/s is again the pattern that breaks.
+
+**Focus for the next session:** see the Week 4 schedule at the end of the Week 3 review. It stands as written. Two notes from the evening:
+1. **ΩXIII is used up as the stream test.** Don't replay it. Build row speed in order: 虹夜パレッド -Rainbow- and XIX [MM] on 12-31, then NS18 [ANOTHER+] (`sl11`, stream, no tech flag, eSR 6.25, peak 32.0, cj 1.7%; 12–15 rows/s). No more 17+ rows/s stream until NS18 reaches about 93%, then pick a fresh chart for the test.
+2. **12-30 is jack only.** Today already had the week's hard charts, so no pushes; stop if the hands feel heavy after the warm-up.
 
 ## Week 3 review
 
@@ -301,6 +337,8 @@ Done 2026-12-29, after Day 21. Covers 12-23 to 12-29: 5 playing days (~20 / ~25 
 - **Knock list: not played this week.** Arcadia, albatross [EX], Spiritoso Killer and Deublithick stay as they are.
 - **Rule checks:** no play under 90%. Repeats on 12-23 only (2 charts played twice). 6 harder charts on 12-27 against 2–3. Volume averaged ~27 min a playing day; no day reached 60. The stamina map was never played.
 - **Week 2 proposals:** (1) speed offset by `hand`: not supported. Empress of Raizze (`hand` 13.0) and Charlotte [Rasalhague] (13.0) both broke under the 13.5 line, so row speed (v1.5) is the better check. (2) Volume: still unmet, see proposal 2. (3) No C step on a dan day: followed today, see proposal 3.
+
+- **Added after the evening set of 12-29:** the week is now 48 plays, 32 of them new charts, and ~171 min over 5 playing days (~34 a day; 12-29 is ~55, not ~18). C, the weakest axis and the plan changes don't move. The second gap has one more case: ΩXIII's stream, 84.51% at 17.5 rows/s.
 
 **Plan changes proposed at the review** (**all three accepted by the player on 2026-12-29: plan v1.6**):
 1. **C rule wording:** "≥96% on 3 different new maps at the top of the band **on each of** 2 separate days".
