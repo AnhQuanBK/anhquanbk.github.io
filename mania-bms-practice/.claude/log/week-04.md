@@ -111,4 +111,58 @@ Fourth set (20:19–20:21, one map), about 3 minutes later: the player's last ma
 5. **Jack speed, step by step:** build at 120–125 ms on fresh, balanced charts first. Go back to 111 ms when those repeats hold about 90% in both hands (12-30: left 80–89%, right 92–95%). Don't replay deep in abyss before that; a 0.9x copy (about 124 ms) is optional.
 6. **Don't replay NS20.** Check the left-hand share as well as the jack gap when picking jack charts.
 
+## Day 23 — 2026-12-31
+Minutes: ~22 · Hands: fine (player) · Week 4 schedule: C step, then stream
+
+Afternoon set, block 1 (16:12–16:22, ~10 min): warm-up and C step. Acc and timing from the replays (`sessionreport.py --since 2026-12-31T00:00`), sections from `sections.py`, repeats by gap from a scratch script on `hiterr.py` (same method as Day 22, on re-judged scores).
+
+| Day | Map | SR | Rate / mods | Acc | MAX:300 | UR / mean | Miss | Note |
+|---|---|---|---|---|---|---|---|---|
+| E | 竜。 feat.結月ゆかり - あのね、涙は。[月と星] (`sl1`) | 4.32 | 1.0 | **98.64** | 889:337 | 182 / −0.1 ms | 2 | Warm-up, new, chordstream, no tech flag, eSR 4.32 |
+| E | Umiai - End Point [ZOI] (`sl4`) | 5.42 | 1.0 | 96.87 | 1126:653 | 210 / +7.4 ms | 17 | C step, new, chordstream, no tech flag, eSR 5.42. Chordstream 96.13% (12 misses), stream 97.65% at about 12 rows/s, light 99.02. Thirds +3.2 / +4.7 / +14.4 |
+| E | sak feat.みゅい - ハニエルのうた [ZOI] (`sl4`) | 5.55 | 1.0 | **97.69** | 1040:566 | 205 / −3.9 ms | 8 | C step, new, chordstream, no tech flag, eSR 5.55. Chordstream 97.50%, stream 96.65. Thirds −8.6 / −2.6 / −0.6 |
+| E | ridis /obj. laner - Rigel [laner] (`sl12`) | 5.58 | 1.0 | 94.59 | 1458:879 | 255 / +4.9 ms | 36 | C step, new, chordstream, no tech flag, eSR 5.58. Chordstream 93.66% (UR 264; runs of 59 s and 29 s at 25 nps), light 99.25. Thirds +3.9 / +6.7 / +4.2 |
+
+**Rigel's repeated keys against the Day 22 jack maps** (repeat = the key was also in the row before):
+
+| Chart | BPM | Gap | Repeats | Share of notes | Acc on them | Left / right | Mean | Other notes, acc |
+|---|---|---|---|---|---|---|---|---|
+| Umiyuri Kanteitan | 120 | 125 ms | 649 | 24% | 90.50% | 88.94 / 95.46 | +16.5 | |
+| SUBCUL CiTY | 125 | 120 ms | 511 | 19% | 83.72% | 80.05 / 92.27 | +24.5 | |
+| **Rigel** | **130** | **115 ms** | **256** | **10%** | **73.37%** | **77.88 / 71.37** | **+35.0** | **96.8%** |
+| deep in abyss | 135 | 111 ms | 626 | 20% | 73.30% | 73.54 / 76.35 | +31.5 | 95.3% |
+| cranberry city | 138 | 109 ms | 418 | 16% | 84.65% | 82.24 / 89.26 | +21.0 | |
+
+- **C step: 2 of 3, so the day doesn't count.** End Point and ハニエルのうた passed, Rigel missed by 1.41%. C stays 5.6.
+- **Rigel sits inside the Day 22 jack range (player's observation):** 130 BPM, between SUBCUL CiTY and deep in abyss. Its 115 ms repeats took about half of the lost accuracy and 23 of the 35 re-judged misses with only 10% of the notes. Everything else held 96.8%.
+- **So Rigel missed on jack speed, not on chordstream reading.** It is the same weak spot as in the jack maps, in a chart with almost no chordjack (cj 0.6%).
+- **It isn't a left-hand problem here.** The left was a little better than the right on the repeats (77.88 / 71.37) and level overall (94.96 / 94.60).
+- **Gap alone doesn't explain the score:** cranberry city's faster 109 ms repeats held 84.65%, and already 81.62% when it was new (12-16). Rigel's repeats are scattered in chordstream instead of being the main pattern, which may make them harder to see coming. That's a guess from one play.
+- **Timing by density as before:** −6 to +1 ms below 20 notes/s, +7 to +14 ms above 24 (L +11.6 / R +7.0). Space alone +12.5 ms (169 hits).
+- **Plan checks:** warm-up ≥98% ✓, 1 play per chart ✓, nothing under 90% ✓, no pushes ✓.
+
+Afternoon set, block 2 (16:26–16:34, ~8 min), about 4 minutes after block 1: stream. Same sources (`--since 2026-12-31T16:23`).
+
+| Day | Map | SR | Rate / mods | Acc | MAX:300 | UR / mean | Miss | Note |
+|---|---|---|---|---|---|---|---|---|
+| C | Is-m // あまね（COOL&CREATE） - 虹夜パレッド -Rainbow- (`sl5`) | 5.25 | 1.0 | 95.13 | 1333:983 | 247 / +9.6 ms | 19 | New, stream, no tech flag, eSR 5.55. **Stream 93.37%, UR 275** (14 misses), chordstream 93.48, chordjack (150 ms) 98.04, light 99.45. Thirds +4.5 / +8.1 / **+16.3** |
+| C | しらいし - XIX [MM] (`sl8`) | 5.38 | 1.0 | 94.66 | 975:758 | 252 / +8.7 ms | 29 | New, stream, no tech flag, eSR 5.68. **Stream 94.00%, UR 255** (15 misses), chordstream 92.93, light 97.27. Thirds +5.0 / +14.4 / +6.8 |
+| C | しらいし - XIX [MM] (`sl8`) | 5.38 | 1.0 | 95.67 | 1051:721 | 244 / +5.9 ms | 21 | Second play, straight after. Stream 94.26%, UR 258 (14 misses), chordstream 94.84, light 98.74. Thirds +4.6 / +7.1 / +6.0 |
+
+- **Stream aim not met yet.** The aim was ≥95% with stream UR under 250. Rainbow made the accuracy (95.13%) but not the UR (275). XIX missed both on its first play (94.66%, UR 255), the one that counts.
+- **It's close, and far better than at 17.5 rows/s:** 93.4–94.3% on stream at 12–15 rows/s, against 84.51% on ΩXIII (12-29).
+- **The repeat of XIX added 1.01%, but not on the stream:** stream 94.00 → 94.26% with the same UR. The gain is in the chordstream (+1.9%) and the light parts (+1.5%).
+- **Late above 20 notes/s in every third of the map** (+9 to +14 ms), close to on time below 16. On Rainbow the lateness grew through the map (+4.5 to +16.3 ms); centred it would be 95.89%.
+- **Hands level** above 24 notes/s (L +11.3 / R +14.9). Space alone +13.9 ms (192 hits).
+- **Plan checks:** nothing under 90% ✓. **Off-plan:** XIX played twice (rule: 1 play a day), and the break between blocks was ~4 minutes, not 10.
+
+**Session summary (Day 23):** 7 plays, 6 charts, all new, ~22 minutes. Hands fine, no sign of the 12-30 left-hand tiredness. C step 2 of 3 (C stays 5.6), missed on Rigel's 115 ms repeats. Stream at 12–15 rows/s is 1–2% short of the aim.
+
+**Focus for the next session:**
+1. **01-01, rest.**
+2. **01-02, jack slot, then one push.** Materialize Anything [Almighty] (`sl7`, jack, no tech flag, eSR 6.16, peak 28.5, cj 24.4%, 134 ms, never played; the jacks are the point), aim ≥95%; compare left and right. Then one push: HOUJIROU / obj:marquee - MOREЯAVES [EX] (`sl12`, chordstream, no tech flag, eSR 6.29, peak 33.5, cj 2.6%, never played), aim ~93%.
+3. **01-03, re-entry test, charts 1–5,** 01-04 rest, 01-05 7th dan attempt.
+4. **NS18 waits.** It has the same 12–15 rows/s at a much higher eSR (6.25). First, in Week 5, a fresh stream chart at today's level: Fly up to : the Sky [Insane] (`sl3`, stream, no tech flag, eSR 5.59, peak 28.0, cj 1.1%, never played), then DJ Ash Ketchum - LOSTSILVER .EXE (`sl9`, stream, no tech flag, eSR 5.41, peak 27.5, cj 1.4%, never played).
+5. **C step again in Week 5,** 3 new charts. Don't replay Rigel or XIX. Jack speed: 120–125 ms before 111–115 ms.
+
 ## Week 4 review
