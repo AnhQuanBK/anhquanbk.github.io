@@ -5,9 +5,9 @@ Usage (from the project root):
   python -I -X utf8 .claude/tools/pickcharts.py find --axis chordstream --esr 6.0 6.4 [--fresh] [--top 15]
   python -I -X utf8 .claude/tools/pickcharts.py find --axis speed --esr 6.2 6.4 --lv sl7 sl8 sl9
 
-Reads research/research_notes/{stratosphere,orbital-space,sea-of-stars}-charts.csv (made by collscan.py) and the
-session log (log/week-*.md). No osu! folder needed. Charts outside those three collections (osu! maps, dan
-packs) are not in the CSVs: run chartinfo.py on them instead.
+Reads research/research_notes/{stratosphere,orbital-space,sea-of-stars}-charts.csv (made by collscan.py),
+jack-packs-charts.csv (the "7k Jack Maps" osu! packs, made by packscan.py) and the session log (log/week-*.md).
+No osu! folder needed. Other charts (osu! maps, dan packs) are not in the CSVs: run chartinfo.py on them instead.
 
 check  Every word of each query must appear in the chart's title (case-insensitive). For each match it prints
        type and tech flag, eSR by the plan's rule and as tech, rhythm (rhy, snapH), density, section shares,
@@ -19,6 +19,8 @@ find   Candidates for one axis in an eSR range, sorted by eSR. Leaves out by def
        A tech-flagged chart is placed by its eSR as tech (SR + 0.7) whenever that is higher than the plan's
        eSR, because the plan's two-skill rule (take the smaller offset) put Elina [INFERNO] at 6.30 and it
        played like a 7.0 (87.32% on 2026-12-13).
+       Jack-pack charts with jacks ("+jacks", below) are left out of chordstream and speed, whatever their type:
+       use --axis jack or any, or check. For pack charts the output adds the main jack gap (ms) and note balance.
 
 Type gets "+jacks" (and check a WARN) when >= 10% of the time is jack bars or >= 5% of notes are chordjack.
 The CSVs' plays / best columns are as of their last collscan.py run; the log rows are current.
@@ -27,11 +29,12 @@ import sys, os, re, csv, argparse, unicodedata, glob
 sys.stdout.reconfigure(encoding='utf-8')
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)  # .claude
-COLLS = [('Stratosphere', 'stratosphere'), ('Orbital Space', 'orbital-space'), ('Sea of Stars', 'sea-of-stars')]
+COLLS = [('Stratosphere', 'stratosphere'), ('Orbital Space', 'orbital-space'), ('Sea of Stars', 'sea-of-stars'),
+         ('Jack packs', 'jack-packs')]
 LOG_GLOB = os.path.join(ROOT, 'log', 'week-*.md')  # one file per plan week; log/sessions.md is the hub
 TECH_OFF = 0.7
 NUM = ['sr', 'plays', 'best', 'best_now', 'len', 'bpm', 'bpmvar', 'nps', 'chord', 'hand', 'jack', 'cj', 'rhy', 'snapH',
-       'ln', 'locmax', 'f16', 'f19', 'CS', 'CJ', 'J', 'S', 'light', 'tech', 'esr']
+       'ln', 'locmax', 'f16', 'f19', 'CS', 'CJ', 'J', 'S', 'light', 'tech', 'esr', 'gap', 'ngap', 'left', 'right', 'maxkey']
 RATE_COPY = re.compile(r'\d\.\d+x\b')
 TYPE = {'CS': 'chordstream', 'S': 'stream', 'JK': 'jack', 'light': 'light'}
 
@@ -53,7 +56,9 @@ def load():
             for k in NUM: r[k] = float(r[k]) if r.get(k) not in ('', None) else None
             r['coll'] = coll
             r['JK'] = (r['CJ'] or 0) + (r['J'] or 0)
-            r['name'] = re.sub(r'\s*\[\[.*$', '', r['title']).replace('|', '/').strip()
+            # table charts end in "[[BMS] [sl_0]]"; in the packs the [[...] part holds the song name, so keep it
+            t = r['title'] if coll == 'Jack packs' else re.sub(r'\s*\[\[.*$', '', r['title'])
+            r['name'] = t.replace('|', '/').strip()
             r['rate_copy'] = bool(RATE_COPY.search(r['title']))
             r['esr_tech'] = round(r['sr'] + TECH_OFF, 2) if r['tech'] else None
             r['esr_hi'] = max(r['esr'], r['esr_tech'] or 0)
@@ -123,7 +128,7 @@ def cmd_check(A, charts):
         hits = [r for r in charts if all(w in norm(r['title']) for w in words)]
         print(f'== "{q}": {len(hits)} match' + ('es' if len(hits) != 1 else ''))
         if not hits:
-            print('   Not in the three collection CSVs. Run chartinfo.py on the osu! folder for its profile.\n')
+            print('   Not in the collection or jack-pack CSVs. Run chartinfo.py on the osu! folder for its profile.\n')
             continue
         for r in sorted(hits, key=lambda r: r['sr']):
             print(f"-- {r['name']}  ({r['lv']}, {r['coll']})")
@@ -135,6 +140,9 @@ def cmd_check(A, charts):
                   f"chord {r['chord']:.2f}, hand {r['hand']:.1f}")
             print(f"   time share CS / S / JK / light {r['CS']:.0f} / {r['S']:.0f} / {r['JK']:.0f} / {r['light']:.0f}% | "
                   f"cj {f(r['cj'], 1)}% | LN {f(r['ln'], 1)}%")
+            if r['gap']:
+                print(f"   main jack gap {r['gap']:.0f} ms ({r['ngap']:.0f} notes) | notes left / right "
+                      f"{r['left']:.1f} / {r['right']:.1f}%, busiest key {r['maxkey']:.1f}%")
             pl = 'never played' if not r['plays'] else (
                 f"{r['plays']:.0f} plays, best NM {f(r['best']) or 'none'}"
                 + (f", since return {f(r['best_now'])}" if r['best_now'] else '') + f", last {r['last'] or '?'}")
@@ -157,6 +165,7 @@ def cmd_find(A, charts):
             if not r['tech']: continue
         else:
             if r['tech'] and not A.tech: continue
+            if A.axis in ('chordstream', 'speed') and r['coll'] == 'Jack packs' and jacky(r): continue
             if A.axis != 'any' and r['type'] != {'chordstream': 'CS', 'speed': 'S', 'jack': 'JK'}[A.axis]: continue
         if not (lo <= r['esr_hi'] <= hi): continue
         if A.fresh and r['plays']: continue
@@ -175,7 +184,8 @@ def cmd_find(A, charts):
         best = '' if not r['plays'] else (f(r['best']) or 'no NM') + (f" / {f(r['best_now'])}" if r['best_now'] else '')
         lgs = '; '.join(f"{d}: {c[4]}" for d, c in lg[-2:])
         print(f"| {r['lv']} | {f(r['sr'])} | {f(r['esr_hi'])} | {ty(r)}{' +jacks' if jacky(r) else ''} | {r['rhy']:.0f} | {r['nps']:.1f} | {r['locmax']:.1f} | "
-              f"{r['f19']:.0f} | {r['CS']:.0f} / {r['S']:.0f} / {r['JK']:.0f} | {f(r['cj'], 1)} | {r['hand']:.1f} | {best} | {lgs} | {r['name']} |")
+              f"{r['f19']:.0f} | {r['CS']:.0f} / {r['S']:.0f} / {r['JK']:.0f} | {f(r['cj'], 1)} | {r['hand']:.1f} | {best} | {lgs} | {r['name']}"
+              + (f" ({r['gap']:.0f} ms, L/R {r['left']:.0f}/{r['right']:.0f})" if r['gap'] else '') + ' |')
     if len(out) > A.top: print(f'\n({len(out) - A.top} more; raise --top)')
 
 

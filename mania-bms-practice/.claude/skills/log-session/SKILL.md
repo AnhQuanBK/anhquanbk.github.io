@@ -47,7 +47,7 @@ That gives acc, misses and UR per section type (stream, chordstream, chordjack, 
 ## 4. Fill in what the report can't
 
 - **Day column:** the plan day type. Use the day's type (A jack, B tech, C speed, D endurance, E mixed/test) when the session followed one. Otherwise go by each map's main skill, and use E for warm-ups and mixed sets.
-- **Table level** for converts the report didn't tag: look the title up in `.claude/research/research_notes/{stratosphere,orbital-space,sea-of-stars}-charts.csv` (columns `lv`, `type`, `esr`). Those files also give the chart type and **eSR** (SR + the plan's skill offset), which every band in the plan uses.
+- **Table level** for converts the report didn't tag: look the title up in `.claude/research/research_notes/{stratosphere,orbital-space,sea-of-stars}-charts.csv` (columns `lv`, `type`, `esr`; `jack-packs-charts.csv` for the "7k Jack Maps" packs). Those files also give the chart type and **eSR** (SR + the plan's skill offset), which every band in the plan uses.
 - **Familiarity:** "earlier passes" and the peak say whether a chart is familiar. Familiar and unfamiliar charts are judged differently (see the Day 2 notes in the log).
 - If osu! hasn't written scores.db yet, that's fine: the report reads acc from the replay headers.
 
