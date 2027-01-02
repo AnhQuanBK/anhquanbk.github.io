@@ -184,15 +184,15 @@ Play each once after a short warm-up, with **no rate mods** and **the same scrol
 | 2 | New World [7K] Black Another | 6.20 | 99.01% (2024-03) | **97.62%** (2026-12-12) | −1.4%. UR 189 (peak 143), +4.1 ms. Its short thin-stream bursts at 31 nps 85.4% (peak 95.4%); chordstream and chordjack within 0.5–1.5% |
 | 3 | Materialize Anything [7K] Extra | 6.53 | 97.72% (2023-10) | 91.20% (2026-12-12) | **Stop:** −6.5%, past the 4% rule. 77% chordjack (134 ms jacks, eSR 6.9): chordjack 89.5%, UR 323 (peak 198). Mean +6.3 ms, flat. Failed at 62% on 12-09 |
 | 4 | Alice in Misanthrope [7K] Alice in Wonderland | 6.69 | 97.63% (2023-10) | — | Not played: the test stopped at chart 3 |
-| 5 | Ascension to Heaven [7K] Elysium | 7.28 | 93.51% (2024-03) | — | Not played: the test stopped at chart 3 |
+| ~~5~~ | Ascension to Heaven [7K] Elysium | 7.28 | 93.51% (2024-03) | Failed at 91% of the notes, 90.54% up to there (2027-01-02) | **Dropped from the test on 2027-01-02** (player, plan v1.7). Not played in December: the test stopped at chart 3 |
 | 6 | 7K Regular Dan 7th | 6.43 | > 96% | | 96% = pass |
 | 7 | 7K Regular Dan 10th | 7.56 | 90.63% (2025-06, survive) | | 96% = pass |
 
 Stop going up the list once accuracy falls more than about 4% below the peak. That point marks the current ceiling.
 
-**Result (2026-12-11 to 12-12):** the ceiling is between New World (6.20★, −1.4%) and Materialize Extra (6.53★, eSR 6.9 as jack, −6.5%). That set **C ≈ 5.2★**. Raised to 5.4★ on 2026-12-16 by the plan's rule (see Current state). The rows 1–5 retest is at the end of Week 4.
+**Result (2026-12-11 to 12-12):** the ceiling is between New World (6.20★, −1.4%) and Materialize Extra (6.53★, eSR 6.9 as jack, −6.5%). That set **C ≈ 5.2★**. Raised to 5.4★ on 2026-12-16 by the plan's rule (see Current state). The retest (rows 1–4 since plan v1.7) is at the end of Week 4.
 
-Timing (see [the training plan](../plan/training-plan.md)): do charts 1–5 on day 2 of Week 1, after a 15-minute warm-up, not on day 1. Leave the dans (rows 6–7) for later: 7th at the end of Week 2, and 10th once 8th is passed. Repeat charts 1–5 at the end of Week 4.
+Timing (see [the training plan](../plan/training-plan.md)): do charts 1–5 on day 2 of Week 1, after a 15-minute warm-up, not on day 1. Leave the dans (rows 6–7) for later: 7th at the end of Week 2, and 10th once 8th is passed. Repeat charts 1–4 at the end of Week 4 (v1.7; was 1–5).
 
 Reference for setting **C** after the test: at the break, C was about **5.9★** (sl7–sl8).
 

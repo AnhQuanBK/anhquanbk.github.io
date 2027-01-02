@@ -1,4 +1,4 @@
-# 7K rice training plan (v1.6)
+# 7K rice training plan (v1.7)
 
 Written 2026-12-09. `Start: 2026-12-09`.
 
@@ -13,6 +13,8 @@ Written 2026-12-09. `Start: 2026-12-09`.
 **v1.5 (2026-12-26, Week 3, player's decision):** **tech and stream picks are checked by table level and row speed too, not eSR alone** (Section 1). Why: on 2026-12-26 four new tech charts at eSR 5.32–5.59 gave 98.38, 98.66 and 98.87% on `sl1`–`sl2` but 95.73% on the `sl5` (Marmot, 48 s and 39 s of stream at about 13 rows/s; Asgard's main section is about 9). The flat +0.7 offset hides that. Chordstream didn't show it: `sl4`, `sl5` and `sl6` at eSR 5.25–5.26 gave 96.85, 96.80 and 96.52% (2026-12-25). The offsets are unchanged until the review after Week 4.
 
 **v1.6 (2026-12-29, Week 3 review, player's decision):** three changes. (1) **The C rule needs 3 new maps on each of 2 days,** as it was applied for both raises so far; the old wording could also mean 3 in total. (2) **Week 4 is 45–60 min in 2 blocks,** not 1.5–2 h: playing days averaged ~36 min in Week 2 and ~27 in Week 3, and skill still rose. Add time only once 45 min is normal. (3) **After a dan attempt, stop or play easy maps only:** Σnergy (12-21, 94.25%) and Apollo (12-29, 91.49%) both faded on their dense runs right after the dan.
+
+**v1.7 (2027-01-02, Week 4, player's decision):** **the re-entry test is charts 1–4.** Chart 5 (Ascension to Heaven, eSR 7.28) is dropped. Why: rung R1 only asks for charts 1–4, and chart 5 is about 1.7★ above C; on 2027-01-02 it failed in its 200 BPM chordstream ending, where the speed held for about 5 s.
 
 Built from [the step 2 report](<../research/reports/7K rice training methodologies.md>) and [baseline.md](../profile/baseline.md). The tags **[C]** (community practice), **[E]** (research) and **[I]** (my inference) mean the same as in the report. Every number in this plan is a starting value. The weekly review is where we change them.
 
@@ -104,7 +106,7 @@ Goal: rung **R1** (re-entry charts 1–4 within 1% of peak) and **R2** (7th dan 
 | Week | Time | Content |
 |---|---|---|
 | 3 | About 90 minutes, 2 blocks (v1.2; was 60–90) | Start the day-type rotation (Section 5), close to full length: 10-minute warm-up, 30-minute skill block, 10-minute break, 20-minute push, 5–10-minute stamina. One 7th dan attempt on Day E. |
-| 4 | 45–60 min, 2 blocks (v1.6; was 1.5–2 h) | The rotation, with jack in the extra slot. Add time only once 45 min is normal. End of week: **re-entry test again (charts 1–5)**, plus one 7th dan attempt (or 8th if 7th is already passed). Compare with Week 1. |
+| 4 | 45–60 min, 2 blocks (v1.6; was 1.5–2 h) | The rotation, with jack in the extra slot. Add time only once 45 min is normal. End of week: **re-entry test again (charts 1–4, v1.7; was 1–5)**, plus one 7th dan attempt (or 8th if 7th is already passed). Compare with Week 1. |
 
 **Exit:** R1 and R2 both met → Phase 3. Otherwise repeat Week 4 (at most twice), then reassess together.
 
